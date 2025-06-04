@@ -16,7 +16,9 @@ BOBBIO, Norberto. _Estado, Governo e Sociedade_: fragmentos de um dicionário po
 
 COSTA, Pietro. Democracia e Cidadania: notas para o exercício de uma razão “crítica”. Entrevistadores: FONSECA, Theo Augusto Apolinário Moreira; RODRIGUES, Lucas Antônio Nogueira; BERNARDES, Ana Vitória Tannús; SALGADO, Karine. Tradutor: MORICI, Stefano. _Revista de Ciências do Estado_, Belo Horizonte, v. 9, n. 2, p. 1–35, 2024. Disponível em: https://periodicos.ufmg.br/index.php/revice/article/view/e56746/e56746. 
 
-DALLARI, Dalmo. _Elementos de Teoria Geral do Estado_. São Paulo: Saraiva, 1998. https://escola.mpu.mp.br/plataforma-aprender/acervo-educacional/conteudo/gestao-e-controle-da-administracao-publica-1/texto-complementar-1.pdf
+DALLARI, Dalmo. _Elementos de Teoria Geral do Estado_. São Paulo: Saraiva, 1998. 
+
+**Texto complementar:**https://escola.mpu.mp.br/plataforma-aprender/acervo-educacional/conteudo/gestao-e-controle-da-administracao-publica-1/texto-complementar-1.pdf
 
 **Módulo 2 – Sistemas e Regimes Políticos (Aula 3 e 4)**
 
