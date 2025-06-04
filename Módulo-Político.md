@@ -5,7 +5,9 @@ POLÍTICA
 **Módulo 1 – Introdução à Política (Aula 1 e 2)**
 
 1.1 O que é Política? 
+
 1.2 O que é o Estado? 
+
 1.3 Conceitos Básicos: Poder, Governo, Soberania, Cidadania
 
 **Bibliografia de suporte:**
@@ -19,8 +21,11 @@ DALLARI, Dalmo. _Elementos de Teoria Geral do Estado_. São Paulo: Saraiva, 1998
 **Módulo 2 – Sistemas e Regimes Políticos (Aula 3 e 4)**
 
 2.1 Democracia: Representativa, Direta, Participativa 
+
 2.2 Autoritarismo, Totalitarismo e Ditaduras 
+
 2.3 Monarquias e Repúblicas 
+
 2.4 Formas de Governo: Parlamentarismo vs. Presidencialismo
 
 **Bibliografia de suporte:**
@@ -36,8 +41,11 @@ PENNA, Maria Cristina Vitoriano Martines. Constitucionalismo: origem e evoluçã
 **Módulo 3 – A Política no Brasil (Aula 5 e 6)**
 
 3.1 Formação do Estado Brasileiro 
+
 3.2 Períodos Políticos: Império, República Velha, Era Vargas, Ditadura Militar, Nova República 
+
 3.3 Constituição de 1988 e Estrutura Política Atual 
+
 3.4 Partidos, Eleições e Sistema Político Brasileiro
 
 **Bibliografia de suporte:**
@@ -51,9 +59,13 @@ SCHWARCZ, Lilia M; STARLING, Heloisa M. _Brasil:_ uma biografia. São Paulo: Com
 **Módulo 4 – O Parlamento (Aula 7 e 8)**
 
 4.1 Origem e Evolução Histórica do Parlamento 
+
 4.2 O papel político do Parlamento 
+
 4.2.1 Representação popular e mediação de interesses 
+
 4.2.2 Fiscalização do Executivo e controle democrático 
+
 4.3 Estrutura do Parlamento Municipal
 
 **Bibliografia de suporte:**
@@ -69,6 +81,7 @@ SANTOS, Manoel Leonardo Wanderley Duarte._ O parlamento sob influência:_ o lobb
 **Módulo 5 – O Parlamento do Futuro (Aula 9)**
 
 5.1 Mecanismos de transparência: dados abertos e transmissões públicas 
+
 5.2 Ferramentas digitais de participação popular (ex: e-Cidadania, audiências públicas)
 
 **Bibliografia de suporte:**
