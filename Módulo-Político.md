@@ -18,7 +18,7 @@ COSTA, Pietro. Democracia e Cidadania: notas para o exercício de uma razão “
 
 DALLARI, Dalmo. _Elementos de Teoria Geral do Estado_. São Paulo: Saraiva, 1998. 
 
-**Texto complementar:**https://escola.mpu.mp.br/plataforma-aprender/acervo-educacional/conteudo/gestao-e-controle-da-administracao-publica-1/texto-complementar-1.pdf
+**Texto complementar:** https://escola.mpu.mp.br/plataforma-aprender/acervo-educacional/conteudo/gestao-e-controle-da-administracao-publica-1/texto-complementar-1.pdf
 
 **Módulo 2 – Sistemas e Regimes Políticos (Aula 3 e 4)**
 
