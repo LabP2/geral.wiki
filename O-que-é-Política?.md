@@ -10,6 +10,7 @@ Se apresentar, apresentar o Laboratório e explicar que esse é o primeiro víde
 Quando você pensa em política, o que vem à sua cabeça? Talvez políticos, eleições... Mas política vai muito além disso. Ela está presente em decisões simples do nosso dia a dia — como escolher onde jantar com os amigos ou como resolver um conflito no trabalho. Política é, antes de tudo, convivência. E entender isso é o primeiro passo para participar melhor da sociedade em que vivemos.
 
 **1. O que é política? Origem do termo (1:00–2:00)**
+
 **Imagem:** Ilustração da Grécia Antiga, Aristóteles ensinando, mapa da polis.
 
 **Fala:**
@@ -17,6 +18,7 @@ Quando você pensa em política, o que vem à sua cabeça? Talvez políticos, el
 A palavra ‘política’ vem do grego antigo ‘politikós’, que significa ‘relativo à cidade’. Na Grécia, a ‘polis’ era a cidade-Estado, onde os cidadãos se reuniam para discutir e decidir o rumo da comunidade. A Pólis era a síntese da cidadania grega em forma de um corpo político mobilizado. Era a responsável por separar o mundo grego da barbárie, Aristóteles, um dos maiores filósofos da época, dizia que 'o ser humano é, por natureza, um animal político'. Isso porque, para viver em sociedade, precisamos nos organizar, tomar decisões juntos e lidar com nossas diferenças. Dessa forma, a necessidade do homem em relação a política é um impulso próprio pela sobrevivência.
 
 **2. Política está em tudo (2:00–3:00)**
+
 **Imagem:** Pessoas discutindo ideias em vários contextos: escola, casa, trabalho.
 
 **Fala:**
@@ -33,6 +35,7 @@ E no nível _institucional_, que envolve partidos, governos, leis — aquilo que
 
 
 **3. Os elementos da política (3:00–4:00)**
+
 **Imagem:** Montagem de debates, votações, movimentos sociais, disputas políticas.
 
 **Fala:**
@@ -50,6 +53,7 @@ A política, idealmente, é o que regula esse poder. Ela deve colocar limites, g
 Então, quando a gente junta esses três elementos — o conflito, a decisão coletiva e o poder —, a gente entende que política não é um ‘jogo sujo’. Política é o que permite que a vida em sociedade aconteça com um mínimo de organização e justiça.
 
 **4. Política é sobre a sua vida (5:00–6:00)**
+
 **Imagem:** Pessoas pegando ônibus, indo ao posto de saúde, estudando em escola pública, assistindo ao noticiário, cuidando da família.
 
 **Fala:**
@@ -66,6 +70,7 @@ A política está nas ruas, nas praças, na sua casa. Está no que você vive to
 Por isso, política não é só sobre votar de 4 em 4 anos. É sobre se informar, cobrar, conversar e participar.
 
 **5. Política e violência (6:00–7:00)**
+
 **Imagem:** Discussões em diferentes contextos (família, escola, reunião de condomínio, parlamento), protestos pacíficos, mediações comunitárias, cenas de escuta e negociação.
 
 **Fala:**
@@ -85,6 +90,7 @@ O problema não é o conflito. O problema é não termos espaços reais para lid
 Por isso, defender a política — a verdadeira, a do diálogo — é defender o direito de viver numa sociedade onde ninguém precisa impor suas ideias pela força. Onde a gente pode discordar, mas continuar construindo juntos."
 
 **6. Ética e política (7:00–8:00)**
+
 **Imagem:** Julgamentos, políticos discursando, pessoas debatendo ética.
 
 **Fala:**
@@ -103,6 +109,7 @@ Mas se a política é o espaço onde decidimos o futuro juntos, então a ética 
 Sem ética, a política vira abuso. Com ética, ela vira ferramenta de transformação.
 
 **7. Encerramento e convite à reflexão (8:00–10:00)**
+
 **Imagem:** Pessoas votando, protestando, colaborando, ajudando a comunidade.
 
 **Fala:**
