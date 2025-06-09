@@ -40,7 +40,7 @@ E no nível _institucional_, que envolve partidos, governos, leis — aquilo que
 
 **Fala:**
 
-Para entender como a política funciona de verdade, a gente precisa olhar para três elementos que estão sempre presentes nela: o conflito, a decisão coletiva e o poder.
+Para entender como a política funciona de verdade, precisamos olhar para três elementos que estão sempre nela presentes: o conflito, a decisão coletiva e o poder.
 
 Primeiro, o conflito. E calma, conflito aqui não é briga, necessariamente. É a diferença. Toda vez que duas ou mais pessoas têm ideias diferentes, interesses diferentes ou prioridades diferentes, já existe um conflito. Pode ser pequeno, como decidir o que vai tocar na caixa de som da festa, ou algo maior, como pensar o orçamento de uma cidade. O conflito é natural — e, na verdade, saudável. Porque ele mostra que somos diversos e que ninguém tem todas as respostas sozinho.
 
