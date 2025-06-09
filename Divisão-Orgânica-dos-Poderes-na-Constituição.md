@@ -56,3 +56,14 @@ Considerações Finais
 Basicamente, o princípio da separação de poderes colabora para reduzir as probabilidades de abuso de poder e corrupção, uma vez que haverá menos hipóteses, por exemplo, de uma lei totalitária ser aprovada, já que essa lei será analisada por outro poder.
 
 Esse foi o tema do vídeo de hoje, agradeço sua atenção e até breve!
+
+
+SLIDES
+![1](https://github.com/user-attachments/assets/46306ca2-a5de-4db7-ad12-66fa16e04f7d)
+![2](https://github.com/user-attachments/assets/e6386f2a-60a7-491b-99cc-22b5d79e0aeb)
+![3](https://github.com/user-attachments/assets/867dc414-7351-4927-8c1d-3ce806370a2e)
+![4](https://github.com/user-attachments/assets/4a14dcc7-f2f3-4a78-8eba-4dff1b243c17)
+![5](https://github.com/user-attachments/assets/c586d2d5-86ec-4417-95e4-071456e84540)
+![6](https://github.com/user-attachments/assets/ebc59be9-8d93-4ec4-ad66-032000c62906)
+![7](https://github.com/user-attachments/assets/f23ca2c1-8e3c-43c5-9d5a-569b138cee1b)
+
