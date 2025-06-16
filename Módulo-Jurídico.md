@@ -3,3 +3,11 @@
 # Módulo Jurídico
 
 ## Ementa
+
+## Programação
+
+| Left-Aligned | Center-Aligned | Right-Aligned |
+| :----------- |:--------------:| -------------:|
+| This         | is             | an            |
+| aligned      | text           | example       |
+| example      | table          | right         |
