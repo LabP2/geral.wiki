@@ -6,6 +6,6 @@
 
 ## Programação
 
-| Aula | Conteúdo Programático | CH Síncrona | CH Assíncrona | 
-| :-----------: |:--------------|:-------------:|:-------------:|
-| 1         |Divisão orgânica do Poder.| 1h/a  | X |
+| Aula      | Conteúdo Programático    | CH Síncrona   | CH Assíncrona | 
+| :-------: |:-------------------------|:-------------:|:-------------:|
+| 1         |Divisão orgânica do Poder.|1h/a           |X              |
