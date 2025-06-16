@@ -7,5 +7,6 @@
 ## Programação
 
 | Aula      | Conteúdo Programático    | CH Síncrona   | CH Assíncrona | 
-| :-------: |:-------------------------|:-------------:|:-------------:|
-| 1         |Divisão orgânica do Poder.|1h/a           |X              |
+|:-------:  |:-------------------------|:-------------:|:-------------:|
+|1          |Divisão orgânica do Poder.|1h/a           |X              |
+|2          |Poder Legislativo.        |X              |30min          |
