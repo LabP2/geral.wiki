@@ -12,3 +12,4 @@
 |2          |Poder Legislativo.        |X              |30min          |
 |3          |Separação Constitucional de Competências | X | 30min|
 |4          | Repartição constitucional de competências | X | 30min|
+|5     |  Iniciativa de Lei e Vício de Iniciativa de leis | X | 30min|
