@@ -6,8 +6,6 @@
 
 ## Programação
 
-| Left-Aligned | Center-Aligned | Right-Aligned |
-| :----------- |:--------------:| -------------:|
-| This         | is             | an            |
-| aligned      | text           | example       |
-| example      | table          | right         |
+| Aula | Conteúdo Programático | CH Síncrona | CH Assíncrona | 
+| :-----------: |:--------------|:-------------:|:-------------:|
+| 1         |Divisão orgânica do Poder.| 1h/a  | X |
