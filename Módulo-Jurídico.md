@@ -10,3 +10,4 @@
 |:-------:  |:-------------------------|:-------------:|:-------------:|
 |1          |Divisão orgânica do Poder.|1h/a           |X              |
 |2          |Poder Legislativo.        |X              |30min          |
+|3          |Separação Constitucional de Competências | X | 30min|
