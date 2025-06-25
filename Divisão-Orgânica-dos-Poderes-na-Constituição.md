@@ -57,6 +57,12 @@ Basicamente, o princípio da separação de poderes colabora para reduzir as pro
 
 Esse foi o tema do vídeo de hoje, agradeço sua atenção e até breve!
 
+Conheça o site do LabP²:
+![1](https://labp2.direito.ufmg.br/)
+
+Acesse o vídeo do YouTube:
+![2](https://www.youtube.com/watch?v=Rr-pSuTT3co)
+
 
 SLIDES
 ![1](https://github.com/user-attachments/assets/46306ca2-a5de-4db7-ad12-66fa16e04f7d)
