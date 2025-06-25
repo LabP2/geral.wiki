@@ -127,4 +127,10 @@ Política é sobre construir juntos o país em que a gente quer viver. E esse tr
 
 _Política é todo dia. E começa por você._
 
+Conheça o site do LabP²:
+[labp2.direito.ufmg.br](https://labp2.direito.ufmg.br/)
+
+Acesse o vídeo do YouTube:
+[YouTube - O que é Política?](https://www.youtube.com/watch?v=VXYHhxs-Avs&t=3s)
+
 **Slides:** https://gamma.app/docs/O-que-e-politica-37xzjqnoa8tfi6d
