@@ -58,10 +58,10 @@ Basicamente, o princípio da separação de poderes colabora para reduzir as pro
 Esse foi o tema do vídeo de hoje, agradeço sua atenção e até breve!
 
 Conheça o site do LabP²:
-![1](https://labp2.direito.ufmg.br/)
+[labp2.direito.ufmg.br](https://labp2.direito.ufmg.br/)
 
 Acesse o vídeo do YouTube:
-![2](https://www.youtube.com/watch?v=Rr-pSuTT3co)
+[YouTube - Divisão dos Poderes na CRBF/1988](https://www.youtube.com/watch?v=Rr-pSuTT3co)
 
 
 SLIDES
