@@ -112,3 +112,9 @@ O Estado organiza a vida coletiva, define regras, oferece serviços... e também
 Por isso, entender o que é o Estado é também entender como a nossa vida está profundamente conectada a ele — e como a gente pode e deve participar das decisões que ele toma. Quando a gente entende o que é o Estado, a gente também entende melhor os nossos direitos, deveres e o nosso poder como cidadãos.
 
 Se você curtiu esse vídeo, compartilha, comenta aí o que achou, e até a próxima!”
+
+Conheça o site do LabP²:
+[labp2.direito.ufmg.br](https://labp2.direito.ufmg.br/)
+
+Acesse o vídeo do YouTube:
+[YouTube - O que é Política?](https://www.youtube.com/watch?v=V4MAT1bjihU)
