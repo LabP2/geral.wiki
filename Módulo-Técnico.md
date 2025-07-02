@@ -19,3 +19,5 @@ O módulo técnico do curso de SAPL visa capacitar os participantes no entendime
 | 08 | Normas Jurídicas: Articulação, Compilação e Visualizações (inserção de normas jurídicas, articulação de textos, compilação - alterações, revogações, acréscimos - e diferentes modos de visualização - TMS, TMI, TVL, TVT). | X | 30min/aula | 
 | 09 | Transparência e Acesso à Informação: Relatórios e Ferramentas de Consulta (geração de relatórios - produção legislativa, presença -, consulta pública e funcionalidades do LexML). | X | 30min/aula | 
 | 10 | Discussão, Estudos de Caso e Encerramento do Módulo: Sessão de perguntas e respostas, discussão de estudos de caso reais ou simulados sobre o uso do SAPL, melhores práticas na gestão política com o SAPL e feedback do módulo e orientações para próximos passos. | 1h/aula | X |
+
+[COMPLETAR O MÓDULO TÉCNICO COM A PARTE DE ADMINISTRAÇÃO DO SISTEMA: PERMISSÃO X USUÁRIO]
