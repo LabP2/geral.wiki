@@ -26,11 +26,11 @@ Segundo o Senado Federal,
 “O SAPL é a ferramenta desenvolvida pelo Programa Interlegis para informatizar e agilizar o Processo Legislativo nas Câmaras Municipais e Assembleias Legislativas, sem custos para as Casas.
 
 Principais Funcionalidades:
-Elaboração e tramitação de proposições;
-Organização de sessões plenárias;
-Manutenção da base de leis;
-Consultas sobre mesa diretora, comissões e votações;
-Acompanhamento da produção legislativa pelos cidadãos.
+* Elaboração e tramitação de proposições;
+* Organização de sessões plenárias;
+* Manutenção da base de leis;
+* Consultas sobre mesa diretora, comissões e votações;
+* Acompanhamento da produção legislativa pelos cidadãos.
 
 O SAPL facilita o trabalho de parlamentares e servidores e aumenta a transparência, permitindo que os cidadãos acompanhem o processo legislativo e consultem a legislação vigente.”
 Operando o Módulo Técnico do SAPL (Aulas 1 a 5)
