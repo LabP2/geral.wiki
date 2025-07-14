@@ -20,7 +20,6 @@ O módulo técnico do curso de SAPL visa capacitar os participantes no entendime
 | 09 | Transparência e Acesso à Informação: Relatórios e Ferramentas de Consulta (geração de relatórios - produção legislativa, presença -, consulta pública e funcionalidades do LexML). | X | 30min/aula | 
 | 10 | Discussão, Estudos de Caso e Encerramento do Módulo: Sessão de perguntas e respostas, discussão de estudos de caso reais ou simulados sobre o uso do SAPL, melhores práticas na gestão política com o SAPL e feedback do módulo e orientações para próximos passos. | 1h/aula | X |
 
-
 MÓDULO TÉCNICO SAPL
 
 Segundo o Senado Federal,
@@ -162,7 +161,7 @@ Na barra de menu horizontal superior, clique em "Sistema".
 No menu suspenso, clique em "Tabelas Auxiliares".
 Você verá todo o menu de configurações do sistema, divididos em módulos.
 
-2.1. Cadastro da Casa Legislativa: LABP2 / VETUSTÓPOLIS DE MINAS
+2.1. CADASTRO DA CASA LEGISLATIVA: LABP2 / VETUSTÓPOLIS DE MINAS
 Conceito de Casa Legislativa: Câmara ou assembleia do Poder Legislativo em cada esfera político-administrativa (federal, estadual, distrital e municipal). (Congresso Nacional, Glossário de Termos Legislativos)
 Esta etapa permite inserir as informações básicas e de contato da sua Casa Legislativa no sistema.
 
@@ -185,7 +184,7 @@ Telefone, Logotipo¹, Fax, Homepage, E-mail, Informação Geral etc. (preencha c
 ¹Logotipo:
 Clique em [Escolher arquivo] para fazer o upload do logotipo da sua Casa Legislativa.
 Clique sempre no botão [Salvar] após o preenchimento.
-2.2. Configurações da Aplicação
+2.2. CONFIGURAÇÕES DA APLICAÇÃO
 Esta seção permite personalizar o comportamento do SAPL em relação à visibilidade de documentos, protocolo, estatísticas e painel eletrônico.
 Passo a passo:
 1. Em [CONFIGURAÇÕES GERAIS], selecione:
@@ -275,13 +274,35 @@ Preencha “Chave pública gerada pelo Google Recaptcha”;
 Preencha “Chave privada gerada pelo Google Recaptcha”.
 Acesse https://www.google.com/recaptcha para configurar um Recaptcha para sua casa legislativa. Com Recaptcha configurado seu sapl disponibilizará Acompanhamentos de Matérias e Documentos Administrativos e Recuperação de Senha pela opção "Esqueceu sua Senha" na tela de login. Esta melhoria na foi necessária com o intuito de coibir recorrentes ataques ao serviço de email.
 
+2.3. AUTORES
+Para que os Parlamentares, as Comissões, o Chefe do Poder Executivo e demais legitimados externos possam dar entrada em proposições no SAPL, é necessário que os mesmos sejam autores e usuários do Sistema. Esta tabela de autores já virá alimentada caso já tenham sido inseridos os respectivos parlamentares e comissões. Os demais, como o chefe do poder executivo, por exemplo, não estarão contemplados. Vamos alimentar primeiramente a tabela Tipo de Autor, para inserir o cargo “Chefe do Poder Executivo”. Logo após, retornaremos nesta tabela Autor para inserir o nome do chefe do poder executivo (Ex: Álvaro Damião) Falaremos sobre a criação de usuários no capítulo Administração do SAPL.
+
+2.4. TIPOS DE AUTORES
+Não cadastre tipos de autores que sejam semelhantes aos que já existem no SAPL.
+Os "Tipos de Autor" exibidos na tabela ao lado são fixos no sistema, pois já estão registrados corretamente em suas categorias específicas.
+Por isso, evite criar duplicatas com nomes diferentes mas significados semelhantes.
+Por exemplo: se já existe o tipo "Parlamentar" no SAPL, não cadastre outros como "Vereador" ou "Parlamentar" novamente.
+Regra prática: se o tipo que você pretende cadastrar já aparece na tabela à esquerda - mesmo que com outra palavra, mas com o mesmo sentido - não deve ser adicionado.
+Passo a Passo: Cadastro de Tipo de Autor e Autor no SAPL
+1. Acesse o menu "Sistema":
+No menu horizontal superior, clique na opção "Sistema" (à direita da tela).
+2. Vá até "Tabelas Auxiliares":
+No menu que se abrir, clique em "Tabelas Auxiliares".
+3. Configure o Tipo de Autor:
+Em "Configurações Gerais", clique em "Tipo de Autor".
+Depois, clique no botão [Adicionar Tipo de Autor Externo ao SAPL].
+Na tela que se abrir, digite a descrição: "Chefe do Poder Executivo".
+Clique em "Salvar".
 
 
-
-
-
-
-
+4. Cadastre o Autor:
+Ainda em "Configurações Gerais", clique agora em "Autor".
+Clique em [Adicionar Autor].
+No campo "Tipo de Autor", selecione "Chefe do Poder Executivo".
+Em "Nome do Autor", digite: "Tomé de Souza".
+No campo "Cargo", digite: "Prefeito" ou "Governador", conforme o caso.
+Em "Controle de acesso", selecione: "Autor sem Usuário de Acesso ao SAPL" (por enquanto).
+Por fim, clique em "Salvar".
 2.2. Cadastro de Legislaturas
 Conceito de Legislatura: é o período de funcionamento do Poder Legislativo com duração de quatro anos, que vai da posse dos parlamentares, no dia 1º de fevereiro do ano seguinte à eleição parlamentar, até a posse dos eleitos na eleição subsequente (31 de janeiro do ano seguinte à próxima eleição federal). Cada legislatura contém quatro sessões legislativas ordinárias. (Congresso Nacional, Glossário de Termos Legislativos). Ou seja, uma Legislatura corresponde ao período de 4 (quatro) anos de mandato dos parlamentares, período esse no qual se desenvolvem as atividades legislativas. No SAPL, é fundamental que as legislaturas estejam cadastradas corretamente para organizar os mandatos.
 Outros conceitos
@@ -674,3 +695,4 @@ Inovação introduzida pela Lei nº 14.208/2021, as federações podem ser forma
 Justamente por esse caráter mais permanente e pela sua abrangência nacional, a tendência é que se reúnam em federações legendas com afinidade programática, o que não necessariamente ocorre nas coligações. A união pode funcionar como um teste para eventual fusão ou incorporação.
 A aliança formada por meio de federações vale tanto para eleições majoritárias (para a Presidência da República, Senado Federal, governos de estado ou prefeituras) quanto proporcionais (para a Câmara dos Deputados, Assembleias Legislativas e Câmaras Municipais).
 Existem atualmente  três federações, que tiveram seu registro deferido em maio de 2022 e, portanto, têm o prazo mínimo de duração até maio de 2026: Federação Brasil da Esperança (PT, PCdoB e PV), Federação PSDB Cidadania e Federação PSOL Rede.
+
