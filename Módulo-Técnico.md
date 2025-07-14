@@ -33,41 +33,57 @@ Principais Funcionalidades:
 * Acompanhamento da produção legislativa pelos cidadãos.
 
 O SAPL facilita o trabalho de parlamentares e servidores e aumenta a transparência, permitindo que os cidadãos acompanhem o processo legislativo e consultem a legislação vigente.”
+
 Operando o Módulo Técnico do SAPL (Aulas 1 a 5)
+
 Este material foi elaborado para guiar você, passo a passo, nas funcionalidades essenciais do Sistema de Apoio ao Processo Legislativo (SAPL), com base no currículo do Módulo Técnico. Utilizaremos exemplos práticos para facilitar o aprendizado.
-Objetivo Geral: Capacitar você a compreender e utilizar as funcionalidades do Sistema de Apoio ao Processo Legislativo (SAPL) diretamente relacionadas ao funcionamento político das Casas Legislativas.
+
+**Objetivo Geral**: Capacitar você a compreender e utilizar as funcionalidades do Sistema de Apoio ao Processo Legislativo (SAPL) diretamente relacionadas ao funcionamento político das Casas Legislativas.
+
 Ao final desse módulo, você deverá ser capaz de operar as principais funcionalidades do SAPL, incluindo a elaboração e tramitação de proposições, organização de sessões plenárias, manutenção da base legal e acompanhamento do processo legislativo, promovendo mais eficiência, transparência e participação cidadã no âmbito das Casas Legislativas.
 
 Outros modelos de informatização e do Processo Legislativo nas Câmaras Municipais e Assembleias Legislativas:
+
 [Portal Modelo](https://www12.senado.leg.br/interlegis/produtos/portal-modelo): O Portal Modelo do Senado Federal é uma ferramenta gratuita e de código aberto desenvolvida pelo Programa Interlegis, que visa oferecer um modelo de portal para casas legislativas, facilitando a criação e gestão de seus sites oficiais. Ele fornece uma plataforma para que as casas legislativas publiquem informações sobre seus trabalhos, processos legislativos e contato com o cidadão, de forma transparente e em conformidade com a legislação brasileira.
+
 [Nuvem Legislativa](https://www.nuvemlegislativa.com.br/): A Nuvem Legislativa é um conjunto de serviços e soluções que foram planejadas e desenvolvidas para suprir inúmeras necessidades das Câmaras Municipais relacionadas à tecnologia da informação. Utilizando o conceito da computação em nuvem e software como serviço, a Nuvem Legislativa fornece para as Câmaras Municipais várias ferramentas que proporcionam ao poder legislativo municipal: Redução de custo com economia de papel; Maior agilidade e organização na execução das tarefas diárias relacionadas ao processo legislativo; Interação e comunicação direta com a população; Total transparência dos atos administrativos e legislativos atendendo às exigências do Ministério Público e TCE’s.
+
 [Legiflow](https://www.legiflow.com.br/): Desenvolvido pela Govsys, no mercado de software desde 2007, o Legiflow é fácil de usar, modular, possui um suporte rápido e eficiente e é ajustado especialmente para atender as necessidades de qualquer tamanho de Câmara Municipal de Vereadores, de 1 usuário à centenas de usuários.
+
 [Legisoft](https://www.legisoft.com.br/): software de gerenciamento e gestão de processo legislativo, totalmente desenvolvido no moderno conceito de cloud computing, ou seja, um sistema web especialmente pensado para melhorar as rotinas administrativas de câmaras municipais.
-A COMPLETAR
-
-
 
 
 Aula 01: Boas-Vindas e Introdução ao Módulo Técnico do SAPL
 Conteúdo Programático: O SAPL como pilar da transparência legislativa e visão geral da estrutura do Poder Legislativo e sua representação no SAPL.
+
 1.1. O que é o SAPL e por que ele é importante?
 O SAPL (Sistema de Apoio ao Processo Legislativo) é uma ferramenta desenvolvida pelo Programa Interlegis do Senado Federal para informatizar e modernizar o Poder Legislativo no Brasil. Ele é gratuito para as casas legislativas e simplifica a atividade de parlamentares e servidores.
 Sua importância reside em ser um pilar da transparência legislativa. Ele permite que os cidadãos acompanhem o processo legislativo e pesquisem a legislação municipal ou estadual, tornando a atuação da Câmara mais acessível e fiscalizável.
+
 1.2. Visão Geral da Estrutura do Poder Legislativo no SAPL
 O SAPL é organizado em módulos que refletem a estrutura e as funções de uma Casa Legislativa. Pense neles como as diferentes "salas" ou "setores" da Câmara, cada um com um propósito específico.
+
 Como visualizar no SAPL (Passo a passo):
+
 Acesse o site da Câmara Municipal de VETUSTÓPOLIS DE MINAS:
+
 Abra seu navegador de internet e digite: https://sapl.direito.ufmg.br/sistema/.
+
 Este site utiliza o SAPL para sua gestão legislativa, então é um ótimo exemplo real.
+
 Explore os principais ícones/módulos na página inicial:
+
 Na página inicial, você verá vários ícones que representam os módulos principais do SAPL. Eles são as portas de entrada para as diferentes informações e funcionalidades.
+
 Mesa Diretora: Permite consultar informações sobre os membros da Mesa Diretora da Câmara, que são os responsáveis pela direção dos trabalhos legislativos.
+
 O que é Mesa Diretora?
 A Mesa Diretora é o órgão responsável pela direção e organização dos trabalhos legislativos e administrativos de uma casa legislativa, como uma Câmara Municipal, Assembleia Legislativa, Câmara Dos Deputados Ou Senado Federal. Ela é composta por membros eleitos pelos próprios parlamentares, como vereadores, deputados e senadores, para um mandato geralmente de dois anos. A Mesa Diretora desempenha um papel crucial na organização e funcionamento da casa legislativa, garantindo que os trabalhos sejam realizados de forma eficiente e transparente. Geralmente ela é composta, a depender do regimento, por um presidente, vice-presidente(s) e secretário(s).
 	Em resumo, é o órgão de direção dos trabalhos legislativos e dos serviços administrativos da Casa Legislativa.  Está elencado na CF, arts. 57, § 4º, e 58, § 1º; RICD, arts. 5º, 6º, 7º, 8º, 14 e 15; RISF, arts. 46, 73, 77 e 98. Sinônimo: Comissão Diretora. (Congresso Nacional, Glossário de Termos Legislativos).
 
 
 Comissões: Exibe dados sobre as Comissões Permanentes e Temporárias, suas composições e atividades.
+
 O que são Comissões?
 Órgão parlamentar formado por uma parte dos integrantes da Casa Legislativa, constituído na forma do respectivo regimento para o exercício de uma série de atribuições relevantes do processo legislativo e das atividades de fiscalização e controle da Administração Pública. Em plano federal, está elencado na CF, art. 58; RCCN, arts. 9º a 21; RICD, arts. 22 a 64; RISF, arts. 71 a 153. (Congresso Nacional, Glossário de Termos Legislativos).
 Órgão técnico, integrado por parcela dos parlamentares, com a finalidade de discutir e votar proposições e exercer tarefas fiscalizatórias de atribuição do Poder Legislativo. É nas comissões que acontecem as audiências públicas, reuniões que promovem maior interação entre sociedade e Casa legislativa durante a elaboração das leis. Por determinação da Constituição Federal, na formação de cada comissão busca-se a representação proporcional dos partidos ou dos blocos parlamentares que participam da respectiva Casa. Há um tipo especial de comissão, a comissão parlamentar de inquérito, com características diferenciadas. (SATHLER, 2020).
@@ -100,23 +116,28 @@ Comissão Mista de Medida Provisória (CMMPV)
 Comissão temporária destinada a emitir parecer às Medidas Provisórias adotadas pelo Chefe do Executivo sobre matérias não orçamentárias. São comissões temporárias cujo prazo de funcionamento acompanha a vigência da medida provisória (por exemplo, na CD é até cento e vinte dias, ou seja, depende do RI), podendo seu funcionamento se estender por mais sessenta dias para edição de decreto legislativo que regule as relações jurídicas praticadas durante a vigência de MPV, caso tenha sido rejeitada ou perdido a eficácia por decurso de prazo ou, ainda, quando aprovada na forma de Projeto de Lei de Conversão (texto final de uma medida provisória (MP) que foi aprovada pela Casa Legislativa, com ou sem alterações, e que se destina a se tornar uma lei).
 
 Parlamentares: Contém o cadastro dos vereadores, com seus mandatos, filiações partidárias e produção legislativa.
+
 O que são Parlamentares?
 	Membro do Parlamento que, em determinada Casa Legislativa, corresponde ao Vereador, Deputado Estadual, Deputado Federal ou ao Senador da República. É utilizado também para qualificar o que pertence ou é relativo ao Parlamento, como, por exemplo, recesso parlamentar.
 
 Pautas das Sessões: Mostra as agendas das sessões plenárias (o que será discutido e votado).
+
 O que são Pautas das Sessões?
 Relação das proposições ou de outros assuntos a serem apreciados em uma determinada reunião de comissão ou sessão do Plenário. (Congresso Nacional, Glossário de Termos Legislativos).
 
 Sessão Plenária: Permite acessar informações detalhadas sobre as sessões que já ocorreram ou estão em andamento.
+
 O que é Sessão Plenária?
 Evento em que os parlamentares reúnem-se em colegiado para debate ou deliberação de proposições em Plenário, ou ainda para o exercício de outras competências previstas na Constituição Federal e no regimento de cada Casa.
 
 Matérias Legislativas: Aqui você pode pesquisar por todos os documentos que tramitam na Câmara, como Projetos de Lei, Decretos, etc.
+
 O que são Matérias Legislativas?
 Matéria legislativa refere-se ao conjunto de proposições, projetos, e emendas que são discutidos e deliberados dentro de uma câmara municipal, com o objetivo de criar, alterar ou revogar leis municipais. Elas podem incluir projetos de lei, projetos de resolução, projetos de decreto legislativo, emendas, requerimentos, indicações, dentre várias outros exemplos a depender do município ou estado.
+
 É válido entrar nos conceitos de:
-Matéria: termo genérico que indica assunto objeto de apreciação ou discurso na Casa Legislativa;
-Proposição: Denominação genérica de toda matéria submetida à apreciação da Casa Legislativa.
+* * Matéria: termo genérico que indica assunto objeto de apreciação ou discurso na Casa Legislativa;
+* * Proposição: Denominação genérica de toda matéria submetida à apreciação da Casa Legislativa.
 
 Normas Jurídicas: Contém o texto das leis e outras normas já aprovadas e publicadas.
 O que são Normas Jurídicas
