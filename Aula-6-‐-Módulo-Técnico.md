@@ -425,5 +425,7 @@ _Composição:_ Este campo obrigatório serve para selecionar a composição esp
 
 _Parlamentar:_ Este campo obrigatório é para selecionar o nome do parlamentar que está sendo designado como relator da matéria.
 
+https://docs.google.com/document/d/11ajg7M2UYMRvY7bsMXTOml7ca3PskyOmAZV4qdRawY0/edit?usp=sharing
+
 
 
