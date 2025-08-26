@@ -31,7 +31,7 @@
 6. Dependência tecnológica
 * O portal da transparência é próprio ou terceirizado?
 * Se terceirizado, qual a empresa responsável?
-* Existem contratos vigentes de sistemas digitais?
+* Existem contratos vigentes de sistemas digitais? Se sim, liste:
 * > Nome da empresa contratada
 * > Objeto do contrato (site, portal, transmissão, gestão legislativa etc.)
 * > Valor do contrato (R$)
