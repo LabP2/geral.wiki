@@ -9,7 +9,7 @@ O módulo técnico do curso de SAPL visa capacitar os participantes no entendime
 
 | Aula      | Conteúdo Programático    | CH Síncrona   | CH Assíncrona | 
 |:-------:  |:-------------------------|:-------------:|:-------------:|
-| 01 | Boas-vindas e Introdução ao Módulo Político do SAPL: O SAPL como pilar da transparência legislativa e visão geral da estrutura do Poder Legislativo e sua representação no SAPL. | 1h/aula | X |
+| 01 | Boas-vindas e Introdução ao Módulo Técnico do SAPL: O SAPL como pilar da transparência legislativa e visão geral da estrutura do Poder Legislativo e sua representação no SAPL. | 1h/aula | X |
 | 02 | Módulo Parlamentares: Cadastro e Gestão, incluindo cadastro de parlamentares, legislaturas, filiação partidária e situações de suplência/afastamento. | X | 30min/aula |
 | 03 | Módulo Mesa Diretora: Composição e Funções, incluindo configuração de sessões legislativas, cargos da mesa e composição da Mesa Diretora no sistema. | X | 30min/aula |
 | 04 | Módulo Comissões: Tipos, Cargos e Composição, incluindo cadastramento de tipos de comissão, cargos e composição dos membros. | X | 30min/aula | 
