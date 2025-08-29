@@ -101,6 +101,8 @@ Para alterar, clique na letra correspondente à esquerda do tipo, e em seguida, 
 Auxiliares]. No Módulo Normas Jurídicas, clique em [Assunto de Norma Jurídica].
 Após clicar em Assunto de Norma Jurídica, clique em [Adicionar assunto de Norma Jurídica] e insira os dados conforme tabela abaixo. Após cada inclusão, clique em [Salvar].
 Exemplo:
+<img width="759" height="182" alt="Temas" src="https://github.com/user-attachments/assets/2538b0a5-7a30-4a1c-9d5f-7e1e942bd632" />
+
 
 ### COMO RELACIONAR NORMAS
 	O relacionamento entre normas se dá quando ocorre alteração, revogação, regulamentação, suspensão, etc. de uma norma por outra. A seguir, um exemplo:
