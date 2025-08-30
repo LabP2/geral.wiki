@@ -8,7 +8,61 @@
 **4. Articulação e compilação de Normas Jurídicas (inserção de normas jurídicas, articulação de textos, compilação - alterações, revogações, acréscimos - e diferentes modos de visualização - TMS, TMI, TVL, TVT).**
 
 **5. Criando uma proposição em Texto Articulado.**
+<br/>
+<br/>
+# SUMÁRIO<br/>
+**1. ENTENDENDO A LEI COMPLEMENTAR N°. 95 DE 1998.**<br/><br/>
 
+**2. NORMAS JURÍDICAS**<br/>
+2.1. COMO ADICIONAR UMA NORMA JURÍDICA<br/>
+2.2. COMO ADICIONAR OS TIPOS DE NORMA JURÍDICA<br/>
+2.3. COMO ADICIONAR UM TIPO DE VÍNCULO<br/>
+2.4. COMO ADICIONAR UM ASSUNTO DE NORMA JURÍDICA<br/>
+2.5. COMO RELACIONAR NORMAS<br/><br/>
+
+**3. PREPARANDO O SAPL PARA A ARTICULAÇÃO E COMPILAÇÃO DE TEXTOS LEGAIS**<br/>
+3.1. CONFIGURAÇÕES GERAIS DE ARTICULAÇÃO/COMPILAÇÃO NO SAPL<br/>
+3.2. CONFIGURAÇÃO DO MÓDULO TEXTO ARTICULADO<br/>
+3.3. CONFIGURAÇÃO DE TEXTOS ARTICULADOS PARA PROPOSIÇÕES<br/>
+3.3.1. ASSOCIAÇÃO DOS TIPOS DE PROPOSIÇÕES COM O TIPO DE TEXTO ARTICULADO<br/>
+3.4. CONFIGURAÇÃO DE TEXTOS ARTICULADOS PARA MATÉRIAS LEGISLATIVAS<br/>
+3.5. CONFIGURAÇÃO DE TEXTOS ARTICULADOS PARA NORMAS JURÍDICAS<br/><br/>
+
+**4. ARTICULAÇÃO E COMPILAÇÃO DE NORMAS JURÍDICAS**<br/>
+**4.1. ARTICULANDO UMA LEI ORDINÁRIA (LEI ORIGINAL)**<br/>
+4.1.1. Primeira articulação - ementa e preâmbulo<br/>
+4.1.2. Segunda articulação – parte normativa<br/>
+4.1.3. Terceira articulação – fechamento<br/>
+4.1.4. Dispositivo de vigência<br/>
+4.1.5. Publicação do texto articulado da lei<br/><br/>
+**4.2. ARTICULAÇÃO E COMPILAÇÃO DE LEI**<br/>
+4.2.1. ALTERAÇÃO DE REDAÇÃO DE DISPOSITIVO DE UMA LEI<br/>
+4.2.1.1. Primeira articulação - ementa e preâmbulo<br/>
+4.2.1.2. Segunda articulação – parte normativa<br/>
+4.2.1.3. Publicação da lei modificadora<br/><br/>
+**4.2.2. REVOGAÇÃO DE DISPOSITIVO DE UMA LEI**<br/>
+4.2.2.1. Primeira articulação - ementa e preâmbulo<br/>
+4.2.2.2. Segunda articulação - parte normativa<br/>
+4.2.2.3. Terceira articulação - fechamento<br/>
+4.2.2.4. Publicação da lei de revogação<br/><br/>
+**4.2.3. ACRÉSCIMO DE DISPOSITIVO DE UMA LEI**<br/>
+4.2.3.1. Primeira articulação - ementa e preâmbulo<br/>
+4.2.3.2. Segunda articulação - parte normativa<br/>
+4.2.3.3. Terceira articulação - fechamento<br/>
+4.2.3.4. Publicação da lei de acréscimo<br/><br/>
+**4.2.4. LINHA DO TEMPO**<br/><br/>
+**4.2.5. VISUALIZAÇÕES DO TEXTO COMPILADO**<br/>
+4.2.5.1. TMS - Texto Multi vigente Sequencial<br/>
+4.2.5.2. TMI – Texto Multi vigente Integrado<br/>
+4.2.5.3. TVL – Texto Vigente com Links<br/>
+4.2.5.4. TVT – Texto Vigente<br/><br/>
+**4.2.6. EDIÇÃO DE DISPOSITIVO, NOTAS E VIDES**<br/>
+4.2.6.1. Edição de dispositivos<br/>
+4.2.6.2. Nota<br/>
+4.2.6.3. Vide<br/><br/>
+
+**5. CRIANDO UMA PROPOSIÇÃO EM TEXTO ARTICULADO**<br/>
+<br/>
 
 #  1. ENTENDENDO A LEI COMPLEMENTAR N°. 95 DE 1998.
 Dispõe sobre a elaboração, a redação, a alteração e a consolidação das leis, conforme determina o parágrafo único do art. 59 da CRFB/1988.
