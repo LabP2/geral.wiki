@@ -59,7 +59,7 @@
 **4.2.6. EDIÇÃO DE DISPOSITIVO, NOTAS E VIDES**<br/>
 4.2.6.1. Edição de dispositivos<br/>
 4.2.6.2. Nota<br/>
-4.2.6.3. Vide<br/><br/>
+4.2.6.3. Vide<br/>
 
 **5. CRIANDO UMA PROPOSIÇÃO EM TEXTO ARTICULADO**<br/>
 <br/>
