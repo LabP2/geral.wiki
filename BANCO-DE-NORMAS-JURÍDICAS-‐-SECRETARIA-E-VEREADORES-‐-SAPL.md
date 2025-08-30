@@ -1,157 +1,173 @@
-# BANCO DE NORMAS JURÍDICAS - SECRETARIA E VEREADORES - SAPL
+# O QUE VOCÊ VAI APRENDER?
+**1. Entender a Lei Complementar n°. 95 de 1998 sobre a elaboração, a redação, a alteração e a consolidação das leis, conforme determina o parágrafo único do art. 59 da Constituição Federal, e estabelece normas para a consolidação dos atos normativos que menciona.**
 
-## O QUE VOCÊ VAI APRENDER?
-1.	Entender a Lei Complementar n°. 95 de 1998 sobre a elaboração, a redação, a alteração e a consolidação das leis, conforme determina o parágrafo único do art. 59 da Constituição Federal, e estabelece normas para a consolidação dos atos normativos que menciona.
-2.	Normas Jurídicas
-3.	Articulação, Compilação e Visualizações (inserção de normas jurídicas, articulação de textos, compilação - alterações, revogações, acréscimos - e diferentes modos de visualização - TMS, TMI, TVL, TVT).
+**2. Como adicionar e relacionar Normas Jurídicas no SAPL.**
 
-## 1. ENTENDENDO A LEI COMPLEMENTAR N°. 95 DE 1998.
+**3. Preparando e configurando o SAPL para a articulação e compilação de Textos Legais.**
+
+**4. Articulação e compilação de Normas Jurídicas (inserção de normas jurídicas, articulação de textos, compilação - alterações, revogações, acréscimos - e diferentes modos de visualização - TMS, TMI, TVL, TVT).**
+
+**5. Criando uma proposição em Texto Articulado.**
+
+
+#  1. ENTENDENDO A LEI COMPLEMENTAR N°. 95 DE 1998.
 Dispõe sobre a elaboração, a redação, a alteração e a consolidação das leis, conforme determina o parágrafo único do art. 59 da CRFB/1988.
 
-Art. 59. O processo legislativo compreende a elaboração de:
-I - emendas à Constituição;
-II - leis complementares;
-III - leis ordinárias;
-IV - leis delegadas;
-V - medidas provisórias;
-VI - decretos legislativos;
-VII - resoluções.
-Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis.
+_Art. 59. O processo legislativo compreende a elaboração de:_
 
+_I - emendas à Constituição;_
+
+_II - leis complementares;_
+
+_III - leis ordinárias;_
+
+_IV - leis delegadas;_
+
+_V - medidas provisórias;_
+
+_VI - decretos legislativos;_
+
+_VII - resoluções._
+
+_Parágrafo único. Lei complementar disporá sobre a elaboração, redação, alteração e consolidação das leis._
+<br/>
+<br/>
+  
 Sobre a numeração das leis, deverá observar os seguintes critérios:
+
 I - as emendas à Constituição Federal terão sua numeração iniciada a partir da promulgação da Constituição;
+
 II - as leis complementares, as leis ordinárias e as leis delegadas terão numeração sequencial em continuidade às séries iniciadas em 1946.
-
-
-### SOBRE AS TÉCNICAS DE ELABORAÇÃO, REDAÇÃO E ALTERAÇÃO DAS LEIS
-### ESTRUTURA DAS LEIS
+<br/>
+<br/>
+  
+## SOBRE AS TÉCNICAS DE ELABORAÇÃO, REDAÇÃO E ALTERAÇÃO DAS LEIS
+### I. ESTRUTURA DAS LEIS
 A lei será estruturada em três partes básicas:
-PARTE PRELIMINAR: a epígrafe, a ementa, o preâmbulo, o enunciado do objeto e a indicação do âmbito de aplicação das disposições normativas.
-PARTE NORMATIVA: o texto das normas de conteúdo substantivo relacionadas com a matéria regulada.
-PARTE FINAL: as disposições pertinentes às medidas necessárias à implementação das normas de conteúdo substantivo, às disposições transitórias, se for o caso, a cláusula de vigência e a cláusula de revogação, quando couber.
+<br/>
+**PARTE PRELIMINAR:** a epígrafe, a ementa, o preâmbulo, o enunciado do objeto e a indicação do âmbito de aplicação das disposições normativas.
+<br/>
+**PARTE NORMATIVA:** o texto das normas de conteúdo substantivo relacionadas com a matéria regulada.<br/>
+**PARTE FINAL:** as disposições pertinentes às medidas necessárias à implementação das normas de conteúdo substantivo, às disposições transitórias, se for o caso, a cláusula de vigência e a cláusula de revogação, quando couber.<br/>
 
-### ELEMENTOS
-EPÍGRAFE: será escrita com letras maiúsculas com identificação numérica única da lei e o título designativo da espécie normativo, com o número respectivo e pelo ano de promulgação.
-Exemplo: “LEI COMPLEMENTAR No 95, DE 26 DE FEVEREIRO DE 1998”.
+### II. ELEMENTOS
+**EPÍGRAFE:** será escrita com letras maiúsculas com identificação numérica única da lei e o título designativo da espécie normativo, com o número respectivo e pelo ano de promulgação.<br/>
+Exemplo: “LEI COMPLEMENTAR No 95, DE 26 DE FEVEREIRO DE 1998”.<br/>
 
-EMENTA: será escrita de forma a realçar e explicitar concisamente o objeto da lei.
+**EMENTA:** será escrita de forma a realçar e explicitar concisamente o objeto da lei.<br/>
 Exemplo: “Dispõe sobre a elaboração, a redação, a alteração e a consolidação das leis, conforme determina o parágrafo único do art. 59 da Constituição Federal, e estabelece normas para a consolidação dos atos normativos que menciona”.
 
-PREÂMBULO: Identifica o órgão, a instituição ou a autoridade competente para a prática do ato (decretar, sancionar, promulgar etc.) e, quando cabível, a sua base legal. No caso da Constituição, o preâmbulo enuncia valores e fundamentos que embasam a promulgação do texto constitucional.
-Exemplo: “O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:” (LEI Nº 11.884, DE 11 DE AGOSTO DE 2025 que acrescenta inciso ao Anexo Único da Lei nº 8.762/04, que "Dispõe sobre o Calendário Oficial de Festas e Eventos do Município").
+**PREÂMBULO:** Identifica o órgão, a instituição ou a autoridade competente para a prática do ato (decretar, sancionar, promulgar etc.) e, quando cabível, a sua base legal. No caso da Constituição, o preâmbulo enuncia valores e fundamentos que embasam a promulgação do texto constitucional.<br/>
+Exemplo: “O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei:” (LEI Nº 11.884, DE 11 DE AGOSTO DE 2025 que acrescenta inciso ao Anexo Único da Lei nº 8.762/04, que "Dispõe sobre o Calendário Oficial de Festas e Eventos do Município").<br/>
 
-PRIMEIRO ARTIGO DA LEI: deverá indicar o objeto da lei e o respectivo âmbito de aplicação, observados os seguintes princípios:
-I.  Exceto as codificações, cada lei tratará de um único objeto.
-II. A lei não conterá matéria estranha a seu objeto ou a este não vinculada por afinidade, pertinência ou conexão.
+**PRIMEIRO ARTIGO DA LEI:** deverá indicar o objeto da lei e o respectivo âmbito de aplicação, observados os seguintes princípios:<br/>
+I.  Exceto as codificações, cada lei tratará de um único objeto.<br/>
+II. A lei não conterá matéria estranha a seu objeto ou a este não vinculada por afinidade, pertinência ou conexão.<br/>
 III. O âmbito de aplicação da lei será estabelecido de forma tão específica quanto o possibilite o conhecimento técnico ou científico da área respectiva
-VI. O mesmo assunto não poderá ser disciplinado por mais de uma lei, exceto quando a subsequente se destine a complementar lei considerada básica, vinculando-se a esta por remissão expressa.
-Exemplo: Art. 1º Esta lei institui o Estatuto do Desenvolvimento Econômico do Município, que estabelece normas para proteger a livre iniciativa e o livre exercício da atividade econômica e dispõe sobre o papel do Município como agente normativo, regulador e fiscalizador (LEI Nº 11.885, DE 12 DE AGOSTO DE 2025. Institui o Estatuto do Desenvolvimento Econômico do Município. O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei).
+VI. O mesmo assunto não poderá ser disciplinado por mais de uma lei, exceto quando a subsequente se destine a complementar lei considerada básica, vinculando-se a esta por remissão expressa.<br/>
+Exemplo: Art. 1º Esta lei institui o Estatuto do Desenvolvimento Econômico do Município, que estabelece normas para proteger a livre iniciativa e o livre exercício da atividade econômica e dispõe sobre o papel do Município como agente normativo, regulador e fiscalizador (LEI Nº 11.885, DE 12 DE AGOSTO DE 2025. Institui o Estatuto do Desenvolvimento Econômico do Município. O povo do Município de Belo Horizonte, por seus representantes, decreta e eu sanciono a seguinte Lei).<br/>
 
-VIGÊNCIA: deverá ser indicada de forma expressa e de modo a contemplar prazo razoável para que dela se tenha amplo conhecimento, reservada a cláusula "entra em vigor na data de sua publicação" para as leis de pequena repercussão.
-DETALHES: A contagem do prazo para entrada em vigor das leis que estabeleçam período de vacância far-se-á com a inclusão da data da publicação e do último dia do prazo, entrando em vigor no dia subsequente à sua consumação integral.
-As leis que estabeleçam período de vacância deverão utilizar a cláusula ‘esta lei entra em vigor após decorridos (o número de) dias de sua publicação oficial.
+**VIGÊNCIA:** deverá ser indicada de forma expressa e de modo a contemplar prazo razoável para que dela se tenha amplo conhecimento, reservada a cláusula "entra em vigor na data de sua publicação" para as leis de pequena repercussão.<br/>
+DETALHES: A contagem do prazo para entrada em vigor das leis que estabeleçam período de vacância far-se-á com a inclusão da data da publicação e do último dia do prazo, entrando em vigor no dia subsequente à sua consumação integral.<br/>
+As leis que estabeleçam período de vacância deverão utilizar a cláusula ‘esta lei entra em vigor após decorridos (o número de) dias de sua publicação oficial.<br/>
 
-REVOGAÇÃO: A cláusula de revogação deverá enumerar, expressamente, as leis ou disposições legais revogadas.
+**REVOGAÇÃO:** A cláusula de revogação deverá enumerar, expressamente, as leis ou disposições legais revogadas.<br/>
 
-### ARTICULAÇÃO E REDAÇÃO DAS LEIS
-1°. Obrigatoriamente deve ser utilizado a nomenclatura abreviada “Art.”, seguido de numeração ordinal (1°, 2°, 3°, etc.) até o nono e cardinal (10, 11, 12, etc.) a partir deste.
-2°. Os artigos desdobrar-se-ão em parágrafos ou em incisos; os parágrafos em incisos, os incisos em alíneas e as alíneas em itens.
-3°. Os parágrafos serão representados pelo sinal gráfico "§", seguido de numeração ordinal até o nono e cardinal a partir deste, utilizando-se, quando existente apenas um, a expressão "parágrafo único" por extenso.
-4°. Os incisos serão representados por algarismos romanos, as alíneas por letras minúsculas e os itens por algarismos arábicos (1, 2, 3, etc.).
-5°.  O agrupamento de artigos poderá constituir Subseções; o de Subseções, a Seção; o de Seções, o Capítulo; o de Capítulos, o Título; o de Títulos, o Livro e o de Livros, a Parte;
-6°. Os Capítulos, Títulos, Livros e Partes serão grafados em letras maiúsculas e identificados por algarismos romanos, podendo estas últimas desdobrar-se em Parte Geral e Parte Especial ou ser subdivididas em partes expressas em numeral ordinal, por extenso.
-7°. As Subseções e Seções serão identificadas em algarismos romanos, grafadas em letras minúsculas e postas em negrito ou caracteres que as coloquem em realce.
-8°. A composição prevista no inciso V poderá também compreender agrupamentos em Disposições Preliminares, Gerais, Finais ou Transitórias, conforme necessário.
+### III. ARTICULAÇÃO E REDAÇÃO DAS LEIS
+**1°.** Obrigatoriamente deve ser utilizado a nomenclatura abreviada “Art.”, seguido de numeração ordinal (1°, 2°, 3°, etc.) até o nono e cardinal (10, 11, 12, etc.) a partir deste.<br/><br/>
+**2°.** Os artigos desdobrar-se-ão em parágrafos ou em incisos; os parágrafos em incisos, os incisos em alíneas e as alíneas em itens.<br/><br/>
+**3°.** Os parágrafos serão representados pelo sinal gráfico "§", seguido de numeração ordinal até o nono e cardinal a partir deste, utilizando-se, quando existente apenas um, a expressão "parágrafo único" por extenso.<br/><br/>
+**4°.** Os incisos serão representados por algarismos romanos, as alíneas por letras minúsculas e os itens por algarismos arábicos (1, 2, 3, etc.).<br/><br/>
+**5°.**  O agrupamento de artigos poderá constituir Subseções; o de Subseções, a Seção; o de Seções, o Capítulo; o de Capítulos, o Título; o de Títulos, o Livro e o de Livros, a Parte.<br/><br/>
+**6°.** Os Capítulos, Títulos, Livros e Partes serão grafados em letras maiúsculas e identificados por algarismos romanos, podendo estas últimas desdobrar-se em Parte Geral e Parte Especial ou ser subdivididas em partes expressas em numeral ordinal, por extenso.<br/><br/>
+**7°.** As Subseções e Seções serão identificadas em algarismos romanos, grafadas em letras minúsculas e postas em negrito ou caracteres que as coloquem em realce.<br/><br/>
+**8°.** A composição prevista no inciso V poderá também compreender agrupamentos em Disposições Preliminares, Gerais, Finais ou Transitórias, conforme necessário.<br/><br/>
+<br/>
+**ATENÇÃO:** As disposições normativas serão redigidas com clareza, precisão e ordem lógica. Utilize as palavras e as expressões em seu sentido comum, salvo quando a norma versar sobre assunto técnico. Lembre-se de usar frases curtas, concisas e construir as orações na ordem direta. Busque a uniformidade do tempo verbal em todo o texto das normas legais, dando preferência ao tempo presente ou ao futuro simples do presente.<br/>
+<br/><br/>
+**EVITE:** o emprego de sinônimos com propósito meramente estilístico. <br/><br/>
+**EVITE:** o emprego de expressão ou palavra que confira duplo sentido ao texto.<br/><br/>
 
-**ATENÇÃO:** As disposições normativas serão redigidas com clareza, precisão e ordem lógica. Utilize as palavras e as expressões em seu sentido comum, salvo quando a norma versar sobre assunto técnico. Lembre-se de usar frases curtas, concisas e construir as orações na ordem direta. Busque a uniformidade do tempo verbal em todo o texto das normas legais, dando preferência ao tempo presente ou ao futuro simples do presente.
-
-EVITE: o emprego de sinônimos com propósito meramente estilístico. 
-EVITE: o emprego de expressão ou palavra que confira duplo sentido ao texto.
-
-### ALTERAÇÃO DE LEIS
-A alteração da lei será feita:
-I. mediante reprodução integral em novo texto, quando se tratar de alteração considerável.
-II. mediante revogação parcial.
-III. nos demais casos, por meio de substituição, no próprio texto, do dispositivo alterado, ou acréscimo de dispositivo novo, observadas as seguintes regras:
-É VEDADO: mesmo quando recomendável, qualquer renumeração de artigos e de unidades superiores ao artigo, devendo ser utilizado o mesmo número do artigo ou unidade imediatamente anterior, seguido de letras maiúsculas, em ordem alfabética, tantas quantas forem suficientes para identificar os acréscimos.
-É VEDADO: o aproveitamento do número de dispositivo revogado, vetado, declarado inconstitucional pelo Supremo Tribunal Federal ou de execução suspensa pelo Senado Federal em face de decisão do Supremo Tribunal Federal, devendo a lei alterada manter essa indicação, seguida da expressão ‘revogado’, ‘vetado’, ‘declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal’, ou ‘execução suspensa pelo Senado Federal.
-
+### IV. ALTERAÇÃO DE LEIS
+A alteração da lei será feita:<br/>
+I. mediante reprodução integral em novo texto, quando se tratar de alteração considerável.<br/>
+II. mediante revogação parcial.<br/>
+III. nos demais casos, por meio de substituição, no próprio texto, do dispositivo alterado, ou acréscimo de dispositivo novo, observadas as seguintes regras:<br/><br/>
+**É VEDADO:** mesmo quando recomendável, qualquer renumeração de artigos e de unidades superiores ao artigo, devendo ser utilizado o mesmo número do artigo ou unidade imediatamente anterior, seguido de letras maiúsculas, em ordem alfabética, tantas quantas forem suficientes para identificar os acréscimos.<br/><br/>
+**É VEDADO:** o aproveitamento do número de dispositivo revogado, vetado, declarado inconstitucional pelo Supremo Tribunal Federal ou de execução suspensa pelo Senado Federal em face de decisão do Supremo Tribunal Federal, devendo a lei alterada manter essa indicação, seguida da expressão ‘revogado’, ‘vetado’, ‘declarado inconstitucional, em controle concentrado, pelo Supremo Tribunal Federal’, ou ‘execução suspensa pelo Senado Federal.
  
-### 2. NORMAS JURÍDICAS
-O SAPL possui um ambiente voltado para o armazenamento de normas jurídicas. Há Casas legislativas que inseriram todas as normas produzidas desde a fundação do município. Isso é feito no Módulo Normas Jurídicas. O procedimento mais comum é o uso de digitalizador para transformar o texto em papel para o meio digital, e daí para o SAPL.
-Norma Jurídica é a matéria legislativa que passou por todo o processo legislativo sendo aprovada pelo Plenário do Parlamento, promulgada pela Mesa Diretora ou sancionada pelo Chefe do Poder Executivo.
+# 2. NORMAS JURÍDICAS
+O **SAPL** possui um ambiente voltado para o armazenamento de normas jurídicas. Há Casas legislativas que inseriram todas as normas produzidas desde a fundação do município. Isso é feito no Módulo Normas Jurídicas. O procedimento mais comum é o uso de digitalizador para transformar o texto em papel para o meio digital, e daí para o **SAPL**.<br/>
+Norma Jurídica é a matéria legislativa que passou por todo o processo legislativo sendo aprovada pelo Plenário do Parlamento, promulgada pela Mesa Diretora ou sancionada pelo Chefe do Poder Executivo.<br/>
 
 ### COMO ADICIONAR UMA NORMA JURÍDICA
-No menu horizontal superior clique em [Normas Jurídicas] e em seguida clique em [Adicionar Norma Jurídica]. Também é possível incluir a norma por meio da página inicial no menu principal, clicando em [Normas Jurídicas] e depois em [Adicionar Normas Jurídicas].
+No menu horizontal superior clique em **[Normas Jurídicas]** e em seguida clique em **[Adicionar Norma Jurídica]**. Também é possível incluir a norma por meio da página inicial no menu principal, clicando em **[Normas Jurídicas]** e depois em **[Adicionar Normas Jurídicas]**.
 
 ### COMO ADICIONAR OS TIPOS DE NORMA JURÍDICA
-À direita do menu horizontal clique na opção [Sistema] e depois em [Tabelas Auxiliares]. No Módulo Normas Jurídicas, clique em [Tipo de Norma Jurídica].
-Após clicar em Tipo de Norma Jurídica, clique em Adicionar [Tipo de Norma Jurídica].
+À direita do menu horizontal clique na opção **[Sistema]** e depois em **[Tabelas Auxiliares]**. No Módulo Normas Jurídicas, clique em **[Tipo de Norma Jurídica]**.
+Após clicar em Tipo de Norma Jurídica, clique em Adicionar **[Tipo de Norma Jurídica]**.
 Utilize os dados abaixo para alimentação da tabela.
 
 ### COMO ADICIONAR UM TIPO DE VÍNCULO
-	À direita do menu horizontal clique na opção [Sistema] e depois em [Tabelas
-Auxiliares]. No Módulo Normas Jurídicas, clique em [Tipo de Vínculo].
-Por padrão, esta tabela já vem alimentada com alguns tipos de vínculos.
-Caso necessite incluir outros tipos, clique em [Adicionar Tipo de Vínculo entre Normas Jurídicas]. Após inserção do dado, clique em [Salvar].
-Para alterar, clique na letra correspondente à esquerda do tipo, e em seguida, clique em [Editar], conforme abaixo. Ao final, clique em [Salvar].
+À direita do menu horizontal clique na opção **[Sistema]** e depois em **[Tabelas Auxiliares]**. No Módulo Normas Jurídicas, clique em **[Tipo de Vínculo]**.
+Por padrão, esta tabela já vem alimentada com alguns tipos de vínculos.<br/>
+Caso necessite incluir outros tipos, clique em **[Adicionar Tipo de Vínculo entre Normas Jurídicas]**. Após inserção do dado, clique em **[Salvar]**.
+Para alterar, clique na letra correspondente à esquerda do tipo, e em seguida, clique em **[Editar]**, conforme abaixo. Ao final, clique em **[Salvar]**.
 
 ### COMO ADICIONAR UM ASSUNTO DE NORMA JURÍDICA
-À direita do menu horizontal clique na opção [Sistema] e depois em [Tabelas
-Auxiliares]. No Módulo Normas Jurídicas, clique em [Assunto de Norma Jurídica].
-Após clicar em Assunto de Norma Jurídica, clique em [Adicionar assunto de Norma Jurídica] e insira os dados conforme tabela abaixo. Após cada inclusão, clique em [Salvar].
-Exemplo:
+À direita do menu horizontal clique na opção **[Sistema]** e depois em **[Tabelas Auxiliares]**. No Módulo Normas Jurídicas, clique em **[Assunto de Norma Jurídica]**.<br/>
+Após clicar em Assunto de Norma Jurídica, clique em **[Adicionar assunto de Norma Jurídica]** e insira os dados conforme tabela abaixo. Após cada inclusão, clique em **[Salvar]**.<br/>
+Exemplo:<br/>
 <img width="759" height="182" alt="Temas" src="https://github.com/user-attachments/assets/2538b0a5-7a30-4a1c-9d5f-7e1e942bd632" />
-
-
+<br/>
 ### COMO RELACIONAR NORMAS
-	O relacionamento entre normas se dá quando ocorre alteração, revogação, regulamentação, suspensão, etc. de uma norma por outra. A seguir, um exemplo:
-Imagine que já foram adicionados no SAPL a Lei Ordinária n°220/2024 e a Lei Ordinária 350/2025. Nesse exemplo, a segunda lei alterou a primeira. Como relacionar/vincular as duas leis?
+O relacionamento entre normas se dá quando ocorre alteração, revogação, regulamentação, suspensão, etc. de uma norma por outra. A seguir, um exemplo:<br/>
+Imagine que já foram adicionados no SAPL a Lei Ordinária n°220/2024 e a Lei Ordinária 350/2025. Nesse exemplo, a segunda lei alterou a primeira. Como relacionar/vincular as duas leis?<br/>
 
 ### PASSO A PASSO
-1.	Para localizarmos a Lei Ordinária 350/2025, clique em [Normas Jurídicas] no menu horizontal superior.
-2.	Após, clique em [Pesquisar Normas Jurídicas] depois em Tipo de Norma Jurídica, coloque o tipo [Lei Ordinária] e o número/ano 350/2025 e clique em [Pesquisar].
-3.	Em seguida, clique no Tipo da norma, que estará do lado esquerdo em azul.
-4.	No canto direito superior, clique em [Normas Relacionadas].
-5.	Em seguida, clique em [Adicionar Norma Adicionada].
-6.	Preencha os campos Tipo, Número, Ano com a lei que foi alterada, ou seja, a Lei Ordinária n°220/2024. 
-7.	Após, ainda nessa tela, no Tipo de Vínculo, selecione o termo [Altera o(a)]. Inserido os dados, aparecerá automaticamente a Ementa da norma correspondente.
-8.	Ao final clique em [Salvar].
-9.	Para verificar o relacionamento, clique em Início, localizado acima e à direita.
+1. Para localizarmos a Lei Ordinária 350/2025, clique em **[Normas Jurídicas]** no menu horizontal superior.<br/>
+2. Após, clique em **[Pesquisar Normas Jurídicas]** depois em Tipo de Norma Jurídica, coloque o tipo **[Lei Ordinária]** e o número/ano 350/2025 e clique em **[Pesquisar]**.<br/>
+3. Em seguida, clique no Tipo da norma, que estará do lado esquerdo em azul.<br/>
+4. No canto direito superior, clique em **[Normas Relacionadas]**.<br/>
+5. Em seguida, clique em **[Adicionar Norma Adicionada]**.<br/>
+6. Preencha os campos Tipo, Número, Ano com a lei que foi alterada, ou seja, a Lei Ordinária n°220/2024. <br/>
+7. Após, ainda nessa tela, no Tipo de Vínculo, selecione o termo **[Altera o(a)]**. Inserido os dados, aparecerá automaticamente a Ementa da norma correspondente.<br/>
+8. Ao final clique em **[Salvar]**.<br/>
+9. Para verificar o relacionamento, clique em Início, localizado acima e à direita.<br/>
 
-## 3. PREPARANDO O SAPL PARA A ARTICULAÇÃO E COMPILAÇÃO DE TEXTOS LEGAIS
-O sistema SAPL 3.1 permite a elaboração de proposições, matérias legislativas e normas jurídicas em editor próprio, obedecendo às determinações da Lei Complementar 95 de 1998, alterada pela Lei Complementar 107 de 2001. Antes de começar a trabalhar com articulação e compilação, faz-se necessário conhecer essas leis, primeiramente para ter um mínimo de embasamento teórico sobre redação legislativa e, em segundo lugar, para compreender melhor o funcionamento dos editores do SAPL.
+# 3. PREPARANDO O SAPL PARA A ARTICULAÇÃO E COMPILAÇÃO DE TEXTOS LEGAIS
+O sistema SAPL 3.1 permite a elaboração de proposições, matérias legislativas e normas jurídicas em editor próprio, obedecendo às determinações da Lei Complementar 95 de 1998, alterada pela Lei Complementar 107 de 2001. Antes de começar a trabalhar com articulação e compilação, faz-se necessário conhecer essas leis, primeiramente para ter um mínimo de embasamento teórico sobre redação legislativa e, em segundo lugar, para compreender melhor o funcionamento dos editores do SAPL.<br/>
 
 ### 3.1. CONFIGURAÇÕES GERAIS DE ARTICULAÇÃO/COMPILAÇÃO NO SAPL
-Para iniciar a configuração de Textos Articulados, primeiramente entre em Tabelas Auxiliares, Configurações Gerais e clique em Configurações da Aplicação.
-Selecione Sim nos campos Usar Textos Articulados para Proposições, Matérias e Normas. Ao final, clique em [Salvar].
+Para iniciar a configuração de Textos Articulados, primeiramente entre em **Tabelas Auxiliares**, **Configurações Gerais** e clique em **Configurações** da Aplicação.<br/>
+Selecione **Sim** nos campos **Usar Textos Articulados para Proposições**, **Matérias** e **Normas**. Ao final, clique em **[Salvar]**.
 
 ### 3.2. CONFIGURAÇÃO DO MÓDULO TEXTO ARTICULADO
-No menu principal do SAPL, clique em Sistema, em seguida selecione [Tabelas Auxiliares]. 
-No Módulo Textos Articulados, selecione [Tipos de Textos Articulados].
+No menu principal do SAPL, clique em **Sistema**, em seguida selecione **[Tabelas Auxiliares]**. <br/>
+No Módulo Textos Articulados, selecione **[Tipos de Textos Articulados]**.
 
 ### 3.3. CONFIGURAÇÃO DE TEXTOS ARTICULADOS PARA PROPOSIÇÕES
-Na página Tipos de Textos Articulados, clique em [PRP] (Proposições).
-Depois, clique em [Editar], para prosseguir na configuração.
-Na tela seguinte, encontre a parte intitulada Funcionalidades. Nela, temos Participação Social, que deverá estar selecionada a opção [Não], e Histórico de Publicação, também deverá ser selecionado a opção [Não].
-Ainda na mesma tela, encontre a parte intitulada Perfis Estruturais de Textos Articulados. Nessa parte teremos 4 (quatro) tipos:
-1.	[Lei Complementar 95] – Essa é a estrutura atual para se produzir normas jurídicas.
-2.	[Lei Complementar 95 com Variação] – Utiliza-se esse perfil para transcrever normas jurídicas antigas, anteriores a 1998.
-3.	[Projetos baseados na LC 95] – Utilizam-se as regras da LC 95 para produzir matérias legislativas tais como PLO, PLC, PR e PDL com o uso de Justificativa.
-4.	E por último, o perfil estrutural de [Requerimento]. Trata-se de produção de matéria legislativa que não requer articulação.
-ATENÇÃO: Para o tipo Proposição, selecione [Projeto baseados na LC 95] e [Requerimento], que são os únicos perfis estruturais que o parlamentar poderá utilizar no Sistema.
-Ao final da configuração, clique em [salvar].
+Na página Tipos de Textos Articulados, clique em **[PRP] (Proposições)**.<br/>
+Depois, clique em **[Editar]**, para prosseguir na configuração.<br/>
+Na tela seguinte, encontre a parte intitulada **Funcionalidades**. Nela, temos **Participação Social**, que deverá estar selecionada a opção **[Não]**, e **Histórico de Publicação**, também deverá ser selecionado a opção **[Não]**.<br/>
+Ainda na mesma tela, encontre a parte intitulada **Perfis Estruturais de Textos Articulados**. Nessa parte teremos 4 (quatro) tipos:<br/>
+1. **[Lei Complementar 95]** – Essa é a estrutura atual para se produzir normas jurídicas.<br/>
+2. **[Lei Complementar 95 com Variação]** – Utiliza-se esse perfil para transcrever normas jurídicas antigas, anteriores a 1998.<br/>
+3. **[Projetos baseados na LC 95]** – Utilizam-se as regras da LC 95 para produzir matérias legislativas tais como PLO, PLC, PR e PDL com o uso de Justificativa.<br/>
+4. E por último, o perfil estrutural de [Requerimento]. Trata-se de produção de matéria legislativa que não requer articulação.<br/>
+**ATENÇÃO:** Para o tipo Proposição, selecione [Projeto baseados na LC 95] e [Requerimento], que são os únicos perfis estruturais que o parlamentar poderá utilizar no Sistema.<br/>
+Ao final da configuração, clique em **[salvar]**.
 
 ### 3.3.1. ASSOCIAÇÃO DOS TIPOS DE PROPOSIÇÕES COM O TIPO DE TEXTO ARTICULADO
-Para concluir a configuração de Proposições, retorne ao menu principal do SAPL, clique em [Sistema], em seguida selecione [Tabelas Auxiliares].
-No Módulo Proposições, clique em [Tipo de Proposição].
-A tela exibida conterá os tipos de proposição. Agora devemos associar cada tipo de proposição com seu respectivo perfil estrutural.
-Como exemplo, iremos configurar o tipo de proposição Projeto de Lei Ordinária e depois deixaremos uma tabela com as associações que devem ser realizadas nos outros tipos de proposição seguindo o mesmo caminho abaixo:
-Em Tipos de Proposições, clique em [Projeto de Lei Ordinária].
-Clique em [Editar].
-Para o tipo Projeto de Lei Ordinária, será definido o perfil estrutural [Projetos baseados na LC 95]. Selecione-o e clique em [Salvar].
-Após salvar, aparecerá a tela com o perfil estrutural selecionado.
-Seguindo o mesmo procedimento, configure os demais tipos de proposição, conforme dados da tabela abaixo:
+Para concluir a configuração de Proposições, retorne ao menu principal do SAPL, clique em **[Sistema]**, em seguida selecione **[Tabelas Auxiliares]**.
+No Módulo Proposições, clique em **[Tipo de Proposição]**.<br/>
+A tela exibida conterá os tipos de proposição. Agora devemos associar cada tipo de proposição com seu respectivo perfil estrutural.<br/>
+Como exemplo, iremos configurar o tipo de proposição Projeto de Lei Ordinária e depois deixaremos uma tabela com as associações que devem ser realizadas nos outros tipos de proposição seguindo o mesmo caminho abaixo:<br/>
+Em Tipos de Proposições, clique em **[Projeto de Lei Ordinária]**.<br/>
+Clique em **[Editar]**.<br/>
+Para o tipo Projeto de Lei Ordinária, será definido o perfil estrutural **[Projetos baseados na LC 95]**. Selecione-o e clique em **[Salvar]**.<br/>
+Após salvar, aparecerá a tela com o perfil estrutural selecionado.<br/>
+Seguindo o mesmo procedimento, configure os demais tipos de proposição, conforme dados da tabela abaixo:<br/>
  
 **ATENÇÃO:** Indicação, Moção, etc. têm perfis estruturais iguais ao de Requerimento, uma vez que seu formato não é articulado, ou seja, não se baseia na LC 95, o que pode proporcionar uma maior liberdade na criação desses textos.
 
