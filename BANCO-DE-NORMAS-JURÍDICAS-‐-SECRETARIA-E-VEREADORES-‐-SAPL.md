@@ -158,8 +158,8 @@ Norma Jurídica é a matéria legislativa que passou por todo o processo legisla
 No menu horizontal superior clique em **[Normas Jurídicas]** e em seguida clique em **[Adicionar Norma Jurídica]**. Também é possível incluir a norma por meio da página inicial no menu principal, clicando em **[Normas Jurídicas]** e depois em **[Adicionar Normas Jurídicas]**.
 
 ### II. COMO ADICIONAR OS TIPOS DE NORMA JURÍDICA
-* À direita do menu horizontal clique na opção **[Sistema]** e depois em **[Tabelas Auxiliares]**. No Módulo Normas Jurídicas, clique em **[Tipo de Norma * Jurídica]**.<br/>
-* Após clicar em Tipo de Norma Jurídica, clique em Adicionar **[Tipo de Norma Jurídica]**.<br/><br/>
+* À direita do menu horizontal clique na opção **[Sistema]** e depois em **[Tabelas Auxiliares]**. No Módulo Normas Jurídicas, clique em **[Tipo de Norma Jurídica]**.<br/>
+* Após clicar em Tipo de Norma Jurídica, clique em **[Adicionar Tipo de Norma Jurídica]**.<br/><br/>
 Utilize os dados abaixo para alimentação da tabela.<br/>
 <img width="695" height="250" alt="Descrições" src="https://github.com/user-attachments/assets/619b2189-c226-4ef1-8fb2-97db84243d6e" />
 <br/>
