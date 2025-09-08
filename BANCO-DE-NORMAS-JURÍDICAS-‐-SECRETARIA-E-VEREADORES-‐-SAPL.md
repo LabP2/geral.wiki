@@ -559,4 +559,8 @@ A partir de agora, o autor também poderá criar uma proposição em texto artic
 * A partir de agora, **somos capazes** de realizar a articulação e compilação de proposições, matérias legislativas e normas jurídicas. Essas funcionalidades são poderosas e de extrema utilidade para aqueles que utilizam o SAPL, tais como servidores das Casas Legislativas, parlamentares, cidadãos, operadores do direito como advogados, promotores, juízes, defensores públicos, advogados públicos etc. pois permitirão verificar todas as alterações sofridas pelo documento ao longo do tempo e, portanto, seu âmbito de validade em cada momento.<br/>
 
 ## 6. MATERIAIS COMPLEMENTARES
-*[Manual de Elaboração Legislativa: Proposições e Pareceres - ALESP](https://drive.google.com/drive/folders/1WoHf9wx76ByXE3YO1-c32BV1cJmTj4eq)
+* [Manual de Elaboração Legislativa: Proposições e Pareceres - Assembleia Legislativa do Estado de São Paulo](https://drive.google.com/file/d/15amJqhuJLzPJiHsbOykZImXAeUco9e_b/view?usp=drive_link)
+* [Manual de Redação de Técnica Legislativa do Poder Executivo - Consultoria Técnico-Legislativa do Governo do Estado de Minas Gerais](https://drive.google.com/file/d/1vA21yeHY0vb4ntebgyAEFoq66r0W8VV9/view?usp=drive_link)
+* [Manual de Redação da Presidência da República - Presidência da República/ Casa Civil](https://drive.google.com/file/d/10g9QTKTQ8yF06zOaF37VxdcKC1ISrcH7/view?usp=drive_link)
+* [Manual de Redação Parlamentar - Assembleia Legislativa do Estado de Minas Gerais](https://drive.google.com/file/d/1DOB0e-0iQzhDQOoq1syxBKgFbBjxIcT5/view?usp=drive_link)
+* [Manual de Redação de Documentos Legislativos - Câmara dos Deputados](https://drive.google.com/file/d/1cC1JBQqTTxaSdj3xDcvWya2jMiA4tR10/view?usp=drive_link)
