@@ -556,3 +556,6 @@ A partir de agora, o autor também poderá criar uma proposição em texto artic
 **ATENÇÃO**<br/>
 * A partir deste momento, o procedimento para a elaboração de texto articulado de proposição **segue o mesmo rito utilizado para a elaboração da matéria legislativa feita anteriormente**.<br/>
 * A partir de agora, **somos capazes** de realizar a articulação e compilação de proposições, matérias legislativas e normas jurídicas. Essas funcionalidades são poderosas e de extrema utilidade para aqueles que utilizam o SAPL, tais como servidores das Casas Legislativas, parlamentares, cidadãos, operadores do direito como advogados, promotores, juízes, defensores públicos, advogados públicos etc. pois permitirão verificar todas as alterações sofridas pelo documento ao longo do tempo e, portanto, seu âmbito de validade em cada momento.<br/>
+
+## 6. MATERIAIS COMPLEMENTARES
+*[Manual de Elaboração Legislativa: Proposições e Pareceres - ALESP](https://drive.google.com/drive/folders/1WoHf9wx76ByXE3YO1-c32BV1cJmTj4eq)
