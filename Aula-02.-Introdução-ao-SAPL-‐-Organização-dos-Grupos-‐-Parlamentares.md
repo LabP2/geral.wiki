@@ -17,6 +17,8 @@
 
 1.2. Visão Geral da Estrutura do Poder Legislativo no SAPL
 
+1.3. Operando o Módulo Técnico do SAPL
+
 **2. Dinâmica em Grupo: Explorando o SAPL na Prática**
 
 2.1. Formação dos Grupos
@@ -27,22 +29,27 @@
 
 **3. Módulo Parlamentares: Cadastro e Gestão**
 
-3.1. Cadastro de Legislaturas
+3.1. Acessando o Ambiente de Treinamento do SAPL
 
-3.2. Gerenciamento de Partidos Políticos
+3.2. Autores 
 
-3.3. Cadastro de Parlamentares
+3.3. Cadastro de Legislaturas
 
-3.4. Gestão de Filiação Partidária
+3.4. Gerenciamento de Partidos Políticos
 
-3.5. Lidando com Situações de Suplência e Afastamento
+3.5. Cadastro de Parlamentares
+
+3.6. Gestão de Filiação Partidária
+
+3.7. Lidando com Situações de Suplência e Afastamento
 
 # **1. Introdução ao SAPL**
 ## 1.1. O que é o SAPL e sua importância para a transparência?
-O SAPL (Sistema de Apoio ao Processo Legislativo) é uma ferramenta gratuita desenvolvida pelo Programa Interlegis do Senado Federal para informatizar e agilizar o Processo Legislativo nas Câmaras Municipais e Assembleias Legislativas, sem custos para as Casas. Sua importância reside em ser um pilar da transparência, permitindo que parlamentares, servidores e, principalmente, os cidadãos acompanhem de perto o trabalho legislativo e suas funcionalidades incluem a elaboração e tramitação de proposições; organização de sessões plenárias; manutenção da base de leis; consultas sobre mesa diretora, comissões e votações e acompanhamento da produção legislativa pelos cidadãos.
+
+O SAPL (Sistema de Apoio ao Processo Legislativo) é uma ferramenta desenvolvida pelo Programa Interlegis do Senado Federal para informatizar e modernizar o Poder Legislativo no Brasil. Ele é gratuito para as casas legislativas e simplifica a atividade de parlamentares e servidores. Sua importância reside em ser um pilar da transparência legislativa. Ele permite que os cidadãos acompanhem o processo legislativo e pesquisem a legislação municipal ou estadual, tornando a atuação da Câmara mais acessível e fiscalizável.
 
 ## 1.2. Visão Geral da Estrutura do Poder Legislativo no SAPL
-O SAPL reflete a organização de uma Casa Legislativa por meio de seus módulos. Ao acessar a página inicial de um SAPL, como o da Câmara Municipal de [VETUSTÓPOLIS DE MINAS](https://sapl.direito.ufmg.br/sistema/), você encontrará os seguintes componentes:
+O SAPL é organizado em módulos que refletem a estrutura e as funções de uma Casa Legislativa. Pense neles como as diferentes "salas" ou "setores" da Câmara, cada um com um propósito específico. Ao acessar a página inicial de um SAPL, como o da Câmara Municipal de [VETUSTÓPOLIS DE MINAS](https://sapl.direito.ufmg.br/sistema/), você encontrará os seguintes componentes:
 
 * Mesa Diretora: Órgão responsável pela direção dos trabalhos legislativos e administrativos da Casa. No SAPL, você consulta sua composição e informações de contato.
 * Comissões: Órgãos técnicos formados por parlamentares para discutir, votar e dar pareceres sobre as proposições. Podem ser Permanentes (temáticas) ou Temporárias (com fim específico, como uma CPI).
@@ -51,6 +58,24 @@ O SAPL reflete a organização de uma Casa Legislativa por meio de seus módulos
 * Sessão Plenária: Registro detalhado das sessões, incluindo atas, vídeos e resultados das votações.
 * Matérias Legislativas: Banco de dados de todas as proposições que tramitam na Casa (Projetos de Lei, Resoluções, Decretos, etc.).
 * Normas Jurídicas: A base de leis e outras normas já aprovadas e em vigor no município ou estado.
+
+## 1.3. Operando o Módulo Técnico do SAPL
+
+Este material foi elaborado para guiar você, passo a passo, nas funcionalidades essenciais do Sistema de Apoio ao Processo Legislativo (SAPL). Utilizaremos exemplos práticos para facilitar o aprendizado.
+
+**Objetivo Geral:** Capacitar você a compreender e utilizar as funcionalidades do Sistema de Apoio ao Processo Legislativo (SAPL) diretamente relacionadas ao funcionamento político das Casas Legislativas.
+
+Ao final desse módulo, você deverá ser capaz de operar as principais funcionalidades do SAPL, incluindo a elaboração e tramitação de proposições, organização de sessões plenárias, manutenção da base legal e acompanhamento do processo legislativo, promovendo mais eficiência, transparência e participação cidadã no âmbito das Casas Legislativas.
+
+**Observação:** Outros modelos de informatização e do Processo Legislativo nas Câmaras Municipais e Assembleias Legislativas:
+
+[Portal Modelo](https://www12.senado.leg.br/interlegis/produtos/portal-modelo): O Portal Modelo do Senado Federal é uma ferramenta gratuita e de código aberto desenvolvida pelo Programa Interlegis, que visa oferecer um modelo de portal para casas legislativas, facilitando a criação e gestão de seus sites oficiais. Ele fornece uma plataforma para que as casas legislativas publiquem informações sobre seus trabalhos, processos legislativos e contato com o cidadão, de forma transparente e em conformidade com a legislação brasileira.
+
+[Nuvem Legislativa](https://www.nuvemlegislativa.com.br/): A Nuvem Legislativa é um conjunto de serviços e soluções que foram planejadas e desenvolvidas para suprir inúmeras necessidades das Câmaras Municipais relacionadas à tecnologia da informação. Utilizando o conceito da computação em nuvem e software como serviço, a Nuvem Legislativa fornece para as Câmaras Municipais várias ferramentas que proporcionam ao poder legislativo municipal: Redução de custo com economia de papel; Maior agilidade e organização na execução das tarefas diárias relacionadas ao processo legislativo; Interação e comunicação direta com a população; Total transparência dos atos administrativos e legislativos atendendo às exigências do Ministério Público e TCE’s.
+
+[Legiflow](https://www.legiflow.com.br/): Desenvolvido pela Govsys, no mercado de software desde 2007, o Legiflow é fácil de usar, modular, possui um suporte rápido e eficiente e é ajustado especialmente para atender as necessidades de qualquer tamanho de Câmara Municipal de Vereadores, de 1 usuário à centenas de usuários.
+
+[Legisoft](https://www.legisoft.com.br/): software de gerenciamento e gestão de processo legislativo, totalmente desenvolvido no moderno conceito de cloud computing, ou seja, um sistema web especialmente pensado para melhorar as rotinas administrativas de câmaras municipais.
 
 # 2. Dinâmica em Grupo: Explorando o SAPL na Prática
 Esta dinâmica tem como objetivo familiarizar os alunos com a interface pública do SAPL, aplicando os conceitos da introdução de forma colaborativa e investigativa.
@@ -74,7 +99,70 @@ Ao final do tempo estipulado pelo corpo docente, cada grupo compartilhará rapid
 
 # 3. Módulo Parlamentares: Cadastro e Gestão
 
-## 3.1. Cadastro de Legislaturas
+Para praticar, você usará um ambiente de treinamento do SAPL, que é como uma versão "limpa" do sistema, onde você pode fazer suas operações sem alterar dados reais.
+
+## 3.1. Acessando o Ambiente de Treinamento do SAPL
+
+Passo a passo:
+
+**I. Acesse o Ambiente de Treinamento:**
+O instrutor fornecerá o link específico para o seu [ambiente de treinamento] (https://sapl.direito.ufmg.br/).
+
+**II. Faça o Login como Administrador:**
+* No canto superior direito da barra horizontal, clique no ícone de login (geralmente um bonequinho).
+* No campo "Usuário", digite seu usuário correspondente: [SEU LOGIN]
+* No campo "Senha", digite a senha fornecida pelo seu instrutor: [SUA SENHA]
+* Clique no botão [LOGIN].
+* Você verá que o ícone de login ficará verde e o nome "Sistema" aparecerá no menu superior, indicando que você está logado como administrador.
+
+**III. Navegue até as Tabelas Auxiliares:**
+* Na barra de menu horizontal superior, clique em "Sistema".
+* No menu suspenso, clique em "Tabelas Auxiliares".
+* Você verá todo o menu de configurações do sistema, divididos em módulos.
+
+## 3.2. Autores 
+
+Para que os Parlamentares, as Comissões, o Chefe do Poder Executivo e demais legitimados externos possam dar entrada em proposições no SAPL, é necessário que os mesmos sejam autores e usuários do Sistema. Esta tabela de autores já virá alimentada caso já tenham sido inseridos os respectivos parlamentares e comissões. Os demais, como o chefe do poder executivo, por exemplo, não estarão contemplados. 
+
+Vamos alimentar primeiramente a tabela **Tipo de Autor**, para inserir o cargo “Chefe do Poder Executivo”. Logo após, retornaremos nesta **tabela Autor** para inserir o ___nome do chefe do poder executivo___ (Ex: Álvaro Damião) Falaremos sobre a criação de usuários no capítulo Administração do SAPL.
+
+**Observação: MUITA ATENÇÃO AQUI!**
+
+**NÃO cadastre tipos de autores que sejam semelhantes aos que já existem no SAPL.**
+
+* Os "Tipos de Autor" exibidos na tabela ao lado são fixos no sistema, pois já estão registrados corretamente em suas categorias específicas.
+
+**Por isso, evite criar duplicatas com nomes diferentes mas significados semelhantes.**
+
+* Por exemplo: se já existe o tipo "Parlamentar" no SAPL, não cadastre outros como "Vereador" ou "Parlamentar" novamente.
+
+**Regra prática:**
+* Se o tipo que você pretende cadastrar já aparece na tabela à esquerda - mesmo que com outra palavra, mas com o mesmo sentido - _não deve ser adicionado_.
+
+**Passo a Passo: Cadastro de Tipo de Autor e Autor no SAPL**
+
+**I. Acesse o menu "Sistema":**
+* No menu horizontal superior, clique na opção "Sistema" (à direita da tela).
+
+**2. Vá até "Tabelas Auxiliares":**
+* No menu que se abrir, clique em "Tabelas Auxiliares".
+
+**3. Configure o Tipo de Autor:**
+* Em "Configurações Gerais", clique em "Tipo de Autor".
+* Depois, clique no botão [Adicionar Tipo de Autor Externo ao SAPL].
+* Na tela que se abrir, digite a descrição: "Chefe do Poder Executivo".
+* Clique em "Salvar".
+
+**4. Cadastre o Autor:**
+* Ainda em "Configurações Gerais", clique agora em "Autor".
+* Clique em [Adicionar Autor].
+* No campo "Tipo de Autor", selecione "Chefe do Poder Executivo".
+* Em "Nome do Autor", digite: "Tomé de Souza".
+* No campo "Cargo", digite: "Prefeito" ou "Governador", conforme o caso.
+* Em "Controle de acesso", selecione: "Autor sem Usuário de Acesso ao SAPL" (por enquanto).
+* Por fim, clique em "Salvar".
+
+## 3.3. Cadastro de Legislaturas
 **Conceito**: A Legislatura é o período de quatro anos do mandato dos parlamentares. É o primeiro passo para organizar o sistema, pois todas as informações de mandatos, sessões e matérias estarão vinculadas a uma legislatura específica.
 
 Passo a passo:
@@ -88,7 +176,7 @@ Passo a passo:
 * Data Fim: 31/12/2028
 * Clique em [Salvar]. Repita o processo para legislaturas futuras, se necessário.
 
-## 3.2. Gerenciamento de Partidos Políticos
+## 3.4. Gerenciamento de Partidos Políticos
 **Conceito**: Partido Político é a associação à qual os parlamentares se filiam para concorrer às eleições. 
 **Observação**: O SAPL já vem com uma lista pré-carregada do TSE, mas é possível adicionar ou editar, se necessário.
 
@@ -98,7 +186,7 @@ Passo a passo:
 * Para adicionar um novo partido, clique em [Adicionar Partido], preencha os dados e salve.
 * Para editar, clique sobre o nome do partido na lista, selecione [Editar], faça as alterações e salve.
 
-## 3.3. Cadastro de Parlamentares
+## 3.5. Cadastro de Parlamentares
 **Conceito**: Membro do Parlamento que, em determinada Casa Legislativa, corresponde ao Vereador, Deputado Estadual, Deputado Federal ou ao Senador da República. 
 
 Este é o registro individual de cada membro da Casa Legislativa.
@@ -115,7 +203,7 @@ Passo a passo:
 * Fotografia: Clique em [Escolher arquivo] para fazer o upload.
 * Clique em [Salvar].
 
-## 3.4. Gestão de Filiação Partidária
+## 3.6. Gestão de Filiação Partidária
 **Conceito**: A Filiação Partidária é o vínculo formal entre o parlamentar e um partido político, sendo uma condição para a elegibilidade.
 
 Passo a passo:
@@ -125,7 +213,7 @@ Passo a passo:
 * Selecione o Partido* e informe a Data Filiação*.
 * Clique em [Salvar].
 
-## 3.5. Lidando com Situações de Suplência e Afastamento
+## 3.7. Lidando com Situações de Suplência e Afastamento
 O SAPL gerencia a troca temporária de um parlamentar titular por um suplente.
 
 Cenário de Exemplo: O titular "Tião do Lava Jato" se afasta para assumir uma secretaria, e o suplente "Zezinho da Rua" assume sua vaga.
