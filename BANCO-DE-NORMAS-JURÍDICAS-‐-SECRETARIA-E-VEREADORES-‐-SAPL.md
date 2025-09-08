@@ -1,5 +1,6 @@
 # O QUE VOCÊ VAI APRENDER?
 **1. Entender a Lei Complementar n°. 95 de 1998 sobre a elaboração, a redação, a alteração e a consolidação das leis, conforme determina o parágrafo único do art. 59 da Constituição Federal, e estabelece normas para a consolidação dos atos normativos que menciona.**
+[[Consulte a legislação completa (clique aqui)|https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp95.htm]]
 
 **2. Como adicionar e relacionar Normas Jurídicas no SAPL.**
 
