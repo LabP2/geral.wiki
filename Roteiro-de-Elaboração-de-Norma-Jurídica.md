@@ -16,14 +16,16 @@
 * Disposições transitórias, se houver;
 * Cláusula de vigência (“Esta lei entra em vigor na data de sua publicação”);
 * Cláusula revogatória (“Revogam-se as disposições em contrário”).
+<br/><br/>
 
 ### Assuntos possíveis da Lei Ordinária
-**1. Ordenamento urbano e espaço público:** Plano Diretor, zoneamento, obras, posturas.
-**2. Tributação local:** IPTU, ISS, ITBI, taxas, contribuições de melhoria.
-**3. Serviços públicos urbanos:** Transporte, limpeza, iluminação, mercados, cemitérios.
-**4. Estrutura da administração municipal:** Órgãos, servidores, cargos, estatuto, remuneração.
-**5. Meio ambiente e sustentabilidade:** Resíduos, poluição, arborização, áreas verdes.
-**6. Desenvolvimento econômico local:** Incentivos fiscais, políticas de comércio e urbanismo.
+**1. Ordenamento urbano e espaço público:** Plano Diretor, zoneamento, obras, posturas.<br/>
+**2. Tributação local:** IPTU, ISS, ITBI, taxas, contribuições de melhoria.<br/>
+**3. Serviços públicos urbanos:** Transporte, limpeza, iluminação, mercados, cemitérios.<br/>
+**4. Estrutura da administração municipal:** Órgãos, servidores, cargos, estatuto, remuneração.<br/>
+**5. Meio ambiente e sustentabilidade:** Resíduos, poluição, arborização, áreas verdes.<br/>
+**6. Desenvolvimento econômico local:** Incentivos fiscais, políticas de comércio e urbanismo.<br/>
+<br/>
 
 ### Exemplos práticos de leis municipais
 **(Experiências reais de municípios brasileiros)**
@@ -36,26 +38,35 @@
 * Programas habitacionais e critérios de acesso;
 * Incentivos fiscais ao comércio local;
 * Saneamento básico e conservação de calçadas e vias;
-* Normas funerárias e de uso de cemitérios.
+* Normas funerárias e de uso de cemitérios.<br/>
+<br/>
 
-### Etapas da Atividade (processo legislativo simulado)
-1. Apresentação da proposta
-Cada grupo de alunos (vereadores fictícios) apresenta uma ideia de projeto de lei.
-2. Redação inicial do Projeto de Lei (PL)
-Construção do texto legal conforme estrutura obrigatória.
-3. Justificativa (opcional, mas recomendada)
-Redação de um texto breve explicando a relevância social e política do projeto.
-4. Discussão em comissões temáticas
-Os grupos podem simular comissões permanentes (ex.: Comissão de Constituição e Justiça, Comissão de Finanças, Comissão de Meio Ambiente).
-Análise de constitucionalidade, legalidade e interesse público.
-5. Parecer da comissão
-Relatório favorável ou não ao prosseguimento da tramitação.
-6. Discussão em plenário
-Debate entre os vereadores fictícios, podendo propor emendas (supressivas, aditivas, substitutivas ou modificativas).
-7. Votação simbólica
-Aprovação ou rejeição da proposta de lei.
-8. Sanção ou veto (simulado pelo monitor representando o Prefeito)
-Sanção: promulgação fictícia da lei.
-Veto (total ou parcial): devolução ao plenário para eventual derrubada do veto.
-9. Publicação
-Registro no SAPL
+### Etapas da Atividade (Processo Legislativo Simulado)
+**1. Apresentação da proposta**<br/>
+* Cada grupo de alunos (vereadores fictícios) apresenta uma ideia de projeto de lei.<br/>
+
+**2. Redação inicial do Projeto de Lei (PL)**<br/>
+* Construção do texto legal conforme estrutura obrigatória.<br/>
+
+**3. Justificativa** (opcional, mas recomendada)<br/>
+* Redação de um texto breve explicando a relevância social e política do projeto.<br/>
+
+**4. Discussão em comissões temáticas**<br/>
+* Os grupos podem simular comissões permanentes (ex.: Comissão de Constituição e Justiça, Comissão de Finanças, Comissão de Meio Ambiente).
+* Análise de constitucionalidade, legalidade e interesse público.<br/>
+
+**5. Parecer da comissão**<br/>
+* Relatório favorável ou não ao prosseguimento da tramitação.<br/>
+
+**6. Discussão em plenário**<br/>
+* Debate entre os vereadores fictícios, podendo propor emendas (supressivas, aditivas, substitutivas ou modificativas).<br/>
+
+**7. Votação simbólica**<br/>
+* Aprovação ou rejeição da proposta de lei.<br/>
+
+**8. Sanção ou veto** (simulado pelo monitor representando o Prefeito)<br/>
+* Sanção: promulgação fictícia da lei.
+* Veto (total ou parcial): devolução ao plenário para eventual derrubada do veto.<br/>
+
+**9. Publicação**<br/>
+* Registro no SAPL
