@@ -1,6 +1,7 @@
 Módulo Sessão Plenária:
 
 O que é uma sessão plenária? 
+
 **Sessão Plenária** é a reunião formal dos vereadores (no caso de uma câmara municipal) ou parlamentares (em assembleias ou no Congresso) para **deliberar sobre matérias legislativas**. Cada sessão ocorre em dias e horários pré-definidos de acordo com o Regimento Interno de cada Casa Legislativa.
  ![WhatsApp Image 2025-09-14 at 20 39 01](https://github.com/user-attachments/assets/f2ad6e93-be4b-4edb-9df8-876d020406f3)
 
