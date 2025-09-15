@@ -15,13 +15,13 @@
 2. Mesa Diretora
 2.1 Como incluir a Mesa Diretora no SAPL
 3. Comissão
-3.1. Disposições gerais
-3.2. Da Composição
-3.3. Da Denominação e da Competência
-3.4. DA VAGA NAS COMISSÕES
-3.5 Da presidência da Comissão
-3.6. Da Reunião de Comissão
-3.7 Como inserir um Comissão no SAPL?
+* 3.1. Disposições gerais
+* 3.2. Da Composição
+* 3.3. Da Denominação e da Competência
+* 3.4. DA VAGA NAS COMISSÕES
+* 3.5 Da presidência da Comissão
+* 3.6. Da Reunião de Comissão
+* 3.7 Como inserir um Comissão no SAPL?
 
 ### 1. Legislatura, Sessão Legislativa e Sessão (Reunião) Plenária
 Para compreendermos o que significa cada um desses termos, vamos usar como exemplo o Regimento interno da Câmara Municipal de Belo Horizonte
