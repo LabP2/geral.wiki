@@ -17,6 +17,7 @@ Material para atividade:
 [[Roteiro de Elaboração de Matéria Legislativa|https://github.com/LabP2/geral/wiki/Roteiro-%E2%80%90-M%C3%B3dulo-de-Mat%C3%A9rias-Legislativas]]
 ### AULA 06. 10/11/2025 - Os partidos no parlamento - (Prof. e Juiz Eleitoral Leonardo Spencer Oliveira Freitas)
 ### AULA 07. 17/11/2025 - Plenário - Sanção - Veto (Prof. Giovana Camila Henrique)
+Material para atividade: [[https://github.com/LabP2/geral/wiki/AULA-07.-17-11-2025-%E2%80%90-Plen%C3%A1rio-%E2%80%90-San%C3%A7%C3%A3o-%E2%80%90-Veto-(Prof.-Giovana)]]
 ### AULA 08. 24/11/2025 - [[Banco de Normas Jurídicas - Secretaria e Vereadores (Prof. Ryan Rosado)|https://github.com/LabP2/geral/wiki/BANCO-DE-NORMAS-JUR%C3%8DDICAS-%E2%80%90-SECRETARIA-E-VEREADORES-%E2%80%90-SAPL]]
 Material para atividade:
 [[Roteiro de Elaboração de Norma Jurídica|https://github.com/LabP2/geral/wiki/Roteiro-de-Elabora%C3%A7%C3%A3o-de-Norma-Jur%C3%ADdica]]
