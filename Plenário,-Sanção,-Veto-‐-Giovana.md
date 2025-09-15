@@ -12,6 +12,7 @@ ex:
 
 Para inserir tipo de sessão plenária, no menu horizontal clique em **Sistema**, depois em **Tabelas Auxiliares**; no **Módulo Sessão Plenária** clique em **Tipo de Sessão Plenária** e **[Adicionar Tipo de Sessão Plenária]**. Digite os dados conforme abaixo: 
 ![WhatsApp Image 2025-09-14 at 20 39 20](https://github.com/user-attachments/assets/6ae56b77-d6af-46fb-8342-ee45fb5a6b2d)
+
 Quanto ao Quórum, deve-se seguir os parâmetros explicitados na Constituição Federal, o que segue:
  “Art. 47. Salvo disposição constitucional em contrário, as deliberações de cada Casa e de suas Comissões serão tomadas por maioria dos votos, presente a maioria absoluta de seus membros.”
 Maioria absoluta: mais da metade dos membros da casa, por exemplo, se houver em Vetustópolis de Minas 20 membros, é necessária a presença de 11 membros para que se tenha quórum suficiente. 
