@@ -1,6 +1,6 @@
 # CRONOGRAMA
 ### AULA 01. 22/09/2025 - Introdução ao Processo Legislativo (Prof. Rafael Patrus)
-### AULA 02. 29/09/2025 - Introdução ao SAPL - Organização dos Grupos - Parlamentares (Prof. Roberto Novaes e Prof. João)
+### AULA 02. 29/09/2025 - Introdução ao SAPL - Organização dos Grupos - Parlamentares (Prof. Roberto Novaes e Prof. João Augusto Troleis)
 Material para atividade:
 [[Roteiro de Elaboração de Introdução ao SAPL|https://github.com/LabP2/geral/wiki/Aula-02.-Introdu%C3%A7%C3%A3o-ao-SAPL-%E2%80%90-Organiza%C3%A7%C3%A3o-dos-Grupos-%E2%80%90-Parlamentares]]
 
@@ -11,13 +11,13 @@ História da cidade de Vetustopolis de Minas Gerais:
 [[Roteiro de Pesquisa|https://github.com/LabP2/geral/wiki/Vetustopolis-de-Minas-Gerais]]
 
 ### AULA 03. 13/10/2025 - Federações, coligações e partidos: do processo eleitoral ao processo legislativo - (Prof. e Juiz Eleitoral Vinicius Diniz Monteiro de Barros, PUC/MG)
-### AULA 04. 20/10/2025 - [[Visita a Câmara de Ibirite às 14h00 e Aula sobre Sessões, Mesa Diretora e Comissões às 17h00| https://github.com/LabP2/geral/wiki/AULA-04-%E2%80%90-Aula-sobre-Sess%C3%B5es,-Mesa-Diretora-e-Comiss%C3%B5es-%C3%A0s-17h00-(Prof.-Milena)]]
-### AULA 05. 27/10/2025 - Projeto de Lei - Tramitação (Prof. Theo)
+### AULA 04. 20/10/2025 - [[Visita a Câmara de Ibirite às 14h00 e Aula sobre Sessões, Mesa Diretora e Comissões às 17h00| https://github.com/LabP2/geral/wiki/AULA-04-%E2%80%90-Aula-sobre-Sess%C3%B5es,-Mesa-Diretora-e-Comiss%C3%B5es-%C3%A0s-17h00-(Prof. Milena Sampaio)]]
+### AULA 05. 27/10/2025 - Projeto de Lei - Tramitação (Prof. Theo Fonseca)
 Material para atividade:
 [[Roteiro de Elaboração de Matéria Legislativa|https://github.com/LabP2/geral/wiki/Roteiro-%E2%80%90-M%C3%B3dulo-de-Mat%C3%A9rias-Legislativas]]
 ### AULA 06. 10/11/2025 - Os partidos no parlamento - (Prof. e Juiz Eleitoral Leonardo Spencer Oliveira Freitas)
-### AULA 07. 17/11/2025 - Plenário - Sanção - Veto (Prof. Giovana)
-### AULA 08. 24/11/2025 - [[Banco de Normas Jurídicas - Secretaria e Vereadores|https://github.com/LabP2/geral/wiki/BANCO-DE-NORMAS-JUR%C3%8DDICAS-%E2%80%90-SECRETARIA-E-VEREADORES-%E2%80%90-SAPL]]
+### AULA 07. 17/11/2025 - Plenário - Sanção - Veto (Prof. Giovana Camila Henrique)
+### AULA 08. 24/11/2025 - [[Banco de Normas Jurídicas - Secretaria e Vereadores (Prof. Ryan Rosado)|https://github.com/LabP2/geral/wiki/BANCO-DE-NORMAS-JUR%C3%8DDICAS-%E2%80%90-SECRETARIA-E-VEREADORES-%E2%80%90-SAPL]]
 Material para atividade:
 [[Roteiro de Elaboração de Norma Jurídica|https://github.com/LabP2/geral/wiki/Roteiro-de-Elabora%C3%A7%C3%A3o-de-Norma-Jur%C3%ADdica]]
 ### AULA 09. 01/12/2025 - Apresentação Final
