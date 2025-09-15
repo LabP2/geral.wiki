@@ -9,18 +9,28 @@
 
 ### RESUMO
 
+1.1. Legislatura, Sessão Legislativa e Sessão (Reunião) Plenária
+
 ### 1. Legislatura, Sessão Legislativa e Sessão (Reunião) Plenária
 Para compreendermos o que significa cada um desses termos, vamos usar como exemplo o Regimento interno da Câmara Municipal de Belo Horizonte
 
-_Art. 8º A legislatura, cuja duração coincide com o mandato dos vereadores, será composta de sessões legislativas, correspondentes, cada uma, a um ano civil completo.
-_Art. 9º Cada sessão legislativa é composta de duas sessões, que são:
-_I - ordinárias, as que ocorrem, independentemente de convocação, entre os meses de fevereiro e dezembro;
-_II - extraordinárias, as que ocorrem no mês de janeiro, mediante convocação nos termos do art. 73 da [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg).
-_§ 1º Nas reuniões da sessão extraordinária somente se deliberará sobre as proposições objeto da convocação.
-_§ 2º A sessão extraordinária:
-_I - somente será instalada após transcorridas pelo menos vinte e quatro horas da publicação de sua convocação em diário oficial;
-_II - encerrar-se-á ao final do prazo estabelecido para seu funcionamento, pelo término da apreciação das proposições objeto da convocação ou em 31 de janeiro.
-_§ 3º A publicação de que trata o inciso I do § 2º somente poderá ser feita dois dias úteis após terem sido distribuídos os avulsos relativos às proposições a serem apreciadas._
+Art. 8º A legislatura, cuja duração coincide com o mandato dos vereadores, será composta de sessões legislativas, correspondentes, cada uma, a um ano civil completo.
+
+Art. 9º Cada sessão legislativa é composta de duas sessões, que são:
+
+I - ordinárias, as que ocorrem, independentemente de convocação, entre os meses de fevereiro e dezembro;
+
+II - extraordinárias, as que ocorrem no mês de janeiro, mediante convocação nos termos do art. 73 da [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg).
+
+§ 1º Nas reuniões da sessão extraordinária somente se deliberará sobre as proposições objeto da convocação.
+
+§ 2º A sessão extraordinária:
+
+I - somente será instalada após transcorridas pelo menos vinte e quatro horas da publicação de sua convocação em diário oficial;
+
+II - encerrar-se-á ao final do prazo estabelecido para seu funcionamento, pelo término da apreciação das proposições objeto da convocação ou em 31 de janeiro.
+
+§ 3º A publicação de que trata o inciso I do § 2º somente poderá ser feita dois dias úteis após terem sido distribuídos os avulsos relativos às proposições a serem apreciadas.
 
 A **legislatura municipal** coincide com o mandato dos vereadores, ou seja, tem a mesma duração de quatro anos, conforme previsto na Constituição Federal e na Lei Orgânica do Município. Cada legislatura é estruturada em **sessões legislativas**, correspondendo cada sessão a um ano civil completo, ou seja, de 1º de janeiro a 31 de dezembro. Essa organização visa garantir continuidade e regularidade aos trabalhos do Legislativo municipal, permitindo que cada ano de mandato tenha um ciclo completo de atividades legislativas, com sessões ordinárias, extraordinárias e processos de fiscalização e deliberação.
 
@@ -42,32 +52,59 @@ O § 3º regula a publicação da convocação: ela só pode ocorrer dois dias �
 
 A **Sessão Plenária **corresponde ao foro apropriado para a tomada de decisões sobre os projetos de lei e outras matérias legislativas ou administrativas, aprovadas ou rejeitadas em votação pelos parlamentares. É dirigida pela Mesa Diretora de acordo com o Regimento Interno da Casa. As decisões votadas em Plenário são soberanas e prevalecem sobre interesses ou vontades individuais. A sessões plenárias também podem ser chamadas de **reuniões plenárias.** 
 
-_Art. 10 As reuniões da Câmara são:
-_I - ordinárias, as que se realizam uma vez por dia, às 14 horas e 30 minutos, nos dez últimos dias úteis de cada mês, salvo:
-_a) em janeiro e em julho, em que não são realizadas;
-_b) em junho e em agosto, em que se realizam nos quinze últimos;
-_c) em novembro e em dezembro, em que se realizam nos dez primeiros;(Inciso I com Redação dada pela Resolução nº 2.030, de 19/10/1999)
-_II - extraordinárias, as que se realizam em dia ou horário diferente do fixado para as ordinárias;
-_III - especiais, as que se realizam para a exposição de assuntos de relevante interesse público;
-_IV - solenes, as de instalação de legislatura, as realizadas para eleição e posse da Mesa e as destinadas a entrega de títulos e comendas.(Inciso IV com Redação dada pela Resolução nº 2.050, de 09/10/2003)
-_§ 1º As reuniões solenes e as especiais são realizadas com qualquer número, exceto a tratada no art. 2º e as de eleição e de posse da segunda Mesa.
-_§ 2º As reuniões solenes de eleição e de posse da segunda Mesa realizar-se-ão independentemente de convocação e ocorrerão, respectivamente, às 9:00 horas do dia 12 de dezembro da segunda sessão legislativa e às 14:00 horas do dia 1º de janeiro subseqüente.
-_§ 3º A pauta das reuniões será distribuída com antecedência mínima de seis horas.
-_§ 4º A Câmara terá dois recessos no ano, sendo um no mês de janeiro e outro que se iniciará em 1º de julho e terminará em agosto, antes da realização das respectivas reuniões ordinárias.
-_Art. 11 A reunião extraordinária será convocada nos mesmos termos da sessão extraordinária e se submeterá às mesmas restrições e prazos.
-_§ 1º A reunião extraordinária encerrar-se-á ao findar o horário regimental para sua duração ou ao término da apreciação das proposições objeto da convocação.
-_§ 2º Poderá ser convocado um conjunto de reuniões extraordinárias para o período mensal em que não houver reunião ordinária, que se encerrará ao findar o prazo estabelecido para seu funcionamento, ao término da apreciação das proposições objeto da convocação ou quando se iniciar o período mensal de reunião ordinária.
-_§ 3º Se não forem apreciadas todas as proposições constantes da convocação da reunião extraordinária ou do conjunto de reuniões extraordinárias, ficarão elas novamente sujeitas às regras de inclusão em pauta para as reuniões ordinárias.
-_§ 4º Durante a sessão extraordinária ou conjunto de reuniões extraordinárias, o anúncio das proposições objeto da convocação será feito ao final de cada reunião para a primeira subseqüente, exceto no caso da primeira reunião, quando será feito mediante distribuição da pauta respectiva com seis horas de antecedência.
-_Art. 12 As reuniões são públicas e somente nos casos previstos na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg) o voto é secreto.
-_Art. 13 As reuniões da Câmara somente serão realizadas com a presença da maioria de seus membros, ressalvado o disposto no § 1º do art. 10.
-_§ 1º No horário marcado para o início de reunião que dependa de quorum para sua realização, será feita chamada e, constatada a falta de número regimental, o presidente aguardará, pelo prazo de trinta minutos, que ele se complete.
-_§ 2º Caso o quorum se complete, a reunião será aberta, respeitando-se, no seu transcurso, o tempo de duração previsto para cada uma de suas partes.
-_§ 3º Após abrir a reunião, o presidente convidará um vereador para, da Tribuna, fazer a leitura de um versículo das escrituras sagradas e, em seguida, pronunciará as seguintes palavras: "Sob a proteção de Deus e em nome do povo de Belo Horizonte, iniciamos nossos trabalhos", seguindo, a partir daí, a ordem dos atos prevista no art. 15.(§ 3º com Redação dada pela Resolução nº 2.046, de 11/12/2001)
-_§ 4º Transcorrido o prazo previsto no § 1º e persistindo a falta de quorum, o presidente deixará de abrir a reunião e solicitará ao secretário-geral que anuncie a pauta da segunda reunião ordinária subseqüente.
-_Art. 14 Durante as reuniões somente poderão permanecer no Plenário os vereadores, os servidores em serviço, as autoridades a quem a Mesa conferir essa distinção, os ex-vereadores, os fotógrafos e os cinegrafistas credenciados e o signatário de proposição de iniciativa popular a ser apreciada, este último apenas durante a discussão respectiva.
-_§ 1º Independerá de autorização a gravação ou a transmissão ao vivo, por rádio ou televisão, de reunião da Câmara, desde que não se proceda a entrevistas ou que os profissionais referidos no caput não se manifestem enquanto permanecerem no Plenário.
-_§ 2º O acesso de jornalistas, para quaisquer fins, inclusive entrevistas, será livre nas dependências contíguas ao Plenário._
+##1.2 Às reuniões da Câmara 
+
+Art. 10 As reuniões da Câmara são:
+
+I - ordinárias, as que se realizam uma vez por dia, às 14 horas e 30 minutos, nos dez últimos dias úteis de cada mês, salvo:
+
+a) em janeiro e em julho, em que não são realizadas;
+
+b) em junho e em agosto, em que se realizam nos quinze últimos;
+
+c) em novembro e em dezembro, em que se realizam nos dez primeiros;(Inciso I com Redação dada pela Resolução nº 2.030, de 19/10/1999)
+
+II - extraordinárias, as que se realizam em dia ou horário diferente do fixado para as ordinárias;
+
+III - especiais, as que se realizam para a exposição de assuntos de relevante interesse público;
+
+IV - solenes, as de instalação de legislatura, as realizadas para eleição e posse da Mesa e as destinadas a entrega de títulos e comendas.(Inciso IV com Redação dada pela Resolução nº 2.050, de 09/10/2003)
+
+§ 1º As reuniões solenes e as especiais são realizadas com qualquer número, exceto a tratada no art. 2º e as de eleição e de posse da segunda Mesa.
+
+§ 2º As reuniões solenes de eleição e de posse da segunda Mesa realizar-se-ão independentemente de convocação e ocorrerão, respectivamente, às 9:00 horas do dia 12 de dezembro da segunda sessão legislativa e às 14:00 horas do dia 1º de janeiro subseqüente.
+
+§ 3º A pauta das reuniões será distribuída com antecedência mínima de seis horas.
+
+§ 4º A Câmara terá dois recessos no ano, sendo um no mês de janeiro e outro que se iniciará em 1º de julho e terminará em agosto, antes da realização das respectivas reuniões ordinárias.
+
+Art. 11 A reunião extraordinária será convocada nos mesmos termos da sessão extraordinária e se submeterá às mesmas restrições e prazos.
+
+§ 1º A reunião extraordinária encerrar-se-á ao findar o horário regimental para sua duração ou ao término da apreciação das proposições objeto da convocação.
+
+§ 2º Poderá ser convocado um conjunto de reuniões extraordinárias para o período mensal em que não houver reunião ordinária, que se encerrará ao findar o prazo estabelecido para seu funcionamento, ao término da apreciação das proposições objeto da convocação ou quando se iniciar o período mensal de reunião ordinária.
+
+§ 3º Se não forem apreciadas todas as proposições constantes da convocação da reunião extraordinária ou do conjunto de reuniões extraordinárias, ficarão elas novamente sujeitas às regras de inclusão em pauta para as reuniões ordinárias.
+
+§ 4º Durante a sessão extraordinária ou conjunto de reuniões extraordinárias, o anúncio das proposições objeto da convocação será feito ao final de cada reunião para a primeira subseqüente, exceto no caso da primeira reunião, quando será feito mediante distribuição da pauta respectiva com seis horas de antecedência.
+
+Art. 12 As reuniões são públicas e somente nos casos previstos na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg) o voto é secreto.
+
+Art. 13 As reuniões da Câmara somente serão realizadas com a presença da maioria de seus membros, ressalvado o disposto no § 1º do art. 10.
+
+§ 1º No horário marcado para o início de reunião que dependa de quorum para sua realização, será feita chamada e, constatada a falta de número regimental, o presidente aguardará, pelo prazo de trinta minutos, que ele se complete.
+
+§ 2º Caso o quorum se complete, a reunião será aberta, respeitando-se, no seu transcurso, o tempo de duração previsto para cada uma de suas partes.
+
+§ 3º Após abrir a reunião, o presidente convidará um vereador para, da Tribuna, fazer a leitura de um versículo das escrituras sagradas e, em seguida, pronunciará as seguintes palavras: "Sob a proteção de Deus e em nome do povo de Belo Horizonte, iniciamos nossos trabalhos", seguindo, a partir daí, a ordem dos atos prevista no art. 15.(§ 3º com Redação dada pela Resolução nº 2.046, de 11/12/2001)
+
+§ 4º Transcorrido o prazo previsto no § 1º e persistindo a falta de quorum, o presidente deixará de abrir a reunião e solicitará ao secretário-geral que anuncie a pauta da segunda reunião ordinária subseqüente.
+
+Art. 14 Durante as reuniões somente poderão permanecer no Plenário os vereadores, os servidores em serviço, as autoridades a quem a Mesa conferir essa distinção, os ex-vereadores, os fotógrafos e os cinegrafistas credenciados e o signatário de proposição de iniciativa popular a ser apreciada, este último apenas durante a discussão respectiva.
+
+§ 1º Independerá de autorização a gravação ou a transmissão ao vivo, por rádio ou televisão, de reunião da Câmara, desde que não se proceda a entrevistas ou que os profissionais referidos no caput não se manifestem enquanto permanecerem no Plenário.
+
+§ 2º O acesso de jornalistas, para quaisquer fins, inclusive entrevistas, será livre nas dependências contíguas ao Plenário._
 
 As **reuniões da Câmara Municipal** constituem o espaço formal de deliberação, votação e debate entre os vereadores, sendo reguladas por normas regimentais que organizam sua periodicidade, modalidades, quórum e condições de funcionamento. Essa estrutura garante previsibilidade, publicidade e legitimidade às decisões tomadas no âmbito do Poder Legislativo local.
 
@@ -111,17 +148,28 @@ _4. Escolha a sessão legislativa._ ??????
 Para compreendermos o significado de mesa diretora, vamos usar como exemplo o Regimento interno da Câmara Municipal de Belo Horizonte. 
 
 ## 2.1 Composição e competência
-_Art. 37 A Mesa compõe-se do presidente, do 1º e do 2º vice-presidentes, do secretário-geral e do 1º e do 2º secretários, com mandato de duas sessões legislativas, vedada a recondução para o mesmo cargo na eleição subseqüente.(Redação dada pela Resolução nº 2.053, de 27/12/2004)
-_§ 1º No caso de vacância, o preenchimento do cargo vago pelo prazo restante do mandato do antecessor será feito:
-_I - por meio de eleição, quando faltarem seis meses ou mais para o término do mandato da Mesa;
-_II - por indicação do Colégio de Líderes, nas demais hipóteses.
-_§ 2º Durante as reuniões da Câmara tomarão assento à mesa o presidente, o secretário-geral, seus substitutos regimentais, na ordem em que aparecem no caput, ou qualquer outro vereador, em caso de ausência ou impedimento de todos eles.
-_Art. 38 Compete privativamente à Mesa, entre outras atribuições previstas neste Regimento e na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg):
-_I - aprovar a proposta do orçamento anual da Secretaria da Câmara e a de pedido de crédito adicional;
-_II - emitir parecer sobre os projetos:
-_a) previstos no inciso I do art. 88 da [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg);
-_b) que proponham alteração deste Regimento;
-_c) que fixe a remuneração dos agentes políticos._
+
+Art. 37 A Mesa compõe-se do presidente, do 1º e do 2º vice-presidentes, do secretário-geral e do 1º e do 2º secretários, com mandato de duas sessões legislativas, vedada a recondução para o mesmo cargo na eleição subseqüente.(Redação dada pela Resolução nº 2.053, de 27/12/2004)
+
+§ 1º No caso de vacância, o preenchimento do cargo vago pelo prazo restante do mandato do antecessor será feito:
+
+I - por meio de eleição, quando faltarem seis meses ou mais para o término do mandato da Mesa;
+
+II - por indicação do Colégio de Líderes, nas demais hipóteses.
+
+§ 2º Durante as reuniões da Câmara tomarão assento à mesa o presidente, o secretário-geral, seus substitutos regimentais, na ordem em que aparecem no caput, ou qualquer outro vereador, em caso de ausência ou impedimento de todos eles.
+
+Art. 38 Compete privativamente à Mesa, entre outras atribuições previstas neste Regimento e na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg):
+
+I - aprovar a proposta do orçamento anual da Secretaria da Câmara e a de pedido de crédito adicional;
+
+II - emitir parecer sobre os projetos:
+
+a) previstos no inciso I do art. 88 da [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg);
+
+b) que proponham alteração deste Regimento;
+
+c) que fixe a remuneração dos agentes políticos._
 
 A **Mesa Diretora da Câmara Municipal** é o órgão responsável pela condução dos trabalhos legislativos e administrativos da Casa. De acordo com o Art. 37, sua composição inclui o presidente, o 1º e o 2º vice-presidentes, o secretário-geral e o 1º e 2º secretários, todos com mandato de duas sessões legislativas. A norma veda a recondução para o mesmo cargo na eleição seguinte, o que busca garantir alternância de funções e evitar a perpetuação de vereadores em posições de comando.
 
@@ -143,6 +191,7 @@ Mesa Diretora é o órgão colegiado, composto de no mínimo três membros efeti
 Para compreendermos o significado de comissões, vamos usar como exemplo o Regimento interno da Câmara Municipal de Belo Horizonte. 
 
 ## 3.1. Disposições gerais
+
 Art. 46 As comissões da Câmara são:
 
 I - permanentes, as que subsistem nas legislaturas;
