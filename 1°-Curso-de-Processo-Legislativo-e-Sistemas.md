@@ -1,6 +1,6 @@
 # CRONOGRAMA
 ### AULA 01. 22/09/2025 - Introdução ao Processo Legislativo (Prof. Rafael Patrus)
-### AULA 02. 29/09/2025 - Introdução ao SAPL - Organização dos Grupos - Parlamentares (Prof. Roberto Novaes e Prof. João Augusto Troleis)
+### AULA 02. 29/09/2025 - Introdução ao SAPL - Organização dos Grupos - Entre a Norma e o sistema: O SAPL como Arquitetura Digital do Legislativo (Prof. Roberto Novaes e Prof. João Augusto Troleis)
 Material para atividade:
 [[Roteiro de Elaboração de Introdução ao SAPL|https://github.com/LabP2/geral/wiki/Aula-02.-Introdu%C3%A7%C3%A3o-ao-SAPL-%E2%80%90-Organiza%C3%A7%C3%A3o-dos-Grupos-%E2%80%90-Parlamentares]]
 
