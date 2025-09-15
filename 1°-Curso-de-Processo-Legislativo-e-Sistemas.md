@@ -9,8 +9,10 @@ História da cidade de Vetustopolis de Minas Gerais:
 [[Roteiro de Pesquisa|https://github.com/LabP2/geral/wiki/Vetustopolis-de-Minas-Gerais]]
 
 ### AULA 03. 13/10/2025 - Federações, coligações e partidos: do processo eleitoral ao processo legislativo - (Prof. e Juiz Eleitoral Vinicius Diniz Monteiro de Barros, PUC/MG)
-### AULA 04. 20/10/2025 - [[Visita a Câmara de Ibirite às 14h00 e Aula Bastidores e Engrenagens da Democracia: Sessões, Mesa Diretora e Comissões como Espaços de Conflito e Consenso às 17h00| https://github.com/LabP2/geral/wiki/AULA-04-%E2%80%90-Aula-sobre-Sess%C3%B5es,-Mesa-Diretora-e-Comiss%C3%B5es-%C3%A0s-17h00-(Prof. Milena Sampaio)]]
-### AULA 05. 27/10/2025 - Projeto de Lei - Tramitação (Prof. Theo Fonseca)
+
+### VISITA TÉCNICA. 20/10/2025 - Visita a Câmara de Ibirite das 14h às 16h30
+### AULA 04. 20/10/2025 - [[Bastidores e Engrenagens da Democracia: Sessões, Mesa Diretora e Comissões como Espaços de Conflito e Consenso (17h às 18h30| https://github.com/LabP2/geral/wiki/AULA-04-%E2%80%90-Aula-sobre-Sess%C3%B5es,-Mesa-Diretora-e-Comiss%C3%B5es-%C3%A0s-17h00-(Prof. Milena Sampaio)]]
+### AULA 05. 27/10/2025 - Do Esboço à Norma: a Jornada do Projeto de Lei (Prof. Theo Fonseca)
 Material para atividade:
 [[Roteiro de Elaboração de Matéria Legislativa|https://github.com/LabP2/geral/wiki/Roteiro-%E2%80%90-M%C3%B3dulo-de-Mat%C3%A9rias-Legislativas]]
 ### AULA 06. 10/11/2025 - Os partidos no parlamento - (Prof. e Juiz Eleitoral Leonardo Spencer Oliveira Freitas)
