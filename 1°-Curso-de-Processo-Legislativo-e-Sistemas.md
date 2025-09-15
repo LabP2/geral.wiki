@@ -11,7 +11,7 @@ História da cidade de Vetustopolis de Minas Gerais:
 ### AULA 03. 13/10/2025 - Federações, coligações e partidos: do processo eleitoral ao processo legislativo - (Prof. e Juiz Eleitoral Vinicius Diniz Monteiro de Barros, PUC/MG)
 
 ### VISITA TÉCNICA. 20/10/2025 - Visita a Câmara de Ibirite das 14h às 16h30
-### AULA 04. 20/10/2025 - [[Bastidores e Engrenagens da Democracia: Sessões, Mesa Diretora e Comissões como Espaços de Conflito e Consenso (17h às 18h30)| https://github.com/LabP2/geral/wiki/AULA-04-%E2%80%90-Aula-sobre-Sess%C3%B5es,-Mesa-Diretora-e-Comiss%C3%B5es-%C3%A0s-17h00-(Prof. Milena Sampaio)]]
+### AULA 04. 20/10/2025 - [[Bastidores e Engrenagens da Democracia: Sessões, Mesa Diretora e Comissões como Espaços de Conflito e Consenso (17h às 18h30)| https://github.com/LabP2/geral/wiki/AULA-04.-20-10-2025-%E2%80%90-Bastidores-e-Engrenagens-da-Democracia:-Sess%C3%B5es,-Mesa-Diretora-e-Comiss%C3%B5es-como-Espa%C3%A7os-de-Conflito-e-Consenso-(17h-%C3%A0s-18h30)-(Prof.-Milena-Sampaio)]]
 ### AULA 05. 27/10/2025 - [[Do Esboço à Norma: a Jornada do Projeto de Lei (Prof. Theo Fonseca)| https://github.com/LabP2/geral/wiki/AULA-05.-27-10-2025-%E2%80%90-Do-Esbo%C3%A7o-%C3%A0-Norma:-a-Jornada-do-Projeto-de-Lei-(Prof.-Theo-Fonseca)]]
 ### AULA 06. 10/11/2025 - Os partidos no parlamento - (Prof. e Juiz Eleitoral Leonardo Spencer Oliveira Freitas)
 ### AULA 07. 17/11/2025 - O Teatro da Deliberação: O Plenário como Espaço de Voz e Conflito (Prof. Giovana Camila Henrique)
