@@ -3,6 +3,7 @@ Módulo Sessão Plenária:
 O que é uma sessão plenária? 
 
 **Sessão Plenária** é a reunião formal dos vereadores (no caso de uma câmara municipal) ou parlamentares (em assembleias ou no Congresso) para **deliberar sobre matérias legislativas**. Cada sessão ocorre em dias e horários pré-definidos de acordo com o Regimento Interno de cada Casa Legislativa.
+
  ![WhatsApp Image 2025-09-14 at 20 39 01](https://github.com/user-attachments/assets/f2ad6e93-be4b-4edb-9df8-876d020406f3)
 
  1.1 Tipo se Sessão Plenária:
@@ -11,6 +12,7 @@ Existem 2 tipos de Sessões Plenárias. As ordinárias que são aquelas que se r
 ex:
 
 Para inserir tipo de sessão plenária, no menu horizontal clique em **Sistema**, depois em **Tabelas Auxiliares**; no **Módulo Sessão Plenária** clique em **Tipo de Sessão Plenária** e **[Adicionar Tipo de Sessão Plenária]**. Digite os dados conforme abaixo: 
+
 ![WhatsApp Image 2025-09-14 at 20 39 20](https://github.com/user-attachments/assets/6ae56b77-d6af-46fb-8342-ee45fb5a6b2d)
 
 Quanto ao Quórum, deve-se seguir os parâmetros explicitados na Constituição Federal, o que segue:
@@ -21,23 +23,28 @@ Maioria dos votos: metade dos votos presentes mais 1
 Tipo de Expediente: 
 Há dois conceitos de Expediente: O primeiro como sendo o espaço da sessão ou da reunião reservado para abertura, leitura da ata anterior, comunicação das matérias distribuídas aos relatores, leitura de correspondências enviadas e recebidas, leitura de matérias sobre a Mesa, etc. O segundo, como sendo o tempo reservado aos parlamentares para breves comunicações. Cada parlamento utilizará o conceito de Expediente conforme o seu Regimento Interno.
 Para incluir os tipos de Expediente, no menu horizontal clique em **Sistema**, em seguida clique em **Tabelas Auxiliares**. No **Módulo Sessão Plenária**, clique em **Tipo de Expediente**. Para inserir, clique em **[Adicionar Tipo de Expediente]**.
+
 ![WhatsApp Image 2025-09-14 at 20 39 35](https://github.com/user-attachments/assets/963f4044-fed6-4c5f-9835-667ed28356ae)
 
 Tipos de Resultado de Votação: 
 Para inserir tipo de Resultado de Votação, no menu horizontal clique em **Sistema**, depois em **Tabelas Auxiliares**; no **Módulo Sessão Plenária** clique em **Tipo de Sessão Plenária** e **[Adicionar Tipos de Resultado de Votação]**
+
 ![WhatsApp Image 2025-09-14 at 20 39 35](https://github.com/user-attachments/assets/f65e0841-dfcd-4144-ac0a-ef45fc88e286)
 
 Ordenação do Resumo:
 O SAPL permite, nesta tabela auxiliar, reposicionar as várias informações contidas no módulo Sessão Plenária. Podemos, por exemplo, colocar a Mesa Diretora como o primeiro item a ser apresentado no Resumo e colocar o item Oradores das Explicações Pessoais como o último. As matérias enviadas para votação poderão ser retiradas, caso necessite. Na tabela, digite os dados conforme abaixo: O parlamentar ao se ausentar da sessão plenária, poderá justificar sua falta. Digite os dados conforme a seguir: Para ordenar o resumo da sessão plenária, clique em Ordenação do Resumo. Clique em cada campo e selecione o item, conforme dados abaixo:
+
  ![WhatsApp Image 2025-09-14 at 20 39 53](https://github.com/user-attachments/assets/c3d1c397-15f0-40b5-9bef-ce91543bcbbe)
 
 Tipos de retiradas de pauta: 
 As matérias enviadas para votação poderão ser retiradas, caso necessite. Na tabela, digite os dados conforme abaixo:
+
 ![WhatsApp Image 2025-09-14 at 20 40 09](https://github.com/user-attachments/assets/0f115eed-942f-43ca-9417-168854e123a9)
 
 Tipos de Justificativa: 
 O parlamentar ao se ausentar da sessão plenária, poderá justificar sua falta.
 Digite os dados conforme a seguir:
+
 ![WhatsApp Image 2025-09-14 at 20 40 26](https://github.com/user-attachments/assets/8160b769-338d-4227-8bd6-5bb09175ec04)
 
 1.2. O que é uma Sanção?
