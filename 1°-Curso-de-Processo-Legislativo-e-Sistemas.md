@@ -14,8 +14,7 @@ História da cidade de Vetustopolis de Minas Gerais:
 ### AULA 04. 20/10/2025 - [[Bastidores e Engrenagens da Democracia: Sessões, Mesa Diretora e Comissões como Espaços de Conflito e Consenso (17h às 18h30)| https://github.com/LabP2/geral/wiki/AULA-04.-20-10-2025-%E2%80%90-Bastidores-e-Engrenagens-da-Democracia:-Sess%C3%B5es,-Mesa-Diretora-e-Comiss%C3%B5es-como-Espa%C3%A7os-de-Conflito-e-Consenso-(17h-%C3%A0s-18h30)-(Prof.-Milena-Sampaio)]]
 ### AULA 05. 27/10/2025 - [[Do Esboço à Norma: a Jornada do Projeto de Lei (Prof. Theo Fonseca)| https://github.com/LabP2/geral/wiki/AULA-05.-27-10-2025-%E2%80%90-Do-Esbo%C3%A7o-%C3%A0-Norma:-a-Jornada-do-Projeto-de-Lei-(Prof.-Theo-Fonseca)]]
 ### AULA 06. 10/11/2025 - Os partidos no parlamento - (Prof. e Juiz Eleitoral Leonardo Spencer Oliveira Freitas)
-### AULA 07. 17/11/2025 - O Teatro da Deliberação: O Plenário como Espaço de Voz e Conflito (Prof. Giovana Camila Henrique)
-Material para atividade: [[Roteiro de Pesquisa|https://github.com/LabP2/geral/wiki/AULA-07.-17-11-2025-%E2%80%90-Plen%C3%A1rio-%E2%80%90-San%C3%A7%C3%A3o-%E2%80%90-Veto-(Prof.-Giovana)]]
+### AULA 07. 17/11/2025 - [[O Teatro da Deliberação: O Plenário como Espaço de Voz e Conflito (Prof. Giovana Camila Henrique)| https://github.com/LabP2/geral/wiki/AULA-07.-17-11-2025-%E2%80%90-O-Teatro-da-Delibera%C3%A7%C3%A3o:-O-Plen%C3%A1rio-como-Espa%C3%A7o-de-Voz-e-Conflito-(Prof.-Giovana-Camila-Henrique)]]
 ### AULA 08. 24/11/2025 - [[Banco de Normas Jurídicas - Secretaria e Vereadores (Prof. Ryan Rosado)|https://github.com/LabP2/geral/wiki/BANCO-DE-NORMAS-JUR%C3%8DDICAS-%E2%80%90-SECRETARIA-E-VEREADORES-%E2%80%90-SAPL]]
 Material para atividade:
 [[Roteiro de Elaboração de Norma Jurídica|https://github.com/LabP2/geral/wiki/Roteiro-de-Elabora%C3%A7%C3%A3o-de-Norma-Jur%C3%ADdica]]
