@@ -133,3 +133,337 @@ Dessa forma, os artigos 37 e 38 evidenciam que a Mesa Diretora não se limita a 
 
 Mesa Diretora é o órgão colegiado, composto de no mínimo três membros efetivos – Presidente e 1º e 2º Secretários – a quem cabe a direção dos trabalhos legislativos. Os parlamentares integrantes da Mesa Diretora são eleitos por seus pares na primeira reunião de instalação do período legislativo, para um mandato de um a dois anos.
 
+### 1.1 Como incluir a Mesa Diretora no SAPL? 
+1. Clique no ícone "mesa diretora" na página inicial do SAPL
+2. Escolha uma legislatura em que a mesa será responsável (o período de mandato dos vereadores). Ex: 1ª (2025 - 2028) (Atual). 
+3. Escolha uma Sessão Legislativa em que a mesa será responsável (duração de um ano). Ex: 1ª (2025 - 2025) (Atual). 
+4. Logo em seguida escolha a composição da mesa. Para isso voce deve ter feito o cadastro do Parlamentar na aba de parlamentar e assim, seleciona-lo no campo "Parlamentar Cargo". Em seguida selecionar se ele será presidente ou vice-presidente. Logo em seguida é so clicar em "incluir". E repetir esse processo ate incluir os dois cargos (presidente e vice- presidente). 
+
+### 3. Comissão
+Para compreendermos o significado de comissões, vamos usar como exemplo o Regimento interno da Câmara Municipal de Belo Horizonte. 
+
+## 3.1. Disposições gerais
+Art. 46 As comissões da Câmara são:
+
+I - permanentes, as que subsistem nas legislaturas;
+
+II - temporárias, as que se extinguem com o término da legislatura ou antes dele, se atingido o fim para que foram criadas ou findo o prazo estipulado para o seu funcionamento.
+
+Art. 47 Os membros efetivos das comissões e seus respectivos suplentes serão nomeados pelo presidente.
+
+§ 1º Haverá tantos suplentes quantos forem os membros efetivos das comissões, exceto no caso da comissão de representação, que não os terá.
+
+§ 2º É vedada a participação de membro da Mesa em comissão, a qualquer título, exceto na de representação.
+
+§ 3º Na composição das comissões deverá ser assegurada, tanto quanto possível, participação proporcional das bancadas.
+
+§ 4º Caberá ao presidente a escolha dos membros das comissões, no prazo de cinco dias, a contar do fato que ensejar sua constituição, salvo as hipóteses dos §§ 5º e 6º.
+
+§ 5º No caso de comissão processante, os membros serão sorteados entre os vereadores desimpedidos e pertencentes a diferentes bancadas, na primeira reunião subseqüente ao recebimento da denúncia, logo após a leitura e a aprovação da ata.
+
+§ 6º No caso de comissão permanente, de comissão parlamentar de inquérito e das comissões especiais de que tratam os incisos I e III do art. 56, a escolha dos membros será feita pelos líderes.
+
+§ 7º A escolha a que se refere o parágrafo anterior deverá ocorrer em cinco dias, contados:
+
+I - do início da primeira e da terceira sessões legislativas, no caso de comissões permanentes;
+
+II - da aprovação do requerimento que solicitar a constituição da comissão parlamentar de inquérito ou da comissão especial de que trata o inciso III do art. 56;
+
+III - do final do prazo para apresentação de emenda em primeiro turno, no caso da comissão especial de que trata o inciso I do art. 56.
+
+§ 8º Esgotando-se o prazo a que se refere o parágrafo anterior sem que os líderes tenham definido os membros das comissões, a escolha será feita pelo presidente.
+
+§ 9º No caso de comissão parlamentar de inquérito, o primeiro signatário do requerimento que a constituiu deverá ser um membro efetivo desta, não podendo, entretanto, ser este eleito seu presidente ou relator.
+
+§ 10 A composição de comissão permanente subsistirá pelo prazo de dois anos.
+
+§ 11 Os suplentes substituirão os respectivos membros efetivos, em suas ausências ou impedimentos.
+
+Art. 48 Às comissões, em razão da matéria de sua competência ou da finalidade de sua constituição, cabe, além de outras atribuições previstas neste Regimento ou na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg):
+
+I - apreciar proposições submetidas ao seu exame;
+
+II - exercer a fiscalização e o controle dos atos da administração pública, mediante diligência;
+
+III - propor a sustação dos atos normativos do Executivo que exorbitem do poder regulamentar, elaborando o respectivo projeto de resolução;
+
+IV - estudar qualquer assunto compreendido no respectivo campo temático ou área de atividade, podendo promover, em seu âmbito, conferências, exposições, seminários ou eventos congêneres.
+
+Parágrafo Único - As comissões somente se pronunciam mediante parecer, que obedecerá, nos casos dos incisos II a IV, às mesmas regras aplicáveis ao parecer incidente sobre proposição, no que couber.
+
+Art. 49 As comissões funcionam com a presença, no mínimo, da maioria de seus membros, e as deliberações são tomadas pela maioria dos votos dos presentes.
+
+As comissões da Câmara Municipal são órgãos internos fundamentais para o funcionamento do processo legislativo, pois permitem que assuntos sejam analisados com maior profundidade antes de chegarem ao plenário. De acordo com o regimento, elas podem ser classificadas em **permanentes e temporárias**. As permanentes permanecem ativas durante toda a legislatura, tratando de matérias específicas de forma contínua. Já as temporárias são criadas para finalidades específicas e se extinguem quando atingem o objetivo para o qual foram instituídas ou quando termina a legislatura.
+
+Os membros das comissões, bem como seus suplentes, são designados pelo presidente da Câmara. A regra é que o número de suplentes seja equivalente ao de membros efetivos, com exceção da comissão de representação, que não possui suplência. Importante destacar que os integrantes da Mesa Diretora não podem participar de comissões, salvo na de representação. Além disso, busca-se garantir que a composição das comissões reflita a proporcionalidade das bancadas, assegurando equilíbrio político dentro da Casa.
+
+O processo de formação das comissões varia conforme o tipo. Em regra, o presidente faz as escolhas em até cinco dias, mas há situações específicas. Por exemplo, nas comissões processantes, os membros são definidos por sorteio entre vereadores desimpedidos e de diferentes bancadas, logo após o recebimento da denúncia. Já nas comissões permanentes, nas parlamentares de inquérito e em certas comissões especiais, a escolha dos membros cabe aos líderes partidários, que devem se manifestar dentro de cinco dias. Caso não o façam, a escolha retorna ao presidente. Outro ponto importante é que, nas comissões parlamentares de inquérito, o autor do requerimento que propôs sua criação obrigatoriamente deve ser membro efetivo, mas não pode assumir a presidência nem a relatoria. Além disso, a composição das comissões permanentes é válida por dois anos, e os suplentes substituem os titulares quando necessário.
+
+Quanto às atribuições, as comissões possuem papel central no exame das matérias legislativas. Compete a elas apreciar proposições submetidas ao seu estudo, fiscalizar e controlar atos da administração pública, sugerir a sustação de atos normativos do Executivo que extrapolem o poder regulamentar e, ainda, desenvolver estudos e debates sobre temas de sua competência. Para isso, podem organizar seminários, conferências e outros eventos, aproximando a sociedade da atividade legislativa.
+
+As manifestações das comissões se materializam por meio de pareceres, que seguem regras regimentais específicas, inclusive quando se trata de fiscalizar ou propor sustações de atos do Executivo. No funcionamento prático, cada comissão só pode deliberar se houver a presença da maioria de seus membros, e as decisões são tomadas pelo voto da maioria dos presentes.
+
+Assim, as comissões representam espaços de análise técnica, política e democrática, funcionando como instâncias que qualificam o processo legislativo e fortalecem a fiscalização do poder público.
+
+## 3.2. Da Composição: 
+
+Art. 50 A cada comissão permanente serão conferidas 3 (três) vagas, acrescentando-se, na ordem dos incisos do art. 52.
+
+I - 2 (duas) vagas por comissão, até que todos os vereadores pertençam a alguma comissão;
+
+II - 1 (uma) vaga à primeira comissão subseqüente à última a que tenham sido acrescentadas 2 (duas) vagas, caso, após aplicada a regra da alínea "a", ainda reste vereador que não pertença a comissão.
+
+Parágrafo Único - Terão vaga em comissão permanente apenas os vereadores não componentes da Mesa.(edação dada pela Resolução nº 2.042, de 29/12/2000)
+
+Art. 51 A nenhum vereador será permitido participar de mais de uma comissão permanente, como membro efetivo.(Redação dada pela Resolução nº 2.027, de 24/11/1998)
+
+Esses artigos tratam da **organização das comissões permanentes** e da forma como os vereadores são distribuídos nelas.
+
+O **artigo 50 **estabelece que cada **comissão permanente** deve ter, inicialmente, **três vagas**. A distribuição dessas vagas segue uma lógica para garantir que todos os vereadores participem de pelo menos uma comissão. Primeiro, são atribuídas **duas vagas por comissão até que todos os vereadores estejam contemplados**. Se, depois disso, ainda houver algum vereador sem vaga, atribui-se **uma vaga adicional** à comissão que estiver na ordem subsequente à última que recebeu as duas primeiras vagas, até que todos estejam integrados. **O parágrafo único reforça que apenas os vereadores que não fazem parte da Mesa Diretora podem ocupar vagas em comissões permanentes**, evitando concentração de poder e assegurando maior divisão de funções dentro da Câmara.
+
+Já o **artigo 51** traz uma regra clara de limitação: **nenhum vereador pode ser membro efetivo de mais de uma comissão permanente**. Essa restrição busca equilibrar a participação, impedindo que um mesmo parlamentar acumule funções e concentrando a atuação de forma mais justa entre todos os vereadores.
+
+Em resumo, esses dispositivos asseguram uma distribuição organizada e democrática dos vereadores nas comissões, garantindo que cada um participe ativamente dos trabalhos, sem sobreposição de funções e sem concentração nas mãos da Mesa Diretora ou de um único grupo político.
+
+## 3.3. Da Denominação e da Competência
+
+Art. 52 A competência de cada comissão permanente decorre da matéria compreendida em sua denominação, incumbindo especificamente à:
+
+I - Comissão de Legislação e Justiça:
+
+a) aspecto constitucional, legal e regimental dos projetos, salvo exceções regimentais;
+b) aspecto jurídico e de mérito de projetos sobre denominação de próprios públicos, declaração de utilidade pública, concessão de homenagens cívicas e definição de datas comemorativas;
+c) redação final das proposições;
+
+II - Comissão de Administração Pública:
+
+a) organização político-administrativa do Município;
+b) política de descentralização e regionalização da atividade administrativa;
+c) instrumentos de participação popular na administração pública;
+d) planos de inter-relação dentro da região metropolitana;
+e) regime jurídico dos servidores públicos;
+f) sistema previdenciário dos servidores;
+g) estrutura organizacional e administrativa do Executivo, incluindo as entidades da administração indireta;
+h) delegação de serviços públicos;
+i) matéria referente ao patrimônio público e ao regime jurídico-administrativo dos bens públicos;
+j) prestação de serviços públicos em geral e seu regime jurídico;
+l) matéria referente ao direito administrativo em geral;
+
+III - Comissão de Orçamento e Finanças Públicas:
+
+a) plano plurianual, diretrizes orçamentárias, orçamento anual e créditos adicionais;
+b) repercussão financeira das proposições;
+c) compatibilidade das proposições com o plano diretor, o plano plurianual, a lei de diretrizes orçamentárias e o orçamento anual;
+d) fiscalização da aplicação dos recursos públicos e acompanhamento do cumprimento do plano plurianual, da lei de diretrizes orçamentárias e do orçamento anual;
+e) normas pertinentes ao direito tributário municipal;
+f) matéria financeira em geral e contratação e fiscalização da dívida pública;
+g) atuação do poder público na atividade econômica;
+h) tomada de contas do prefeito e da Mesa;
+
+IV - Comissão de Meio Ambiente e Política Urbana:
+
+a) matéria referente a meio ambiente e a direito ambiental;
+b) política de preservação, proteção e recuperação ambiental;
+c) programa de educação ambiental;
+d) direito urbanístico local;
+e) política de desenvolvimento e planejamento urbano;
+f) parcelamento, ocupação e uso do solo urbano;
+g) regulamentação sobre edificações;
+h) posturas municipais;
+
+V - Comissão de Desenvolvimento Econômico, Transporte e Sistema Viário:
+
+a) plano de desenvolvimento e programa de obras públicas municipais;
+b) política habitacional;
+c) planejamento do sistema viário;
+d) planejamento e gerenciamento do transporte público coletivo e individual;
+e) política de educação para segurança do trânsito;
+f) articulação do transporte e do trânsito municipal com a região metropolitana;
+g) engenharia de trânsito e circulação de veículos de qualquer natureza nas vias públicas;
+
+VI - Comissão de Saúde e Saneamento:
+
+a) política de saúde;
+b) ações e serviços de saúde pública;
+c) política de assistência e vigilância sanitária e epidemiológica;
+d) política de saneamento;
+e) coleta, tratamento e destinação final do lixo;
+
+VII - Comissão de Educação, Ciência Tecnologia, Cultura, Desporto, Lazer e Turismo:
+
+a) política e sistema educacional e cultural;
+b) política de desenvolvimento e proteção do patrimônio histórico-geográfico, arqueológico, cultural, artístico, científico e arquivístico;
+c) promoção da educação física, do desporto e do lazer;
+d) política do desenvolvimento do turismo;
+
+VIII - Comissão de Direitos Humanos e Defesa do Consumidor:
+
+a) assuntos atinentes aos direitos e garantias fundamentais e à cidadania;
+b) tratamento dispensado às questões dos posseiros, dos sem-terra, dos migrantes e dos sem-casa;
+c) preservação e proteção da cultura popular e étnica;
+d) assuntos relativos à família, mulher, criança, adolescente, idoso, portador de deficiência e grupos sociais minoritários;
+e) desenvolvimento e assistência social;
+f) segurança pública;
+g) matéria referente à defesa do consumidor;
+h) comercialização de bens e prestação de serviços;
+i) articulação com órgãos públicos e entidades civis que, direta ou indiretamente, atuam no campo da defesa do consumidor;
+j) política de transporte, abastecimento, armazenamento e distribuição dos alimentos.(Redação dada pela Resolução nº 2.042, de 29/12/2000)
+
+O artigo 52 organiza as comissões permanentes da Câmara Municipal, atribuindo a cada uma delas responsabilidades específicas de acordo com o tema de sua denominação. Isso significa que a Câmara divide suas funções em áreas temáticas, para que os vereadores possam analisar de forma mais aprofundada os assuntos antes de levá-los ao plenário.
+
+A Comissão de Legislação e Justiça é responsável por verificar a legalidade e a constitucionalidade dos projetos, garantindo que eles não contrariem leis maiores. Além disso, analisa o mérito jurídico de homenagens e datas comemorativas e também prepara a redação final das proposições.
+
+A Comissão de Administração Pública cuida de temas ligados à estrutura e funcionamento do Município, como organização administrativa, regime dos servidores, serviços públicos, patrimônio municipal e instrumentos de participação popular. Também analisa matérias de direito administrativo em geral.
+
+A Comissão de Orçamento e Finanças Públicas concentra-se nos aspectos financeiros e orçamentários. Avalia planos e leis orçamentárias (PPA, LDO e LOA), fiscaliza a aplicação de recursos, acompanha a dívida pública e analisa a repercussão financeira das proposições. É a comissão que garante equilíbrio entre propostas políticas e viabilidade econômica.
+
+A Comissão de Meio Ambiente e Política Urbana tem como foco o desenvolvimento urbano sustentável. Trata de meio ambiente, educação ambiental, parcelamento do solo, planejamento urbano, regulamentação de edificações e normas de posturas municipais.
+
+Já a Comissão de Desenvolvimento Econômico, Transporte e Sistema Viário discute planos de obras, política habitacional, transporte coletivo e individual, trânsito e segurança viária. Também busca a integração do sistema viário municipal com a região metropolitana.
+
+A Comissão de Saúde e Saneamento acompanha políticas públicas de saúde, vigilância sanitária e epidemiológica, além de ações de saneamento e gestão de resíduos.
+
+A Comissão de Educação, Ciência, Tecnologia, Cultura, Desporto, Lazer e Turismo trata de um conjunto amplo de áreas: sistema educacional, proteção do patrimônio cultural e científico, incentivo ao esporte e lazer e promoção do turismo local.
+
+Por fim, a Comissão de Direitos Humanos e Defesa do Consumidor é voltada à proteção dos direitos fundamentais, das minorias sociais e do consumidor. Analisa questões ligadas à cidadania, assistência social, segurança pública, relações de consumo e até políticas de alimentação.
+
+Em resumo, o artigo 52 distribui os trabalhos da Câmara em diferentes comissões temáticas, permitindo que cada grupo de vereadores se especialize em um campo específico. Isso facilita a análise técnica e política das proposições e torna o processo legislativo mais organizado, democrático e eficiente.
+
+Para o cumprimento das nossas atividades vamos estipular a criação de 3 Comissões permanentes. Sendo elas: 
+I - Comissão de Legislação e Justiça; 
+II -  Comissão de Direitos Humanos e Defesa do Consumidor;
+III - Comissão de Educação, Ciência Tecnologia, Cultura, Desporto, Lazer e Turismo.
+
+Para fins didaticos nao trabalharemos com comissoes temporarias. No entanto, tal tematica pode ser visualizada dos atigos 54 a 61. 
+
+## 3.4. DA VAGA NAS COMISSÕES
+
+Art. 62 Ocorrerá vaga, na comissão, com a renúncia, perda do lugar e nos casos do art. 21.
+
+§ 1º A renúncia tornar-se-á efetiva desde que, formalizada por escrito ao presidente da comissão, seja por este encaminhada ao presidente da Câmara.
+
+§ 2º A perda do lugar ocorrerá quando o membro efetivo da comissão deixar de comparecer a cinco reuniões ordinárias consecutivas ou a dez alternadas, por sessão legislativa.
+
+§ 3º O presidente da Câmara declarará a perda do lugar, em atendimento a denúncia de qualquer vereador, designando de imediato seu substituto, observado o disposto no art. 47.
+
+§ 4º O membro designado completará o mandato do sucedido.
+
+O artigo 62 trata das situações em que pode surgir uma vaga em uma comissão da Câmara e do procedimento para preenchê-la.
+
+A primeira hipótese é a renúncia, quando o próprio vereador decide deixar a comissão. Nesse caso, ele deve formalizar o pedido por escrito ao presidente da comissão, que encaminhará ao presidente da Câmara para que a saída seja oficializada.
+
+Outra hipótese é a perda do lugar, que ocorre quando o vereador não cumpre sua obrigação de participação. Se ele faltar a cinco reuniões ordinárias consecutivas ou a dez alternadas durante uma mesma sessão legislativa, automaticamente perde o assento. Essa regra existe para garantir o compromisso e a assiduidade dos membros.
+
+Quando essa situação ocorre, qualquer vereador pode denunciar a ausência reiterada, e caberá ao presidente da Câmara declarar oficialmente a perda do cargo na comissão. Imediatamente, deve ser designado um substituto, seguindo os critérios estabelecidos no artigo 47, que organiza a escolha dos membros.
+
+Por fim, o § 4º garante que o novo membro ocupará a vaga apenas pelo período restante do mandato do vereador substituído, mantendo a lógica de continuidade da composição das comissões.
+
+Em resumo, esse artigo assegura que as comissões não fiquem enfraquecidas por falta de participação e que as vagas sejam sempre preenchidas com rapidez, mantendo o funcionamento regular e eficiente do processo legislativo.
+
+## 3.5. Do substituto
+
+Art. 63 Em caso de ausência ou impedimento do membro efetivo e de seu suplente, o líder da bancada do efetivo indicará substituto ao presidente da reunião, mediante pedido deste.
+
+Parágrafo Único - Se o efetivo ou o suplente comparecer à reunião já iniciada, o substituto nela permanecerá até que conclua o ato que estiver praticando.
+
+O artigo 63 estabelece o que deve acontecer quando um membro efetivo de uma comissão e também o seu suplente não puderem comparecer a uma reunião. Nessas situações, para que os trabalhos da comissão não fiquem prejudicados, o líder da bancada do vereador titular tem a responsabilidade de indicar um substituto. Essa indicação deve ser feita a pedido do presidente da reunião, garantindo que a comissão tenha sempre quórum suficiente para deliberar.
+
+O parágrafo único traz uma regra prática para evitar interrupções: se o vereador efetivo ou seu suplente chegar depois do início da reunião, o substituto que já estava em exercício continuará no cargo até terminar o ato que estiver conduzindo (como relatar um parecer ou votar uma matéria). Isso assegura a continuidade e a organização dos trabalhos, evitando confusões ou trocas repentinas no meio de uma atividade em andamento.
+
+De forma didática, esse artigo mostra que a prioridade é manter o funcionamento das comissões sem lacunas, garantindo sempre a participação de um representante da bancada, mesmo quando há ausências inesperadas.
+
+## 3. 5 Da presidência da Comissão:
+
+Art. 64 Dentro dos três dias úteis seguintes ao de sua constituição, reunir-se-ão as comissões permanentes e as temporárias excetuadas no art. 55, para eleger os respectivos presidente e vice-presidente, no caso das primeiras, e os respectivos presidente e relator, no caso das últimas.
+
+§ 1º A reunião de que trata o caput será convocada e presidida pelo membro efetivo mais idoso.
+
+§ 2º Os escolhidos para presidente, vice-presidente e relator, conforme o caso, deverão ser membros efetivos da respectiva comissão.
+
+§ 3º Até que se realize a eleição, continuará na presidência o membro mais idoso.
+
+§ 4º O mandato do presidente e do vice-presidente nas comissões permanentes corresponderá ao prazo de manutenção da composição respectiva, salvo se seus membros fixarem prazo menor.
+
+Art. 65 O presidente, em suas ausências e impedimentos, será substituído, sucessivamente, pelo vice-presidente ou pelo mais idoso dos membros da comissão presentes à reunião.
+
+Art. 66 Ao presidente de comissão compete, além de outras atribuições previstas neste Regimento, representar a comissão interna e externamente, de tudo prestando informações aos demais membros na primeira reunião a seguir.
+
+Parágrafo Único - No que diz respeito à direção das reuniões, o presidente de comissão tem, no que couber, as mesmas prerrogativas previstas para o presidente da Câmara.
+
+A organização interna das comissões, sejam elas permanentes ou temporárias, exige regras claras para garantir seu funcionamento democrático e eficiente. Por isso, o regimento determina que, no prazo de até três dias úteis após sua constituição, as comissões devem se reunir para escolher sua direção. No caso das comissões permanentes, a eleição é destinada ao presidente e ao vice-presidente; já nas comissões temporárias, elegem-se o presidente e o relator. Essa eleição inicial é fundamental, pois define quem conduzirá os trabalhos e assegurará o andamento regular das atividades.
+
+A primeira reunião para essa escolha é convocada e presidida pelo membro efetivo mais idoso da comissão, justamente para garantir imparcialidade até que a nova direção seja formada. Inclusive, até que a eleição se concretize, esse membro mais idoso permanece no exercício provisório da presidência. Importante destacar que apenas os membros efetivos podem ocupar os cargos de presidente, vice-presidente ou relator, preservando, assim, a legitimidade da liderança e evitando que suplentes exerçam funções diretivas.
+
+O mandato do presidente e do vice-presidente das comissões permanentes, por regra, coincide com a duração da própria composição da comissão. Isso significa que, enquanto a comissão estiver formada, esses dirigentes permanecem nos cargos, salvo decisão dos próprios membros em fixar um prazo menor. Essa previsão dá estabilidade à condução dos trabalhos, mas também abre espaço para ajustes quando houver necessidade de alternância.
+
+Já em relação às ausências e impedimentos, o regimento garante a continuidade dos trabalhos por meio de uma ordem de substituição. Nessas situações, o presidente da comissão será substituído, sucessivamente, pelo vice-presidente ou, caso este também não esteja presente, pelo membro mais idoso dentre os participantes da reunião. Essa regra assegura que não haja paralisação por falta de direção.
+
+Além de sua função de comando nas reuniões, o presidente da comissão exerce papel de representação, tanto interna quanto externamente. Cabe a ele falar em nome da comissão, bem como prestar informações aos demais membros sobre atos e decisões tomadas, sempre na reunião seguinte, garantindo transparência e comunicação. No que se refere à direção dos trabalhos, o presidente da comissão dispõe das mesmas prerrogativas do presidente da Câmara, aplicadas no âmbito restrito da comissão. Isso inclui, por exemplo, conduzir debates, decidir sobre questões de ordem e zelar pelo cumprimento do regimento.
+
+Em síntese, esses dispositivos reforçam a lógica de que as comissões são espaços colegiados, mas que necessitam de uma liderança clara para conduzir os trabalhos. O sistema busca equilibrar estabilidade e legitimidade, garantindo tanto a continuidade das atividades (com as regras de substituição) quanto a democracia interna (pela eleição entre membros efetivos). Assim, a estrutura organizacional das comissões espelha, em menor escala, a própria organização da Câmara, assegurando que cada espaço de deliberação funcione com ordem, legitimidade e eficiência.
+
+## 3.6. Da Reunião de Comissão
+Art. 67 As comissões somente deliberam durante suas reuniões, que podem ser:
+
+I - ordinárias, as que se realizam uma vez por semana, de segunda a sexta-feira, em dia, horário e local fixados por elas próprias, independentemente de convocação;
+
+II - extraordinárias, as que se realizam em momento distinto do previsto para as reuniões ordinárias, mediante convocação escrita do seu presidente, de ofício ou a requerimento, com a antecedência mínima de seis horas.
+
+§ 1º A antecedência prevista no inciso II poderá ser dispensada, desde que essa decisão seja aprovada pela maioria dos membros efetivos da comissão, no início da reunião.
+
+§ 2º Durante os recessos as comissões não funcionam, exceto se convocadas extraordinariamente.
+
+Art. 68 As reuniões das comissões durarão até duas horas, salvo prorrogação pelo seu presidente, de ofício ou a requerimento, por até metade deste prazo.
+
+Art. 69 A reunião de comissão não poderá coincidir com o horário de reunião da Câmara, a não ser que já esteja ocorrendo quando esta se iniciar, caso em que seu presidente:
+
+I - enviará relação dos presentes para o fim exclusivo de justificativa de falta;
+
+II - encerrará os trabalhos da comissão imediatamente após o término do ato que estava sendo praticado quando do início da reunião do Plenário.
+
+Art. 70 Aplicam-se às reuniões de comissão, no que for compatível, as regras aplicáveis às reuniões da Câmara, especialmente a prevista no § 1º do art. 13.
+
+Art. 71 Das reuniões serão lavradas atas, das quais constarão:
+
+I - data, hora e local de sua realização;
+
+II - nomes dos membros presentes;
+
+III - registro das proposições apreciadas, com a decisão respectiva, e das questões de ordem suscitadas.
+
+§ 1º As atas das reuniões serão distribuídas no prazo de vinte e quatro horas aos que estiveram presentes, que terão igual prazo para impugná-las, decidindo a comissão sobre a impugnação na reunião subseqüente.
+
+§ 2º Não sendo apresentada impugnação ou tendo-se decidido sobre esta, será a ata dada por aprovada, o que será comunicado pelo presidente no início da reunião subseqüente.
+
+§ 3º Na última reunião da sessão legislativa, no caso de comissão permanente, ou na de encerramento dos trabalhos de comissão temporária, o presidente suspenderá os trabalhos para que seja elaborada a ata respectiva, que será lida e dada por aprovada na mesma reunião, presente qualquer número de membros.
+
+§ 4º As atas serão assinadas pelo presidente da reunião em que forem dadas como aprovadas.
+
+As comissões, por serem órgãos colegiados, somente podem deliberar quando estão reunidas formalmente. Essas reuniões assumem duas formas: ordinárias e extraordinárias. As reuniões ordinárias ocorrem uma vez por semana, de segunda a sexta-feira, em dia, horário e local fixados pela própria comissão, dispensando qualquer convocação formal. Trata-se da rotina regular dos trabalhos, que dá previsibilidade à atuação da comissão. Já as reuniões extraordinárias ocorrem em situações excepcionais, quando é necessário tratar de assuntos fora do calendário usual. Para que se realizem, dependem de convocação escrita do presidente da comissão, seja por iniciativa própria ou a requerimento dos membros, respeitado um prazo mínimo de seis horas. No entanto, esse prazo pode ser dispensado, desde que a maioria dos membros efetivos concorde logo no início da reunião. Essa possibilidade garante flexibilidade para tratar de questões urgentes.
+
+Durante os períodos de recesso legislativo, as comissões, em regra, não funcionam. A exceção ocorre apenas quando são convocadas extraordinariamente, reforçando a ideia de que sua atividade ordinária está diretamente vinculada ao funcionamento regular da Câmara.
+
+Quanto à duração, as reuniões das comissões têm um limite padrão de duas horas. Esse tempo pode ser prorrogado pelo presidente, de ofício ou a pedido dos membros, por até metade do prazo inicial, ou seja, mais uma hora. Esse mecanismo evita reuniões indefinidamente longas, mas permite a ampliação quando a pauta exigir.
+
+Outro ponto relevante é a relação entre as comissões e o Plenário. Não se admite que reuniões de comissões coincidam com as sessões da Câmara, para que não haja conflito de horários ou dispersão de parlamentares. Caso a reunião da comissão já esteja em andamento quando a sessão plenária se iniciar, adota-se uma solução intermediária: o presidente da comissão deve registrar os presentes, garantindo a justificativa de falta no Plenário, e encerrar os trabalhos imediatamente após o término do ato que estava sendo praticado. Assim, preserva-se tanto a organização da comissão quanto a prioridade do Plenário.
+
+No que se refere à condução dos trabalhos, aplica-se às reuniões de comissões, de forma subsidiária, as mesmas regras que regem as reuniões da Câmara, especialmente aquelas relativas à ordem e à disciplina regimental. Isso assegura uniformidade de procedimentos, ainda que em instâncias diferentes de deliberação.
+
+Um aspecto fundamental da formalidade das reuniões é a lavratura de atas. Nelas devem constar a data, hora e local da reunião, os nomes dos membros presentes e o registro das proposições apreciadas com suas respectivas decisões, além das questões de ordem levantadas. Esse registro é essencial para a memória institucional e para a transparência dos atos da comissão.
+
+As atas seguem um rito de aprovação: devem ser distribuídas, no prazo de 24 horas, a todos os que participaram da reunião, que terão igual prazo para apresentar eventuais impugnações. Caso não haja contestação ou, havendo, a comissão a tenha decidido, a ata é considerada aprovada. O presidente comunica essa aprovação na reunião seguinte. Há ainda situações específicas: na última reunião da sessão legislativa, no caso das comissões permanentes, ou na reunião de encerramento das comissões temporárias, a ata deve ser elaborada imediatamente, lida e aprovada na própria ocasião, independentemente do número de membros presentes. Finalmente, cabe ao presidente assinar as atas aprovadas, garantindo sua autenticidade.
+
+Assim, esses dispositivos asseguram que as reuniões das comissões ocorram com regularidade, organização e transparência. A definição clara de tipos de reunião, prazos, duração, relação com o Plenário e formalização por meio de atas contribui para dar legitimidade às deliberações e reforça a ideia de que as comissões são espaços técnicos e democráticos de trabalho parlamentar.
+
+## 3.7 Como inserir um Comissão no SAPL? 
+1. Clique no ícone "Comissões" na página inicial do SAPL
+2. Clique na opção "Adicionar Comissão"
+3. Preencha os campos com os dados básicos da Comissão.
+- Nome
+- Sigla
+- Se a comissão está ou não ativa 
+- Qual é o tipo da comissão (permanente ou temporária) 
+- Data de Criação
+- Unidade Deliberativa
+- Data de Extinção
+- dados complementares
