@@ -1,4 +1,4 @@
-# AULA 05. 27/10/2025 - Projeto de Lei & Tramitação
+# AULA 05. 27/10/2025 - Projeto de Lei e Tramitação
 
 **O que você vai aprender aqui?**
 
