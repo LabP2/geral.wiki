@@ -1,3 +1,5 @@
+Municípios para pesquisa: Itaúna, Ibirité, Sarzedo, Brumadinho, Contagem, Betim e Nova Lima. 
+
 1. Identificação inicial da Câmara
 * Nome da Câmara Municipal:
 * Município:
@@ -54,7 +56,14 @@
 * O site repete ou complementa as informações do sistema?
 * Outras informações relevantes disponíveis (agenda, notícias, participação popular)?
 
-10. Diagnóstico e sugestões
+10. Acesso por Máquinas e Programas
+* É possível que programas de computador usem ou consultem as informações automaticamente? ( ) Sim ( ) Parcial ( ) Não
+* Quais formas de acesso existem? (ex.: planilhas para baixar, links especiais, códigos prontos).
+* Existe material explicando como usar? (ex.: tutoriais, manuais, exemplos).
+* Os dados estão em formatos fáceis de ler por programas? (ex.: tabela, texto organizado, lista ou só em PDF).
+* Há limites ou regras para esse tipo de acesso? (ex.: senha, quantidade de vezes que pode usar, autorização).
+
+11. Diagnóstico e sugestões
 * Pontos fortes do uso digital da Câmara:
 * Pontos fracos ou lacunas:
 * Sugestões de melhoria:
