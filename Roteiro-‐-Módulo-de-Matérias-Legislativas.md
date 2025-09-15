@@ -1,3 +1,35 @@
+# O que você vai aprender aqui?
+
+a) Conceitos básicos
+
+Diferença entre proposição (ideia ou texto inicial do autor) e matéria legislativa (registro oficial no SAPL).
+
+Tipos de matérias legislativas e como funciona a numeração (por ano, legislatura ou única).
+
+b) Documentos e órgãos
+
+Principais tipos de documentos (ata, autógrafo, relatório, parecer, portaria etc.).
+
+Órgãos do parlamento e suas funções (plenário, comissões, gabinete, secretaria legislativa, protocolo etc.).
+
+c) Tramitação e relatoria
+
+Como funciona a tramitação de uma matéria (unidades, status e regimes: normal, prioridade e urgência).
+
+O papel do relator, motivos de fim de relatoria (aprovado, vencido, cassação, extinção de mandato).
+
+Importância dos documentos acessórios (pareceres, relatórios, despachos).
+
+d) Prática no SAPL
+
+Como propor e cadastrar uma matéria legislativa no sistema.
+
+Preenchimento de campos obrigatórios (tipo, ano, número, ementa, objeto etc.) e opcionais.
+
+Diferença entre tipos de matérias e tipos de documentos.
+
+Como acompanhar a tramitação até a publicação final.
+
 *Atividade:* Cadastro de Matérias Legislativas
 
 *Papel dos alunos:* Assessores e Vereadores Fictícios
