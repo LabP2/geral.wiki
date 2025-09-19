@@ -42,11 +42,16 @@ Para compreendermos o que significa cada um desses termos, vamos usar como exemp
 > 
 > I - ordinárias, as que ocorrem, independentemente de convocação, entre os meses de fevereiro e dezembro;> 
 > 
-> II - extraordinárias, as que ocorrem no mês de janeiro, mediante convocação nos termos do art. 73 da [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg).> 
-> § 1º Nas reuniões da sessão extraordinária somente se deliberará sobre as proposições objeto da convocação.> 
-> § 2º A sessão extraordinária:> 
-> I - somente será instalada após transcorridas pelo menos vinte e quatro horas da publicação de sua convocação em diário oficial;> 
-> II - encerrar-se-á ao final do prazo estabelecido para seu funcionamento, pelo término da apreciação das proposições objeto da convocação ou em 31 de janeiro.> 
+> II - extraordinárias, as que ocorrem no mês de janeiro, mediante convocação nos termos do art. 73 da [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg).
+> 
+> § 1º Nas reuniões da sessão extraordinária somente se deliberará sobre as proposições objeto da convocação.
+>  
+> § 2º A sessão extraordinária:
+> 
+> I - somente será instalada após transcorridas pelo menos vinte e quatro horas da publicação de sua convocação em diário oficial;
+> 
+> II - encerrar-se-á ao final do prazo estabelecido para seu funcionamento, pelo término da apreciação das proposições objeto da convocação ou em 31 de janeiro.
+> 
 > § 3º A publicação de que trata o inciso I do § 2º somente poderá ser feita dois dias úteis após terem sido distribuídos os avulsos relativos às proposições a serem apreciadas.> 
 
 A **legislatura municipal** coincide com o mandato dos vereadores, ou seja, tem a mesma duração de quatro anos, conforme previsto na Constituição Federal e na Lei Orgânica do Município. Cada legislatura é estruturada em **sessões legislativas**, correspondendo cada sessão a um ano civil completo, ou seja, de 1º de janeiro a 31 de dezembro. Essa organização visa garantir continuidade e regularidade aos trabalhos do Legislativo municipal, permitindo que cada ano de mandato tenha um ciclo completo de atividades legislativas, com sessões ordinárias, extraordinárias e processos de fiscalização e deliberação.
