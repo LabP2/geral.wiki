@@ -39,7 +39,9 @@ Para compreendermos o que significa cada um desses termos, vamos usar como exemp
 > Art. 8º A legislatura, cuja duração coincide com o mandato dos vereadores, será composta de sessões legislativas, correspondentes, cada uma, a um ano civil completo.
 >
 > Art. 9º Cada sessão legislativa é composta de duas sessões, que são:
+> 
 > I - ordinárias, as que ocorrem, independentemente de convocação, entre os meses de fevereiro e dezembro;> 
+> 
 > II - extraordinárias, as que ocorrem no mês de janeiro, mediante convocação nos termos do art. 73 da [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg).> 
 > § 1º Nas reuniões da sessão extraordinária somente se deliberará sobre as proposições objeto da convocação.> 
 > § 2º A sessão extraordinária:> 
