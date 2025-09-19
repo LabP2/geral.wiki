@@ -293,7 +293,7 @@ Assim, as comissões representam espaços de análise técnica, política e demo
 
 Esses artigos tratam da **organização das comissões permanentes** e da forma como os vereadores são distribuídos nelas.
 
-O **artigo 50 **estabelece que cada **comissão permanente** deve ter, inicialmente, **três vagas**. A distribuição dessas vagas segue uma lógica para garantir que todos os vereadores participem de pelo menos uma comissão. Primeiro, são atribuídas **duas vagas por comissão até que todos os vereadores estejam contemplados**. Se, depois disso, ainda houver algum vereador sem vaga, atribui-se **uma vaga adicional** à comissão que estiver na ordem subsequente à última que recebeu as duas primeiras vagas, até que todos estejam integrados. **O parágrafo único reforça que apenas os vereadores que não fazem parte da Mesa Diretora podem ocupar vagas em comissões permanentes**, evitando concentração de poder e assegurando maior divisão de funções dentro da Câmara.
+O **artigo 50** estabelece que cada **comissão permanente** deve ter, inicialmente, **três vagas**. A distribuição dessas vagas segue uma lógica para garantir que todos os vereadores participem de pelo menos uma comissão. Primeiro, são atribuídas **duas vagas por comissão até que todos os vereadores estejam contemplados**. Se, depois disso, ainda houver algum vereador sem vaga, atribui-se **uma vaga adicional** à comissão que estiver na ordem subsequente à última que recebeu as duas primeiras vagas, até que todos estejam integrados. **O parágrafo único reforça que apenas os vereadores que não fazem parte da Mesa Diretora podem ocupar vagas em comissões permanentes**, evitando concentração de poder e assegurando maior divisão de funções dentro da Câmara.
 
 Já o **artigo 51** traz uma regra clara de limitação: **nenhum vereador pode ser membro efetivo de mais de uma comissão permanente**. Essa restrição busca equilibrar a participação, impedindo que um mesmo parlamentar acumule funções e concentrando a atuação de forma mais justa entre todos os vereadores.
 
@@ -408,19 +408,19 @@ I - Comissão de Legislação e Justiça;
 II -  Comissão de Direitos Humanos e Defesa do Consumidor;
 III - Comissão de Educação, Ciência Tecnologia, Cultura, Desporto, Lazer e Turismo.
 
-Para fins didaticos nao trabalharemos com comissoes temporarias. No entanto, tal tematica pode ser visualizada dos atigos 54 a 61. 
+Para fins didáticos não trabalharemos com comissões temporárias. No entanto, tal temática pode ser visualizada dos artigos 54 a 61. 
 
 ## 3.4. DA VAGA NAS COMISSÕES
 
-Art. 62 Ocorrerá vaga, na comissão, com a renúncia, perda do lugar e nos casos do art. 21.
-
-§ 1º A renúncia tornar-se-á efetiva desde que, formalizada por escrito ao presidente da comissão, seja por este encaminhada ao presidente da Câmara.
-
-§ 2º A perda do lugar ocorrerá quando o membro efetivo da comissão deixar de comparecer a cinco reuniões ordinárias consecutivas ou a dez alternadas, por sessão legislativa.
-
-§ 3º O presidente da Câmara declarará a perda do lugar, em atendimento a denúncia de qualquer vereador, designando de imediato seu substituto, observado o disposto no art. 47.
-
-§ 4º O membro designado completará o mandato do sucedido.
+> Art. 62 Ocorrerá vaga, na comissão, com a renúncia, perda do lugar e nos casos do art. 21.
+>
+> § 1º A renúncia tornar-se-á efetiva desde que, formalizada por escrito ao presidente da comissão, seja por este encaminhada ao presidente da Câmara.
+>
+> § 2º A perda do lugar ocorrerá quando o membro efetivo da comissão deixar de comparecer a cinco reuniões ordinárias consecutivas ou a dez alternadas, por sessão legislativa.
+>
+> § 3º O presidente da Câmara declarará a perda do lugar, em atendimento a denúncia de qualquer vereador, designando de imediato seu substituto, observado o disposto no art. 47.
+>
+> § 4º O membro designado completará o mandato do sucedido.
 
 O artigo 62 trata das situações em que pode surgir uma vaga em uma comissão da Câmara e do procedimento para preenchê-la.
 
@@ -436,9 +436,9 @@ Em resumo, esse artigo assegura que as comissões não fiquem enfraquecidas por 
 
 ## 3.5. Do substituto
 
-Art. 63 Em caso de ausência ou impedimento do membro efetivo e de seu suplente, o líder da bancada do efetivo indicará substituto ao presidente da reunião, mediante pedido deste.
-
-Parágrafo Único - Se o efetivo ou o suplente comparecer à reunião já iniciada, o substituto nela permanecerá até que conclua o ato que estiver praticando.
+> Art. 63 Em caso de ausência ou impedimento do membro efetivo e de seu suplente, o líder da bancada do efetivo indicará substituto ao presidente da reunião, mediante pedido deste.
+>
+> Parágrafo Único - Se o efetivo ou o suplente comparecer à reunião já iniciada, o substituto nela permanecerá até que conclua o ato que estiver praticando.
 
 O artigo 63 estabelece o que deve acontecer quando um membro efetivo de uma comissão e também o seu suplente não puderem comparecer a uma reunião. Nessas situações, para que os trabalhos da comissão não fiquem prejudicados, o líder da bancada do vereador titular tem a responsabilidade de indicar um substituto. Essa indicação deve ser feita a pedido do presidente da reunião, garantindo que a comissão tenha sempre quórum suficiente para deliberar.
 
@@ -448,21 +448,21 @@ De forma didática, esse artigo mostra que a prioridade é manter o funcionament
 
 ## 3. 5 Da presidência da Comissão:
 
-Art. 64 Dentro dos três dias úteis seguintes ao de sua constituição, reunir-se-ão as comissões permanentes e as temporárias excetuadas no art. 55, para eleger os respectivos presidente e vice-presidente, no caso das primeiras, e os respectivos presidente e relator, no caso das últimas.
-
-§ 1º A reunião de que trata o caput será convocada e presidida pelo membro efetivo mais idoso.
-
-§ 2º Os escolhidos para presidente, vice-presidente e relator, conforme o caso, deverão ser membros efetivos da respectiva comissão.
-
-§ 3º Até que se realize a eleição, continuará na presidência o membro mais idoso.
-
-§ 4º O mandato do presidente e do vice-presidente nas comissões permanentes corresponderá ao prazo de manutenção da composição respectiva, salvo se seus membros fixarem prazo menor.
-
-Art. 65 O presidente, em suas ausências e impedimentos, será substituído, sucessivamente, pelo vice-presidente ou pelo mais idoso dos membros da comissão presentes à reunião.
-
-Art. 66 Ao presidente de comissão compete, além de outras atribuições previstas neste Regimento, representar a comissão interna e externamente, de tudo prestando informações aos demais membros na primeira reunião a seguir.
-
-Parágrafo Único - No que diz respeito à direção das reuniões, o presidente de comissão tem, no que couber, as mesmas prerrogativas previstas para o presidente da Câmara.
+> Art. 64 Dentro dos três dias úteis seguintes ao de sua constituição, reunir-se-ão as comissões permanentes e as temporárias excetuadas no art. 55, para eleger os respectivos presidente e vice-presidente, no caso das primeiras, e os respectivos presidente e relator, no caso das últimas.
+>
+> § 1º A reunião de que trata o caput será convocada e presidida pelo membro efetivo mais idoso.
+>
+> § 2º Os escolhidos para presidente, vice-presidente e relator, conforme o caso, deverão ser membros efetivos da respectiva comissão.
+>
+> § 3º Até que se realize a eleição, continuará na presidência o membro mais idoso.
+>
+> § 4º O mandato do presidente e do vice-presidente nas comissões permanentes corresponderá ao prazo de manutenção da composição respectiva, salvo se seus membros fixarem prazo menor.
+>
+> Art. 65 O presidente, em suas ausências e impedimentos, será substituído, sucessivamente, pelo vice-presidente ou pelo mais idoso dos membros da comissão presentes à reunião.
+>
+> Art. 66 Ao presidente de comissão compete, além de outras atribuições previstas neste Regimento, representar a comissão interna e externamente, de tudo prestando informações aos demais membros na primeira reunião a seguir.
+>
+> Parágrafo Único - No que diz respeito à direção das reuniões, o presidente de comissão tem, no que couber, as mesmas prerrogativas previstas para o presidente da Câmara.
 
 A organização interna das comissões, sejam elas permanentes ou temporárias, exige regras claras para garantir seu funcionamento democrático e eficiente. Por isso, o regimento determina que, no prazo de até três dias úteis após sua constituição, as comissões devem se reunir para escolher sua direção. No caso das comissões permanentes, a eleição é destinada ao presidente e ao vice-presidente; já nas comissões temporárias, elegem-se o presidente e o relator. Essa eleição inicial é fundamental, pois define quem conduzirá os trabalhos e assegurará o andamento regular das atividades.
 
@@ -477,41 +477,42 @@ Além de sua função de comando nas reuniões, o presidente da comissão exerce
 Em síntese, esses dispositivos reforçam a lógica de que as comissões são espaços colegiados, mas que necessitam de uma liderança clara para conduzir os trabalhos. O sistema busca equilibrar estabilidade e legitimidade, garantindo tanto a continuidade das atividades (com as regras de substituição) quanto a democracia interna (pela eleição entre membros efetivos). Assim, a estrutura organizacional das comissões espelha, em menor escala, a própria organização da Câmara, assegurando que cada espaço de deliberação funcione com ordem, legitimidade e eficiência.
 
 ## 3.6. Da Reunião de Comissão
-Art. 67 As comissões somente deliberam durante suas reuniões, que podem ser:
 
-I - ordinárias, as que se realizam uma vez por semana, de segunda a sexta-feira, em dia, horário e local fixados por elas próprias, independentemente de convocação;
-
-II - extraordinárias, as que se realizam em momento distinto do previsto para as reuniões ordinárias, mediante convocação escrita do seu presidente, de ofício ou a requerimento, com a antecedência mínima de seis horas.
-
-§ 1º A antecedência prevista no inciso II poderá ser dispensada, desde que essa decisão seja aprovada pela maioria dos membros efetivos da comissão, no início da reunião.
-
-§ 2º Durante os recessos as comissões não funcionam, exceto se convocadas extraordinariamente.
-
-Art. 68 As reuniões das comissões durarão até duas horas, salvo prorrogação pelo seu presidente, de ofício ou a requerimento, por até metade deste prazo.
-
-Art. 69 A reunião de comissão não poderá coincidir com o horário de reunião da Câmara, a não ser que já esteja ocorrendo quando esta se iniciar, caso em que seu presidente:
-
-I - enviará relação dos presentes para o fim exclusivo de justificativa de falta;
-
-II - encerrará os trabalhos da comissão imediatamente após o término do ato que estava sendo praticado quando do início da reunião do Plenário.
-
-Art. 70 Aplicam-se às reuniões de comissão, no que for compatível, as regras aplicáveis às reuniões da Câmara, especialmente a prevista no § 1º do art. 13.
-
-Art. 71 Das reuniões serão lavradas atas, das quais constarão:
-
-I - data, hora e local de sua realização;
-
-II - nomes dos membros presentes;
-
-III - registro das proposições apreciadas, com a decisão respectiva, e das questões de ordem suscitadas.
-
-§ 1º As atas das reuniões serão distribuídas no prazo de vinte e quatro horas aos que estiveram presentes, que terão igual prazo para impugná-las, decidindo a comissão sobre a impugnação na reunião subseqüente.
-
-§ 2º Não sendo apresentada impugnação ou tendo-se decidido sobre esta, será a ata dada por aprovada, o que será comunicado pelo presidente no início da reunião subseqüente.
-
-§ 3º Na última reunião da sessão legislativa, no caso de comissão permanente, ou na de encerramento dos trabalhos de comissão temporária, o presidente suspenderá os trabalhos para que seja elaborada a ata respectiva, que será lida e dada por aprovada na mesma reunião, presente qualquer número de membros.
-
-§ 4º As atas serão assinadas pelo presidente da reunião em que forem dadas como aprovadas.
+> Art. 67 As comissões somente deliberam durante suas reuniões, que podem ser:
+>
+> I - ordinárias, as que se realizam uma vez por semana, de segunda a sexta-feira, em dia, horário e local fixados por elas próprias, independentemente de convocação;
+>
+> II - extraordinárias, as que se realizam em momento distinto do previsto para as reuniões ordinárias, mediante convocação escrita do seu presidente, de ofício ou a requerimento, com a antecedência mínima de seis horas.
+>
+> § 1º A antecedência prevista no inciso II poderá ser dispensada, desde que essa decisão seja aprovada pela maioria dos membros efetivos da comissão, no início da reunião.
+>
+> § 2º Durante os recessos as comissões não funcionam, exceto se convocadas extraordinariamente.
+>
+> Art. 68 As reuniões das comissões durarão até duas horas, salvo prorrogação pelo seu presidente, de ofício ou a requerimento, por até metade deste prazo.
+>
+> Art. 69 A reunião de comissão não poderá coincidir com o horário de reunião da Câmara, a não ser que já esteja ocorrendo quando esta se iniciar, caso em que seu presidente:
+>
+> I - enviará relação dos presentes para o fim exclusivo de justificativa de falta;
+>
+> II - encerrará os trabalhos da comissão imediatamente após o término do ato que estava sendo praticado quando do início da reunião do Plenário.
+>
+> Art. 70 Aplicam-se às reuniões de comissão, no que for compatível, as regras aplicáveis às reuniões da Câmara, especialmente a prevista no § 1º do art. 13.
+>
+> Art. 71 Das reuniões serão lavradas atas, das quais constarão:
+>
+> I - data, hora e local de sua realização;
+>
+> II - nomes dos membros presentes;
+>
+> III - registro das proposições apreciadas, com a decisão respectiva, e das questões de ordem suscitadas.
+>
+> § 1º As atas das reuniões serão distribuídas no prazo de vinte e quatro horas aos que estiveram presentes, que terão igual prazo para impugná-las, decidindo a comissão sobre a impugnação na reunião subseqüente.
+>
+> § 2º Não sendo apresentada impugnação ou tendo-se decidido sobre esta, será a ata dada por aprovada, o que será comunicado pelo presidente no início da reunião subseqüente.
+>
+> § 3º Na última reunião da sessão legislativa, no caso de comissão permanente, ou na de encerramento dos trabalhos de comissão temporária, o presidente suspenderá os trabalhos para que seja elaborada a ata respectiva, que será lida e dada por aprovada na mesma reunião, presente qualquer número de membros.
+>
+> § 4º As atas serão assinadas pelo presidente da reunião em que forem dadas como aprovadas.
 
 As comissões, por serem órgãos colegiados, somente podem deliberar quando estão reunidas formalmente. Essas reuniões assumem duas formas: ordinárias e extraordinárias. As reuniões ordinárias ocorrem uma vez por semana, de segunda a sexta-feira, em dia, horário e local fixados pela própria comissão, dispensando qualquer convocação formal. Trata-se da rotina regular dos trabalhos, que dá previsibilidade à atuação da comissão. Já as reuniões extraordinárias ocorrem em situações excepcionais, quando é necessário tratar de assuntos fora do calendário usual. Para que se realizem, dependem de convocação escrita do presidente da comissão, seja por iniciativa própria ou a requerimento dos membros, respeitado um prazo mínimo de seis horas. No entanto, esse prazo pode ser dispensado, desde que a maioria dos membros efetivos concorde logo no início da reunião. Essa possibilidade garante flexibilidade para tratar de questões urgentes.
 
