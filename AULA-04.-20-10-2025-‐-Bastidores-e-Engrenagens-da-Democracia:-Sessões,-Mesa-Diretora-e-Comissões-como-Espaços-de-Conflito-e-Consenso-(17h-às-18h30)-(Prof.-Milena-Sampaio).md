@@ -148,12 +148,12 @@ Para incluir uma sessão plenária no SAPL é muito simples.
 1. Clique no ícone "sessão plenária" na página inicial do SAPL
 2. Clique na opção "Adicionar Sessão Plenária"
 3. Escolha a legislatura em que a sessão ocorrerá (o período de mandato dos vereadores). 
-_4. Escolha a sessão legislativa._ ??????
+4. Escolha a sessão legislativa (ano que será realizado a sessão).
 5. Escolha qual o tipo da Sessão Plenária:
-5.1. **Especial **- Reunião destinada à discussão de assuntos de relevante interesse público, funcionando como espaço de debate e exposição de temas que impactam a coletividade.
-5.2. **Extraordinária **- Convocada em dia ou horário diferente do fixado para as ordinárias, com objetivo de tratar de matérias urgentes ou específicas. Só se delibera sobre os assuntos que motivaram a convocação.
-5.3. **Ordinária** - São as sessões regulares, previamente previstas em calendário, realizadas em dias e horários fixos. Constituem o núcleo das atividades legislativas, onde se discutem e votam projetos de lei, requerimentos e demais proposições.
-5.4. **Solene** - Destinada a atos formais e comemorativos, como a instalação da legislatura, a eleição e posse da Mesa Diretora ou a entrega de títulos e homenagens. Nessas sessões não há deliberação legislativa.
+* 5.1. **Especial **- Reunião destinada à discussão de assuntos de relevante interesse público, funcionando como espaço de debate e exposição de temas que impactam a coletividade.
+* 5.2. **Extraordinária **- Convocada em dia ou horário diferente do fixado para as ordinárias, com objetivo de tratar de matérias urgentes ou específicas. Só se delibera sobre os assuntos que motivaram a convocação.
+* 5.3. **Ordinária** - São as sessões regulares, previamente previstas em calendário, realizadas em dias e horários fixos. Constituem o núcleo das atividades legislativas, onde se discutem e votam projetos de lei, requerimentos e demais proposições.
+* 5.4. **Solene** - Destinada a atos formais e comemorativos, como a instalação da legislatura, a eleição e posse da Mesa Diretora ou a entrega de títulos e homenagens. Nessas sessões não há deliberação legislativa.
 6. Dê um número para a sessão plenária. Aconselhamos que siga a ordem de realização (1°, 2°, 3° ...).
 7. Escolha se deseja ou não publicar pauta
 8. Escolha o dia de abertura.
@@ -161,11 +161,10 @@ _4. Escolha a sessão legislativa._ ??????
 10. Escolha se a sessão foi ou não iniciada.
 11. Escolha o dia de encerramento.
 12. Escolha o horário de encerramento.
-13. Escolha se a sessão foi ou não finalizada.]
+13. Escolha se a sessão foi ou não finalizada.
 14. Você poderá adicionar a pauta da sessão por meio de um arquivo. 
 15. Você poderá adicionar a ata da sessão por meio de um arquivo. 
-16. Você poderá adicionar o anexo da sessão por meio de um arquivo. 
-- Há também a opção de acrescentar audio (Formatos MP3 / AAC) ou vídeos (Formatos MP4 / FLV / WebM). 
+16. Você poderá adicionar o anexo da sessão por meio de um arquivo - Há também a opção de acrescentar áudio (Formatos MP3 / AAC) ou vídeos (Formatos MP4 / FLV / WebM). 
 
 ### 2. Mesa Diretora
 Para compreendermos o significado de mesa diretora, vamos usar como exemplo o Regimento interno da Câmara Municipal de Belo Horizonte. 
