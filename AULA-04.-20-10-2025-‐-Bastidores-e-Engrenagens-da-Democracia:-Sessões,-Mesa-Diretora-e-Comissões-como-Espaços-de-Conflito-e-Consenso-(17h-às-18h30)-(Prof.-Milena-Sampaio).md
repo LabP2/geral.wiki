@@ -206,66 +206,66 @@ Dessa forma, os artigos 37 e 38 evidenciam que a Mesa Diretora não se limita a 
 
 Mesa Diretora é o órgão colegiado, composto de no mínimo três membros efetivos – Presidente e 1º e 2º Secretários – a quem cabe a direção dos trabalhos legislativos. Os parlamentares integrantes da Mesa Diretora são eleitos por seus pares na primeira reunião de instalação do período legislativo, para um mandato de um a dois anos.
 
-### 1.1 Como incluir a Mesa Diretora no SAPL? 
+## 2.2 Como incluir a Mesa Diretora no SAPL? 
 1. Clique no ícone "mesa diretora" na página inicial do SAPL
 2. Escolha uma legislatura em que a mesa será responsável (o período de mandato dos vereadores). Ex: 1ª (2025 - 2028) (Atual). 
 3. Escolha uma Sessão Legislativa em que a mesa será responsável (duração de um ano). Ex: 1ª (2025 - 2025) (Atual). 
 4. Logo em seguida escolha a composição da mesa. Para isso voce deve ter feito o cadastro do Parlamentar na aba de parlamentar e assim, seleciona-lo no campo "Parlamentar Cargo". Em seguida selecionar se ele será presidente ou vice-presidente. Logo em seguida é so clicar em "incluir". E repetir esse processo ate incluir os dois cargos (presidente e vice- presidente). 
 
-### 3. Comissão
+# 3. Comissão
 Para compreendermos o significado de comissões, vamos usar como exemplo o Regimento interno da Câmara Municipal de Belo Horizonte. 
 
 ## 3.1. Disposições gerais
 
 Art. 46 As comissões da Câmara são:
 
-I - permanentes, as que subsistem nas legislaturas;
-
-II - temporárias, as que se extinguem com o término da legislatura ou antes dele, se atingido o fim para que foram criadas ou findo o prazo estipulado para o seu funcionamento.
-
-Art. 47 Os membros efetivos das comissões e seus respectivos suplentes serão nomeados pelo presidente.
-
-§ 1º Haverá tantos suplentes quantos forem os membros efetivos das comissões, exceto no caso da comissão de representação, que não os terá.
-
-§ 2º É vedada a participação de membro da Mesa em comissão, a qualquer título, exceto na de representação.
-
-§ 3º Na composição das comissões deverá ser assegurada, tanto quanto possível, participação proporcional das bancadas.
-
-§ 4º Caberá ao presidente a escolha dos membros das comissões, no prazo de cinco dias, a contar do fato que ensejar sua constituição, salvo as hipóteses dos §§ 5º e 6º.
-
-§ 5º No caso de comissão processante, os membros serão sorteados entre os vereadores desimpedidos e pertencentes a diferentes bancadas, na primeira reunião subseqüente ao recebimento da denúncia, logo após a leitura e a aprovação da ata.
-
-§ 6º No caso de comissão permanente, de comissão parlamentar de inquérito e das comissões especiais de que tratam os incisos I e III do art. 56, a escolha dos membros será feita pelos líderes.
-
-§ 7º A escolha a que se refere o parágrafo anterior deverá ocorrer em cinco dias, contados:
-
-I - do início da primeira e da terceira sessões legislativas, no caso de comissões permanentes;
-
-II - da aprovação do requerimento que solicitar a constituição da comissão parlamentar de inquérito ou da comissão especial de que trata o inciso III do art. 56;
-
-III - do final do prazo para apresentação de emenda em primeiro turno, no caso da comissão especial de que trata o inciso I do art. 56.
-
-§ 8º Esgotando-se o prazo a que se refere o parágrafo anterior sem que os líderes tenham definido os membros das comissões, a escolha será feita pelo presidente.
-
-§ 9º No caso de comissão parlamentar de inquérito, o primeiro signatário do requerimento que a constituiu deverá ser um membro efetivo desta, não podendo, entretanto, ser este eleito seu presidente ou relator.
-
-§ 10 A composição de comissão permanente subsistirá pelo prazo de dois anos.
-
-§ 11 Os suplentes substituirão os respectivos membros efetivos, em suas ausências ou impedimentos.
-
-Art. 48 Às comissões, em razão da matéria de sua competência ou da finalidade de sua constituição, cabe, além de outras atribuições previstas neste Regimento ou na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg):
-
-I - apreciar proposições submetidas ao seu exame;
-
-II - exercer a fiscalização e o controle dos atos da administração pública, mediante diligência;
-
-III - propor a sustação dos atos normativos do Executivo que exorbitem do poder regulamentar, elaborando o respectivo projeto de resolução;
-
-IV - estudar qualquer assunto compreendido no respectivo campo temático ou área de atividade, podendo promover, em seu âmbito, conferências, exposições, seminários ou eventos congêneres.
-
-Parágrafo Único - As comissões somente se pronunciam mediante parecer, que obedecerá, nos casos dos incisos II a IV, às mesmas regras aplicáveis ao parecer incidente sobre proposição, no que couber.
-
-Art. 49 As comissões funcionam com a presença, no mínimo, da maioria de seus membros, e as deliberações são tomadas pela maioria dos votos dos presentes.
+> I - permanentes, as que subsistem nas legislaturas;
+> 
+> II - temporárias, as que se extinguem com o término da legislatura ou antes dele, se atingido o fim para que foram criadas ou findo o prazo estipulado para o seu funcionamento.
+> 
+> Art. 47 Os membros efetivos das comissões e seus respectivos suplentes serão nomeados pelo presidente.
+> 
+> § 1º Haverá tantos suplentes quantos forem os membros efetivos das comissões, exceto no caso da comissão de representação, que não os terá.
+> 
+> § 2º É vedada a participação de membro da Mesa em comissão, a qualquer título, exceto na de representação.
+>
+> § 3º Na composição das comissões deverá ser assegurada, tanto quanto possível, participação proporcional das bancadas.
+> 
+> § 4º Caberá ao presidente a escolha dos membros das comissões, no prazo de cinco dias, a contar do fato que ensejar sua constituição, salvo as hipóteses dos §§ 5º e 6º.
+> 
+> § 5º No caso de comissão processante, os membros serão sorteados entre os vereadores desimpedidos e pertencentes a diferentes bancadas, na primeira reunião subseqüente ao recebimento da denúncia, logo após a leitura e a aprovação da ata.
+> 
+> § 6º No caso de comissão permanente, de comissão parlamentar de inquérito e das comissões especiais de que tratam os incisos I e III do art. 56, a escolha dos membros será feita pelos líderes.
+> 
+> § 7º A escolha a que se refere o parágrafo anterior deverá ocorrer em cinco dias, contados:
+> 
+> I - do início da primeira e da terceira sessões legislativas, no caso de comissões permanentes;
+> 
+> II - da aprovação do requerimento que solicitar a constituição da comissão parlamentar de inquérito ou da comissão especial de que trata o inciso III do art. 56;
+>
+> III - do final do prazo para apresentação de emenda em primeiro turno, no caso da comissão especial de que trata o inciso I do art. 56.
+>
+> § 8º Esgotando-se o prazo a que se refere o parágrafo anterior sem que os líderes tenham definido os membros das comissões, a escolha será feita pelo presidente.
+>
+> § 9º No caso de comissão parlamentar de inquérito, o primeiro signatário do requerimento que a constituiu deverá ser um membro efetivo desta, não podendo, entretanto, ser este eleito seu presidente ou relator.
+>
+> § 10 A composição de comissão permanente subsistirá pelo prazo de dois anos.
+>
+> § 11 Os suplentes substituirão os respectivos membros efetivos, em suas ausências ou impedimentos.
+>
+> Art. 48 Às comissões, em razão da matéria de sua competência ou da finalidade de sua constituição, cabe, além de outras atribuições previstas neste Regimento ou na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg):
+>
+> I - apreciar proposições submetidas ao seu exame;
+>
+> II - exercer a fiscalização e o controle dos atos da administração pública, mediante diligência;
+>
+> III - propor a sustação dos atos normativos do Executivo que exorbitem do poder regulamentar, elaborando o respectivo projeto de resolução;
+>
+> IV - estudar qualquer assunto compreendido no respectivo campo temático ou área de atividade, podendo promover, em seu âmbito, conferências, exposições, seminários ou eventos congêneres.
+>
+> Parágrafo Único - As comissões somente se pronunciam mediante parecer, que obedecerá, nos casos dos incisos II a IV, às mesmas regras aplicáveis ao parecer incidente sobre proposição, no que couber.
+>
+> Art. 49 As comissões funcionam com a presença, no mínimo, da maioria de seus membros, e as deliberações são tomadas pela maioria dos votos dos presentes.
 
 As comissões da Câmara Municipal são órgãos internos fundamentais para o funcionamento do processo legislativo, pois permitem que assuntos sejam analisados com maior profundidade antes de chegarem ao plenário. De acordo com o regimento, elas podem ser classificadas em **permanentes e temporárias**. As permanentes permanecem ativas durante toda a legislatura, tratando de matérias específicas de forma contínua. Já as temporárias são criadas para finalidades específicas e se extinguem quando atingem o objetivo para o qual foram instituídas ou quando termina a legislatura.
 
