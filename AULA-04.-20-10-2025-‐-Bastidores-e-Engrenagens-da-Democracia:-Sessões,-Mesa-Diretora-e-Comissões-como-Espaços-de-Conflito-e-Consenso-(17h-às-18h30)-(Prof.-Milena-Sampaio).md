@@ -12,6 +12,7 @@
 1. Legislatura, Sessão Legislativa e Sessão (Reunião) Plenária
 
 > 1.1 Às reuniões da Câmara 
+> 
 > 1.2 Como incluir uma Sessão (Reunião) Plenária no SAPL?
 
 2. Mesa Diretora
