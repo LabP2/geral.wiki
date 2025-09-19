@@ -217,8 +217,8 @@ Para compreendermos o significado de comissões, vamos usar como exemplo o Regim
 
 ## 3.1. Disposições gerais
 
-Art. 46 As comissões da Câmara são:
-
+> Art. 46 As comissões da Câmara são:
+>
 > I - permanentes, as que subsistem nas legislaturas;
 > 
 > II - temporárias, as que se extinguem com o término da legislatura ou antes dele, se atingido o fim para que foram criadas ou findo o prazo estipulado para o seu funcionamento.
@@ -281,15 +281,15 @@ Assim, as comissões representam espaços de análise técnica, política e demo
 
 ## 3.2. Da Composição: 
 
-Art. 50 A cada comissão permanente serão conferidas 3 (três) vagas, acrescentando-se, na ordem dos incisos do art. 52.
-
-I - 2 (duas) vagas por comissão, até que todos os vereadores pertençam a alguma comissão;
-
-II - 1 (uma) vaga à primeira comissão subseqüente à última a que tenham sido acrescentadas 2 (duas) vagas, caso, após aplicada a regra da alínea "a", ainda reste vereador que não pertença a comissão.
-
-Parágrafo Único - Terão vaga em comissão permanente apenas os vereadores não componentes da Mesa.(edação dada pela Resolução nº 2.042, de 29/12/2000)
-
-Art. 51 A nenhum vereador será permitido participar de mais de uma comissão permanente, como membro efetivo.(Redação dada pela Resolução nº 2.027, de 24/11/1998)
+> Art. 50 A cada comissão permanente serão conferidas 3 (três) vagas, acrescentando-se, na ordem dos incisos do art. 52.
+>
+> I - 2 (duas) vagas por comissão, até que todos os vereadores pertençam a alguma comissão;
+>
+> II - 1 (uma) vaga à primeira comissão subseqüente à última a que tenham sido acrescentadas 2 (duas) vagas, caso, após aplicada a regra da alínea "a", ainda reste vereador que não pertença a comissão.
+>
+> Parágrafo Único - Terão vaga em comissão permanente apenas os vereadores não componentes da Mesa.(edação dada pela Resolução nº 2.042, de 29/12/2000)
+>
+> Art. 51 A nenhum vereador será permitido participar de mais de uma comissão permanente, como membro efetivo.(Redação dada pela Resolução nº 2.027, de 24/11/1998)
 
 Esses artigos tratam da **organização das comissões permanentes** e da forma como os vereadores são distribuídos nelas.
 
@@ -301,87 +301,87 @@ Em resumo, esses dispositivos asseguram uma distribuição organizada e democrá
 
 ## 3.3. Da Denominação e da Competência
 
-Art. 52 A competência de cada comissão permanente decorre da matéria compreendida em sua denominação, incumbindo especificamente à:
-
-I - Comissão de Legislação e Justiça:
-
-a) aspecto constitucional, legal e regimental dos projetos, salvo exceções regimentais;
-b) aspecto jurídico e de mérito de projetos sobre denominação de próprios públicos, declaração de utilidade pública, concessão de homenagens cívicas e definição de datas comemorativas;
-c) redação final das proposições;
-
-II - Comissão de Administração Pública:
-
-a) organização político-administrativa do Município;
-b) política de descentralização e regionalização da atividade administrativa;
-c) instrumentos de participação popular na administração pública;
-d) planos de inter-relação dentro da região metropolitana;
-e) regime jurídico dos servidores públicos;
-f) sistema previdenciário dos servidores;
-g) estrutura organizacional e administrativa do Executivo, incluindo as entidades da administração indireta;
-h) delegação de serviços públicos;
-i) matéria referente ao patrimônio público e ao regime jurídico-administrativo dos bens públicos;
-j) prestação de serviços públicos em geral e seu regime jurídico;
-l) matéria referente ao direito administrativo em geral;
-
-III - Comissão de Orçamento e Finanças Públicas:
-
-a) plano plurianual, diretrizes orçamentárias, orçamento anual e créditos adicionais;
-b) repercussão financeira das proposições;
-c) compatibilidade das proposições com o plano diretor, o plano plurianual, a lei de diretrizes orçamentárias e o orçamento anual;
-d) fiscalização da aplicação dos recursos públicos e acompanhamento do cumprimento do plano plurianual, da lei de diretrizes orçamentárias e do orçamento anual;
-e) normas pertinentes ao direito tributário municipal;
-f) matéria financeira em geral e contratação e fiscalização da dívida pública;
-g) atuação do poder público na atividade econômica;
-h) tomada de contas do prefeito e da Mesa;
-
-IV - Comissão de Meio Ambiente e Política Urbana:
-
-a) matéria referente a meio ambiente e a direito ambiental;
-b) política de preservação, proteção e recuperação ambiental;
-c) programa de educação ambiental;
-d) direito urbanístico local;
-e) política de desenvolvimento e planejamento urbano;
-f) parcelamento, ocupação e uso do solo urbano;
-g) regulamentação sobre edificações;
-h) posturas municipais;
-
-V - Comissão de Desenvolvimento Econômico, Transporte e Sistema Viário:
-
-a) plano de desenvolvimento e programa de obras públicas municipais;
-b) política habitacional;
-c) planejamento do sistema viário;
-d) planejamento e gerenciamento do transporte público coletivo e individual;
-e) política de educação para segurança do trânsito;
-f) articulação do transporte e do trânsito municipal com a região metropolitana;
-g) engenharia de trânsito e circulação de veículos de qualquer natureza nas vias públicas;
-
-VI - Comissão de Saúde e Saneamento:
-
-a) política de saúde;
-b) ações e serviços de saúde pública;
-c) política de assistência e vigilância sanitária e epidemiológica;
-d) política de saneamento;
-e) coleta, tratamento e destinação final do lixo;
-
-VII - Comissão de Educação, Ciência Tecnologia, Cultura, Desporto, Lazer e Turismo:
-
-a) política e sistema educacional e cultural;
-b) política de desenvolvimento e proteção do patrimônio histórico-geográfico, arqueológico, cultural, artístico, científico e arquivístico;
-c) promoção da educação física, do desporto e do lazer;
-d) política do desenvolvimento do turismo;
-
-VIII - Comissão de Direitos Humanos e Defesa do Consumidor:
-
-a) assuntos atinentes aos direitos e garantias fundamentais e à cidadania;
-b) tratamento dispensado às questões dos posseiros, dos sem-terra, dos migrantes e dos sem-casa;
-c) preservação e proteção da cultura popular e étnica;
-d) assuntos relativos à família, mulher, criança, adolescente, idoso, portador de deficiência e grupos sociais minoritários;
-e) desenvolvimento e assistência social;
-f) segurança pública;
-g) matéria referente à defesa do consumidor;
-h) comercialização de bens e prestação de serviços;
-i) articulação com órgãos públicos e entidades civis que, direta ou indiretamente, atuam no campo da defesa do consumidor;
-j) política de transporte, abastecimento, armazenamento e distribuição dos alimentos.(Redação dada pela Resolução nº 2.042, de 29/12/2000)
+> Art. 52 A competência de cada comissão permanente decorre da matéria compreendida em sua denominação, incumbindo especificamente à:
+>
+> I - Comissão de Legislação e Justiça:
+>
+> a) aspecto constitucional, legal e regimental dos projetos, salvo exceções regimentais;
+> b) aspecto jurídico e de mérito de projetos sobre denominação de próprios públicos, declaração de utilidade pública, concessão de homenagens cívicas e definição de datas comemorativas;
+> c) redação final das proposições;
+>
+> II - Comissão de Administração Pública:
+>
+> a) organização político-administrativa do Município;
+> b) política de descentralização e regionalização da atividade administrativa;
+> c) instrumentos de participação popular na administração pública;
+> d) planos de inter-relação dentro da região metropolitana;
+> e) regime jurídico dos servidores públicos;
+> f) sistema previdenciário dos servidores;
+> g) estrutura organizacional e administrativa do Executivo, incluindo as entidades da administração indireta;
+> h) delegação de serviços públicos;
+> i) matéria referente ao patrimônio público e ao regime jurídico-administrativo dos bens públicos;
+> j) prestação de serviços públicos em geral e seu regime jurídico;
+> l) matéria referente ao direito administrativo em geral;
+>
+> III - Comissão de Orçamento e Finanças Públicas:
+>
+> a) plano plurianual, diretrizes orçamentárias, orçamento anual e créditos adicionais;
+> b) repercussão financeira das proposições;
+> c) compatibilidade das proposições com o plano diretor, o plano plurianual, a lei de diretrizes orçamentárias e o orçamento anual;
+> d) fiscalização da aplicação dos recursos públicos e acompanhamento do cumprimento do plano plurianual, da lei de diretrizes orçamentárias e do orçamento anual;
+> e) normas pertinentes ao direito tributário municipal;
+> f) matéria financeira em geral e contratação e fiscalização da dívida pública;
+> g) atuação do poder público na atividade econômica;
+> h) tomada de contas do prefeito e da Mesa;
+>
+> IV - Comissão de Meio Ambiente e Política Urbana:
+>
+> a) matéria referente a meio ambiente e a direito ambiental;
+> b) política de preservação, proteção e recuperação ambiental;
+> c) programa de educação ambiental;
+> d) direito urbanístico local;
+> e) política de desenvolvimento e planejamento urbano;
+> f) parcelamento, ocupação e uso do solo urbano;
+> g) regulamentação sobre edificações;
+> h) posturas municipais;
+>
+> V - Comissão de Desenvolvimento Econômico, Transporte e Sistema Viário:
+>
+> a) plano de desenvolvimento e programa de obras públicas municipais;
+> b) política habitacional;
+> c) planejamento do sistema viário;
+> d) planejamento e gerenciamento do transporte público coletivo e individual;
+> e) política de educação para segurança do trânsito;
+> f) articulação do transporte e do trânsito municipal com a região metropolitana;
+> g) engenharia de trânsito e circulação de veículos de qualquer natureza nas vias públicas;
+>
+> VI - Comissão de Saúde e Saneamento:
+>
+> a) política de saúde;
+> b) ações e serviços de saúde pública;
+> c) política de assistência e vigilância sanitária e epidemiológica;
+> d) política de saneamento;
+> e) coleta, tratamento e destinação final do lixo;
+>
+> VII - Comissão de Educação, Ciência Tecnologia, Cultura, Desporto, Lazer e Turismo:
+>
+> a) política e sistema educacional e cultural;
+> b) política de desenvolvimento e proteção do patrimônio histórico-geográfico, arqueológico, cultural, artístico, científico e arquivístico;
+> c) promoção da educação física, do desporto e do lazer;
+> d) política do desenvolvimento do turismo;
+>
+> VIII - Comissão de Direitos Humanos e Defesa do Consumidor:
+>
+> a) assuntos atinentes aos direitos e garantias fundamentais e à cidadania;
+> b) tratamento dispensado às questões dos posseiros, dos sem-terra, dos migrantes e dos sem-casa;
+> c) preservação e proteção da cultura popular e étnica;
+> d) assuntos relativos à família, mulher, criança, adolescente, idoso, portador de deficiência e grupos sociais minoritários;
+> e) desenvolvimento e assistência social;
+> f) segurança pública;
+> g) matéria referente à defesa do consumidor;
+> h) comercialização de bens e prestação de serviços;
+> i) articulação com órgãos públicos e entidades civis que, direta ou indiretamente, atuam no campo da defesa do consumidor;
+> j) política de transporte, abastecimento, armazenamento e distribuição dos alimentos.(Redação dada pela Resolução nº 2.042, de 29/12/2000)
 
 O artigo 52 organiza as comissões permanentes da Câmara Municipal, atribuindo a cada uma delas responsabilidades específicas de acordo com o tema de sua denominação. Isso significa que a Câmara divide suas funções em áreas temáticas, para que os vereadores possam analisar de forma mais aprofundada os assuntos antes de levá-los ao plenário.
 
