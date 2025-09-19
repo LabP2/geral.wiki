@@ -72,61 +72,61 @@ Inciso II: a sessão extraordinária se encerra de três formas: pelo término d
 
 O § 3º regula a publicação da convocação: ela só pode ocorrer dois dias úteis após a distribuição dos avulsos das proposições a serem apreciadas. Isso garante que todos os vereadores tenham acesso prévio aos documentos relacionados às proposições, permitindo análise e preparação para deliberação consciente, reforçando a transparência, publicidade e eficiência do processo legislativo.
 
-A **Sessão Plenária **corresponde ao foro apropriado para a tomada de decisões sobre os projetos de lei e outras matérias legislativas ou administrativas, aprovadas ou rejeitadas em votação pelos parlamentares. É dirigida pela Mesa Diretora de acordo com o Regimento Interno da Casa. As decisões votadas em Plenário são soberanas e prevalecem sobre interesses ou vontades individuais. A sessões plenárias também podem ser chamadas de **reuniões plenárias.** 
+A **Sessão Plenária** corresponde ao foro apropriado para a tomada de decisões sobre os projetos de lei e outras matérias legislativas ou administrativas, aprovadas ou rejeitadas em votação pelos parlamentares. É dirigida pela Mesa Diretora de acordo com o Regimento Interno da Casa. As decisões votadas em Plenário são soberanas e prevalecem sobre interesses ou vontades individuais. A sessões plenárias também podem ser chamadas de **reuniões plenárias.** 
 
 ## 1.2 Às reuniões da Câmara 
 
-Art. 10 As reuniões da Câmara são:
-
-I - ordinárias, as que se realizam uma vez por dia, às 14 horas e 30 minutos, nos dez últimos dias úteis de cada mês, salvo:
-
-a) em janeiro e em julho, em que não são realizadas;
-
-b) em junho e em agosto, em que se realizam nos quinze últimos;
-
-c) em novembro e em dezembro, em que se realizam nos dez primeiros;(Inciso I com Redação dada pela Resolução nº 2.030, de 19/10/1999)
-
-II - extraordinárias, as que se realizam em dia ou horário diferente do fixado para as ordinárias;
-
-III - especiais, as que se realizam para a exposição de assuntos de relevante interesse público;
-
-IV - solenes, as de instalação de legislatura, as realizadas para eleição e posse da Mesa e as destinadas a entrega de títulos e comendas.(Inciso IV com Redação dada pela Resolução nº 2.050, de 09/10/2003)
-
-§ 1º As reuniões solenes e as especiais são realizadas com qualquer número, exceto a tratada no art. 2º e as de eleição e de posse da segunda Mesa.
-
-§ 2º As reuniões solenes de eleição e de posse da segunda Mesa realizar-se-ão independentemente de convocação e ocorrerão, respectivamente, às 9:00 horas do dia 12 de dezembro da segunda sessão legislativa e às 14:00 horas do dia 1º de janeiro subseqüente.
-
-§ 3º A pauta das reuniões será distribuída com antecedência mínima de seis horas.
-
-§ 4º A Câmara terá dois recessos no ano, sendo um no mês de janeiro e outro que se iniciará em 1º de julho e terminará em agosto, antes da realização das respectivas reuniões ordinárias.
-
-Art. 11 A reunião extraordinária será convocada nos mesmos termos da sessão extraordinária e se submeterá às mesmas restrições e prazos.
-
-§ 1º A reunião extraordinária encerrar-se-á ao findar o horário regimental para sua duração ou ao término da apreciação das proposições objeto da convocação.
-
-§ 2º Poderá ser convocado um conjunto de reuniões extraordinárias para o período mensal em que não houver reunião ordinária, que se encerrará ao findar o prazo estabelecido para seu funcionamento, ao término da apreciação das proposições objeto da convocação ou quando se iniciar o período mensal de reunião ordinária.
-
-§ 3º Se não forem apreciadas todas as proposições constantes da convocação da reunião extraordinária ou do conjunto de reuniões extraordinárias, ficarão elas novamente sujeitas às regras de inclusão em pauta para as reuniões ordinárias.
-
-§ 4º Durante a sessão extraordinária ou conjunto de reuniões extraordinárias, o anúncio das proposições objeto da convocação será feito ao final de cada reunião para a primeira subseqüente, exceto no caso da primeira reunião, quando será feito mediante distribuição da pauta respectiva com seis horas de antecedência.
-
-Art. 12 As reuniões são públicas e somente nos casos previstos na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg) o voto é secreto.
-
-Art. 13 As reuniões da Câmara somente serão realizadas com a presença da maioria de seus membros, ressalvado o disposto no § 1º do art. 10.
-
-§ 1º No horário marcado para o início de reunião que dependa de quorum para sua realização, será feita chamada e, constatada a falta de número regimental, o presidente aguardará, pelo prazo de trinta minutos, que ele se complete.
-
-§ 2º Caso o quorum se complete, a reunião será aberta, respeitando-se, no seu transcurso, o tempo de duração previsto para cada uma de suas partes.
-
-§ 3º Após abrir a reunião, o presidente convidará um vereador para, da Tribuna, fazer a leitura de um versículo das escrituras sagradas e, em seguida, pronunciará as seguintes palavras: "Sob a proteção de Deus e em nome do povo de Belo Horizonte, iniciamos nossos trabalhos", seguindo, a partir daí, a ordem dos atos prevista no art. 15.(§ 3º com Redação dada pela Resolução nº 2.046, de 11/12/2001)
-
-§ 4º Transcorrido o prazo previsto no § 1º e persistindo a falta de quorum, o presidente deixará de abrir a reunião e solicitará ao secretário-geral que anuncie a pauta da segunda reunião ordinária subseqüente.
-
-Art. 14 Durante as reuniões somente poderão permanecer no Plenário os vereadores, os servidores em serviço, as autoridades a quem a Mesa conferir essa distinção, os ex-vereadores, os fotógrafos e os cinegrafistas credenciados e o signatário de proposição de iniciativa popular a ser apreciada, este último apenas durante a discussão respectiva.
-
-§ 1º Independerá de autorização a gravação ou a transmissão ao vivo, por rádio ou televisão, de reunião da Câmara, desde que não se proceda a entrevistas ou que os profissionais referidos no caput não se manifestem enquanto permanecerem no Plenário.
-
-§ 2º O acesso de jornalistas, para quaisquer fins, inclusive entrevistas, será livre nas dependências contíguas ao Plenário._
+> Art. 10 As reuniões da Câmara são:
+> 
+> I - ordinárias, as que se realizam uma vez por dia, às 14 horas e 30 minutos, nos dez últimos dias úteis de cada mês, salvo:
+> 
+> a) em janeiro e em julho, em que não são realizadas;
+> 
+> b) em junho e em agosto, em que se realizam nos quinze últimos;
+> 
+> c) em novembro e em dezembro, em que se realizam nos dez primeiros;(Inciso I com Redação dada pela Resolução nº 2.030, de 19/10/1999)
+> 
+> II - extraordinárias, as que se realizam em dia ou horário diferente do fixado para as ordinárias;
+> 
+> III - especiais, as que se realizam para a exposição de assuntos de relevante interesse público;
+> 
+> IV - solenes, as de instalação de legislatura, as realizadas para eleição e posse da Mesa e as destinadas a entrega de títulos e comendas.(Inciso IV com Redação dada pela Resolução nº 2.050, de 09/10/2003)
+> 
+> § 1º As reuniões solenes e as especiais são realizadas com qualquer número, exceto a tratada no art. 2º e as de eleição e de posse da segunda Mesa.
+> 
+> § 2º As reuniões solenes de eleição e de posse da segunda Mesa realizar-se-ão independentemente de convocação e ocorrerão, respectivamente, às 9:00 horas do dia 12 de dezembro da segunda sessão legislativa e às 14:00 horas do dia 1º de janeiro subseqüente.
+> 
+> § 3º A pauta das reuniões será distribuída com antecedência mínima de seis horas.
+> 
+> § 4º A Câmara terá dois recessos no ano, sendo um no mês de janeiro e outro que se iniciará em 1º de julho e terminará em agosto, antes da realização das respectivas reuniões ordinárias.
+> 
+> Art. 11 A reunião extraordinária será convocada nos mesmos termos da sessão extraordinária e se submeterá às mesmas restrições e prazos.
+> 
+> § 1º A reunião extraordinária encerrar-se-á ao findar o horário regimental para sua duração ou ao término da apreciação das proposições objeto da convocação.
+> 
+> § 2º Poderá ser convocado um conjunto de reuniões extraordinárias para o período mensal em que não houver reunião ordinária, que se encerrará ao findar o prazo estabelecido para seu funcionamento, ao término da apreciação das proposições objeto da convocação ou quando se iniciar o período mensal de reunião ordinária.
+> 
+> § 3º Se não forem apreciadas todas as proposições constantes da convocação da reunião extraordinária ou do conjunto de reuniões extraordinárias, ficarão elas novamente sujeitas às regras de inclusão em pauta para as reuniões ordinárias.
+> 
+> § 4º Durante a sessão extraordinária ou conjunto de reuniões extraordinárias, o anúncio das proposições objeto da convocação será feito ao final de cada reunião para a primeira subseqüente, exceto no caso da primeira reunião, quando será feito mediante distribuição da pauta respectiva com seis horas de antecedência.
+> 
+> Art. 12 As reuniões são públicas e somente nos casos previstos na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg) o voto é secreto.
+> 
+> Art. 13 As reuniões da Câmara somente serão realizadas com a presença da maioria de seus membros, ressalvado o disposto no § 1º do art. 10.
+> 
+> § 1º No horário marcado para o início de reunião que dependa de quorum para sua realização, será feita chamada e, constatada a falta de número regimental, o presidente aguardará, pelo prazo de trinta minutos, que ele se complete.
+> 
+> § 2º Caso o quorum se complete, a reunião será aberta, respeitando-se, no seu transcurso, o tempo de duração previsto para cada uma de suas partes.
+> 
+> § 3º Após abrir a reunião, o presidente convidará um vereador para, da Tribuna, fazer a leitura de um versículo das escrituras sagradas e, em seguida, pronunciará as seguintes palavras: "Sob a proteção de Deus e em nome do povo de Belo Horizonte, iniciamos nossos trabalhos", seguindo, a partir daí, a ordem dos atos prevista no art. 15.(§ 3º com Redação dada pela Resolução nº 2.046, de 11/12/2001)
+> 
+> § 4º Transcorrido o prazo previsto no § 1º e persistindo a falta de quorum, o presidente deixará de abrir a reunião e solicitará ao secretário-geral que anuncie a pauta da segunda reunião ordinária subseqüente.
+> 
+> Art. 14 Durante as reuniões somente poderão permanecer no Plenário os vereadores, os servidores em serviço, as autoridades a quem a Mesa conferir essa distinção, os ex-vereadores, os fotógrafos e os cinegrafistas credenciados e o signatário de proposição de iniciativa popular a ser apreciada, este último apenas durante a discussão respectiva.
+> 
+> § 1º Independerá de autorização a gravação ou a transmissão ao vivo, por rádio ou televisão, de reunião da Câmara, desde que não se proceda a entrevistas ou que os profissionais referidos no caput não se manifestem enquanto permanecerem no Plenário.
+> 
+> § 2º O acesso de jornalistas, para quaisquer fins, inclusive entrevistas, será livre nas dependências contíguas ao Plenário._
 
 As **reuniões da Câmara Municipal** constituem o espaço formal de deliberação, votação e debate entre os vereadores, sendo reguladas por normas regimentais que organizam sua periodicidade, modalidades, quórum e condições de funcionamento. Essa estrutura garante previsibilidade, publicidade e legitimidade às decisões tomadas no âmbito do Poder Legislativo local.
 
