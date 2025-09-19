@@ -142,7 +142,7 @@ O Artigo 14 delimita quem pode permanecer no Plenário durante as reuniões, pre
 
 Assim, os artigos 10 a 14 estruturam o funcionamento das reuniões legislativas, organizando-as em modalidades específicas, regulando sua convocação e quórum, reforçando a publicidade dos atos e delimitando a participação no espaço físico do Plenário. Dessa forma, busca-se garantir que a atividade parlamentar seja conduzida com transparência, regularidade e respeito ao devido processo legislativo.
 
-### 1.1 Como incluir uma Sessão (Reunião) Plenária no SAPL? 
+## 1.2 Como incluir uma Sessão (Reunião) Plenária no SAPL? 
 Para incluir uma sessão plenária no SAPL é muito simples. 
 1. Clique no ícone "sessão plenária" na página inicial do SAPL
 2. Clique na opção "Adicionar Sessão Plenária"
