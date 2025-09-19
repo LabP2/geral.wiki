@@ -33,7 +33,7 @@
 
 > 3.7 Como inserir um Comissão no SAPL?
 
-### 1. Legislatura, Sessão Legislativa e Sessão (Reunião) Plenária
+# 1. Legislatura, Sessão Legislativa e Sessão (Reunião) Plenária
 Para compreendermos o que significa cada um desses termos, vamos usar como exemplo o Regimento interno da Câmara Municipal de Belo Horizonte
 
 > Art. 8º A legislatura, cuja duração coincide com o mandato dos vereadores, será composta de sessões legislativas, correspondentes, cada uma, a um ano civil completo.
@@ -74,7 +74,7 @@ O § 3º regula a publicação da convocação: ela só pode ocorrer dois dias �
 
 A **Sessão Plenária** corresponde ao foro apropriado para a tomada de decisões sobre os projetos de lei e outras matérias legislativas ou administrativas, aprovadas ou rejeitadas em votação pelos parlamentares. É dirigida pela Mesa Diretora de acordo com o Regimento Interno da Casa. As decisões votadas em Plenário são soberanas e prevalecem sobre interesses ou vontades individuais. A sessões plenárias também podem ser chamadas de **reuniões plenárias.** 
 
-## 1.2 Às reuniões da Câmara 
+## 1.1 Às reuniões da Câmara 
 
 > Art. 10 As reuniões da Câmara são:
 > 
