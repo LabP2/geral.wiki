@@ -17,7 +17,9 @@
 
 2. Mesa Diretora
 
-> 2.1 Como incluir a Mesa Diretora no SAPL
+> 2.1 Composição e competência
+>
+> 2.2 Como incluir a Mesa Diretora no SAPL
 
 3. Comissão
 
@@ -165,34 +167,34 @@ Para incluir uma sessão plenária no SAPL é muito simples.
 13. Escolha se a sessão foi ou não finalizada.
 14. Você poderá adicionar a pauta da sessão por meio de um arquivo. 
 15. Você poderá adicionar a ata da sessão por meio de um arquivo. 
-16. Você poderá adicionar o anexo da sessão por meio de um arquivo - Há também a opção de acrescentar áudio (Formatos MP3 / AAC) ou vídeos (Formatos MP4 / FLV / WebM). 
+16. Você poderá adicionar o anexo da sessão por meio de um arquivo - Há também a opção de incluir áudios (Formatos MP3 / AAC) ou vídeos (Formatos MP4 / FLV / WebM). 
 
-### 2. Mesa Diretora
+# 2. Mesa Diretora
 Para compreendermos o significado de mesa diretora, vamos usar como exemplo o Regimento interno da Câmara Municipal de Belo Horizonte. 
 
 ## 2.1 Composição e competência
 
-Art. 37 A Mesa compõe-se do presidente, do 1º e do 2º vice-presidentes, do secretário-geral e do 1º e do 2º secretários, com mandato de duas sessões legislativas, vedada a recondução para o mesmo cargo na eleição subseqüente.(Redação dada pela Resolução nº 2.053, de 27/12/2004)
-
-§ 1º No caso de vacância, o preenchimento do cargo vago pelo prazo restante do mandato do antecessor será feito:
-
-I - por meio de eleição, quando faltarem seis meses ou mais para o término do mandato da Mesa;
-
-II - por indicação do Colégio de Líderes, nas demais hipóteses.
-
-§ 2º Durante as reuniões da Câmara tomarão assento à mesa o presidente, o secretário-geral, seus substitutos regimentais, na ordem em que aparecem no caput, ou qualquer outro vereador, em caso de ausência ou impedimento de todos eles.
-
-Art. 38 Compete privativamente à Mesa, entre outras atribuições previstas neste Regimento e na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg):
-
-I - aprovar a proposta do orçamento anual da Secretaria da Câmara e a de pedido de crédito adicional;
-
-II - emitir parecer sobre os projetos:
-
-a) previstos no inciso I do art. 88 da [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg);
-
-b) que proponham alteração deste Regimento;
-
-c) que fixe a remuneração dos agentes políticos._
+> Art. 37 A Mesa compõe-se do presidente, do 1º e do 2º vice-presidentes, do secretário-geral e do 1º e do 2º secretários, com mandato de duas sessões legislativas, vedada a recondução para o mesmo cargo na eleição subseqüente.(Redação dada pela Resolução nº 2.053, de 27/12/2004)
+> 
+> § 1º No caso de vacância, o preenchimento do cargo vago pelo prazo restante do mandato do antecessor será feito:
+> 
+> I - por meio de eleição, quando faltarem seis meses ou mais para o término do mandato da Mesa;
+>
+> II - por indicação do Colégio de Líderes, nas demais hipóteses.
+>
+> § 2º Durante as reuniões da Câmara tomarão assento à mesa o presidente, o secretário-geral, seus substitutos regimentais, na ordem em que aparecem no caput, ou qualquer outro vereador, em caso de ausência ou impedimento de todos eles.
+>
+> Art. 38 Compete privativamente à Mesa, entre outras atribuições previstas neste Regimento e na [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg):
+> 
+> I - aprovar a proposta do orçamento anual da Secretaria da Câmara e a de pedido de crédito adicional;
+> 
+> II - emitir parecer sobre os projetos:
+> 
+> a) previstos no inciso I do art. 88 da [Lei Orgânica](https://leismunicipais.com.br/lei-organica-belo-horizonte-mg);
+> 
+> b) que proponham alteração deste Regimento;
+> 
+> c) que fixe a remuneração dos agentes políticos.
 
 A **Mesa Diretora da Câmara Municipal** é o órgão responsável pela condução dos trabalhos legislativos e administrativos da Casa. De acordo com o Art. 37, sua composição inclui o presidente, o 1º e o 2º vice-presidentes, o secretário-geral e o 1º e 2º secretários, todos com mandato de duas sessões legislativas. A norma veda a recondução para o mesmo cargo na eleição seguinte, o que busca garantir alternância de funções e evitar a perpetuação de vereadores em posições de comando.
 
