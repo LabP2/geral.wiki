@@ -195,13 +195,31 @@ Passo a passo:
 
 * Acesse Sistema > Tabelas Auxiliares > Módulo Parlamentares > Pesquisar Parlamentar.
 * Clique em [Pesquisar] para ver a lista e depois em [Cadastrar Parlamentar].
-* Preencha os dados essenciais:
-* Nome Parlamentar: O nome pelo qual é conhecido (ex: Tião do Lava Jato).
-* Ativo na Casa: Marque "Sim".
-* Nome Completo: O nome civil (ex: Sebastião Souza).
 
-* Sexo:* Selecione a opção.
+* Preencha os dados essenciais:
+* Nome Parlamentar: O nome pelo qual é conhecido (ex: Tião do Lava Jato);
+* Ativo na Casa: Marque "Sim";
+* Nome Completo: O nome civil (ex: Sebastião Souza);
+* Nível de instrução: Selecione a opção;
+* Sexo: Selecione a opção;
+* Data de nascimento: Crie a opção;
+* CPF: Crie a opção;
+* RG: Crie a opção;
+* Título de eleitor: Crie a opção;
+* Situação Militar: Selecione a opção;
+* Profissão: Crie a opção;
+* Homepage: Crie a opção;
+* E-mail: Crie a opção;
+* Nº Gabinete: Crie a opção;
+* Telefone: Crie a opção;
+* Telefone Celular: Crie a opção;
+* Endereço Residencial: Crie a opção;
+* CEP: Crie a opção;
+* Município: Crie a opção;
+* Telefone Residencial: Crie a opção;
+* Locais de Atuação: Crie a opção;
 * Fotografia: Clique em [Escolher arquivo] para fazer o upload.
+* Biografia: : Crie a narrativa;
 * Clique em [Salvar].
 
 ## 3.6. Gestão de Filiação Partidária
