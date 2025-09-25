@@ -1,4 +1,4 @@
-# Prepare-se para mergulhar na história rica, detalhada e comicamente peculiar da mui nobre e sempre surpreendente cidade de Vetustopolis, no coração de Minas Gerais.
+# Prepare-se para mergulhar na história rica, detalhada e comicamente peculiar da _mui nobre_ e sempre surpreendente cidade de Vetustópolis de Minas, situada no coração de Minas Gerais.
 
 ## A Gloriosa e um Tanto Acidental História de Vetustopolis, MG
 ### Capítulo I: A Fundação Etílica e o Idealismo Jurídico
