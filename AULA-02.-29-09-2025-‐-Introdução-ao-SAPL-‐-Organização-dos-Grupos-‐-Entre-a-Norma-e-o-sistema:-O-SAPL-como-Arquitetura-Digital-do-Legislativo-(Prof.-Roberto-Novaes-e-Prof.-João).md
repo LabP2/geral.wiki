@@ -252,6 +252,7 @@ Passo a passo:
 
 * Com o cadastro de "Tião do Lava Jato" aberto, clique na aba "Mandatos".
 * Clique sobre a legislatura correspondente e depois em [Editar].
+* Altere [Ativo na Casa] para "Não";
 * Preencha os dados do afastamento:
 * Tipo Afastamento: Selecione o motivo (ex: Exercício de cargo no executivo).
 * Observação: Descreva o motivo e a data do afastamento (ex: "Assumiu o cargo de Secretário Municipal...").
@@ -262,6 +263,7 @@ Passo a passo:
 * Acesse o cadastro do suplente "Zezinho da Rua".
 * Clique na aba "Mandatos".
 * Clique sobre a legislatura e depois em [Editar].
+* Altere [Ativo na Casa] para "Sim";
 * Preencha os dados do mandato de suplência:
 * Início do Mandato:* A data em que ele assumiu.
 * Fim do Mandato:* Deixe em branco por enquanto (ou preencha se houver data definida para o retorno do titular).
