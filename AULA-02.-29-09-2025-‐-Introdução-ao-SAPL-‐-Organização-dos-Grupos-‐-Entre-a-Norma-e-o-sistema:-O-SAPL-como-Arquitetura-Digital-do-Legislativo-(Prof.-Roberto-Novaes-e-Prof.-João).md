@@ -197,8 +197,9 @@ Passo a passo:
 * Clique em [Pesquisar] para ver a lista e depois em [Cadastrar Parlamentar].
 * Preencha os dados essenciais:
 * Nome Parlamentar: O nome pelo qual é conhecido (ex: Tião do Lava Jato).
-* Nome Completo: O nome civil (ex: Sebastião Souza).
 * Ativo na Casa: Marque "Sim".
+* Nome Completo: O nome civil (ex: Sebastião Souza).
+
 * Sexo:* Selecione a opção.
 * Fotografia: Clique em [Escolher arquivo] para fazer o upload.
 * Clique em [Salvar].
