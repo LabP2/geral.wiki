@@ -97,11 +97,11 @@ A missão é responder às seguintes perguntas, navegando pelos módulos do sist
 ## 2.3. Apresentação dos Resultados
 Ao final do tempo estipulado pelo corpo docente, cada grupo compartilhará rapidamente suas descobertas com a turma, indicando onde encontraram cada informação.
 
-# 3. Módulo Parlamentares: Cadastro e Gestão
+# 3. MÓDULO CONFIGURAÇÕES GERAIS: Cadastro e Gestão
 
 Para praticar, você usará um ambiente de treinamento do SAPL, que é como uma versão "limpa" do sistema, onde você pode fazer suas operações sem alterar dados reais.
 
-## 3.1. Acessando o Ambiente de Treinamento do SAPL
+## 3.0. Acessando o Ambiente de Treinamento do SAPL
 
 Passo a passo:
 
@@ -120,7 +120,41 @@ O instrutor fornecerá o link específico para o seu [ambiente de treinamento] (
 * No menu suspenso, clique em "Tabelas Auxiliares".
 * Você verá todo o menu de configurações do sistema, divididos em módulos.
 
-## 3.2. Autores 
+## 3.1. Casa Legislativa
+
+CADASTRO DA CASA LEGISLATIVA: LABP2 / VETUSTÓPOLIS DE MINAS
+
+Conceito de Casa Legislativa: Câmara ou assembleia do Poder Legislativo em cada esfera político-administrativa (federal, estadual, distrital e municipal). (Congresso Nacional, Glossário de Termos Legislativos).
+
+Esta etapa permite inserir as informações básicas e de contato da sua Casa Legislativa no sistema.
+
+Passo a passo:
+
+1. Para acessar a opção "Casa Legislativa":
+* Clique em "Sistema" (na barra de menu horizontal superior).
+* No menu suspenso, clique em "Tabelas Auxiliares".
+* Na tela de "Tabelas Auxiliares", localize "Configurações Gerais".
+* Clique em "Casa Legislativa"
+
+2. Preencha os Dados Cadastrais:
+* Preencha os campos obrigatórios (*) e os demais dados conforme as informações da sua Casa Legislativa.
+* * Código: Código de identificação. Não é obrigatório.
+* * Nome*: (Ex: Câmara Municipal de VETUSTÓPOLIS DE MINAS)
+* * Sigla*: (Ex: CMVDM)
+* * Endereço*: (Ex: Av. João Pinheiro, 100)
+* * CEP*: (Ex: 30130-180)
+* * Município*: (Ex: VETUSTÓPOLIS DE MINAS)
+* * UF*: (Ex: MG)
+* * Telefone, Logotipo¹, Fax, Homepage, E-mail, Informação Geral etc. (preencha conforme necessário).
+
+* ¹Logotipo:
+* * Clique em [Escolher arquivo] para fazer o upload do logotipo da sua Casa Legislativa.
+* * Clique sempre no botão [Salvar] após o preenchimento.
+
+## 3.2. Configurações de Aplicação
+Espaço destinado à organização do curso.
+
+## 3.3. Tipo de Autor/ Autores 
 
 Para que os Parlamentares, as Comissões, o Chefe do Poder Executivo e demais legitimados externos possam dar entrada em proposições no SAPL, é necessário que os mesmos sejam autores e usuários do Sistema. Esta tabela de autores já virá alimentada caso já tenham sido inseridos os respectivos parlamentares e comissões. Os demais, como o chefe do poder executivo, por exemplo, não estarão contemplados. 
 
@@ -162,7 +196,9 @@ Vamos alimentar primeiramente a tabela **Tipo de Autor**, para inserir o cargo �
 * À esquerda, no campo "Usuários do SAPL ligados ao autor acima selecionado", se o autor acima ESTIVER ligado a um usuário, marque o quadrado com sua respectiva referência. Caso NÃO ESTIVER, selecione "Autor sem Usuário de Acesso ao SAPL" (por enquanto);
 * Por fim, clique em "Salvar".
 
-## 3.3. Cadastro de Legislaturas
+## 4. MÓDULO PARLAMENTARES: Cadastro e Gestão
+
+## 4.1. Cadastro de Legislaturas: "Legislatura"
 **Conceito**: A Legislatura é o período de quatro anos do mandato dos parlamentares. É o primeiro passo para organizar o sistema, pois todas as informações de mandatos, sessões e matérias estarão vinculadas a uma legislatura específica.
 
 Passo a passo:
@@ -176,17 +212,52 @@ Passo a passo:
 * Data Fim: 31/12/2028
 * Clique em [Salvar]. Repita o processo para legislaturas futuras, se necessário.
 
-## 3.4. Gerenciamento de Partidos Políticos
-**Conceito**: Partido Político é a associação à qual os parlamentares se filiam para concorrer às eleições. 
-**Observação**: O SAPL já vem com uma lista pré-carregada do TSE, mas é possível adicionar ou editar, se necessário.
+## 4.2. Gerenciamento de Partidos Políticos: "Adicionar Partido" / "Pesquisar Partido"
 
 Passo a passo:
+
+**Conceito**: Partido Político é a associação à qual os parlamentares se filiam para concorrer às eleições. 
+**Observação**: O SAPL já vem com uma lista pré-carregada do TSE, mas é possível adicionar ou editar, se necessário.
 
 * Acesse Sistema > Tabelas Auxiliares > Módulo Parlamentares > Partido.
 * Para adicionar um novo partido, clique em [Adicionar Partido], preencha os dados e salve.
 * Para editar, clique sobre o nome do partido na lista, selecione [Editar], faça as alterações e salve.
 
-## 3.5. Cadastro de Parlamentares
+## 4.3. Cadastro de "Tipo de Dependente"
+
+Passo a passo:
+
+* Acesse Sistema > Tabelas Auxiliares > Módulo Parlamentares > Tipo de Dependente.
+* Para adicionar um novo tipo de dependente, clique em [Adicionar Tipo de Dependente], preencha os dados [Ex: Filho, Marido, Esposa, Mãe] e salve.
+* Para editar, clique sobre o nome do Tipo de Dependente na lista, selecione [Editar], faça as alterações e salve.
+
+## 4.4. Cadastro de "Nível de Instrução"
+
+Passo a passo:
+
+* Acesse Sistema > Tabelas Auxiliares > Módulo Parlamentares > Nível de Instrução.
+* Para adicionar um novo nível de instrução, clique em [Adicionar Nível de Instrução], preencha os dados [Ex: Ensino Fundamental, Ensino Médio, Superior Completo, Superior Incompleto] e salve.
+* Para editar, clique sobre o nome do Nível de Instrução na lista, selecione [Editar], faça as alterações e salve.
+
+## 4.5. Cadastro de "Tipo de Afastamento"
+
+Passo a passo:
+
+* Acesse Sistema > Tabelas Auxiliares > Módulo Parlamentares > Tipo de Afastamento.
+* Para adicionar um novo tipo de afastamento, clique em [Adicionar Tipo de Afastamento], preencha os dados [Ex: Licença Médica, Morte, Doença, Maternidade, Exercício de cargo no Executivo] e salve.
+* Para editar, clique sobre o nome do Tipo de Afastamento na lista, selecione [Editar], faça as alterações e salve.
+
+## 4.6. Cadastro de "Tipo de Situação Militar"
+
+Passo a passo:
+
+* Acesse Sistema > Tabelas Auxiliares > Módulo Parlamentares > Tipo de Situação Militar.
+* Para adicionar um novo tipo de situação militar, clique em [Adicionar Tipo de Situação Militar], preencha os dados [Ex: Alistado, Dispensado, Reservista] e salve.
+* Para editar, clique sobre o nome do Tipo de Situação Militar na lista, selecione [Editar], faça as alterações e salve.
+
+## 4.7. Cadastro de Coligação: "Adicionar Coligação" / "Pesquisar Coligação"
+
+## 4.8. Cadastro de Parlamentares: "Adicionar Parlamentar" / "Pesquisar Parlamentar"
 **Conceito**: Membro do Parlamento que, em determinada Casa Legislativa, corresponde ao Vereador, Deputado Estadual, Deputado Federal ou ao Senador da República. 
 
 Este é o registro individual de cada membro da Casa Legislativa.
@@ -222,7 +293,7 @@ Passo a passo:
 * Biografia: : Crie a narrativa;
 * Clique em [Salvar].
 
-## 3.6. Gestão de Filiação Partidária
+## 4.8.1 Gestão de Filiação Partidária
 **Conceito**: A Filiação Partidária é o vínculo formal entre o parlamentar e um partido político, sendo uma condição para a elegibilidade.
 
 Passo a passo:
@@ -232,7 +303,7 @@ Passo a passo:
 * Selecione o Partido* e informe a Data Filiação*.
 * Clique em [Salvar].
 
-## 3.7. Lidando com Situações de Suplência e Afastamento
+## 4. Lidando com Situações de Suplência e Afastamento
 O SAPL gerencia a troca temporária de um parlamentar titular por um suplente.
 
 Cenário de Exemplo: O titular "Tião do Lava Jato" se afasta para assumir uma secretaria, e o suplente "Zezinho da Rua" assume sua vaga.
