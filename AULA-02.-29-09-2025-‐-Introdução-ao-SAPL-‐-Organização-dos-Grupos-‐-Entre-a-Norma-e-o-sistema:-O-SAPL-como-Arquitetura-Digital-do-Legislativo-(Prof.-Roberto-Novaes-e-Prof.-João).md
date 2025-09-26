@@ -81,18 +81,18 @@ Ao final desse módulo, você deverá ser capaz de operar as principais funciona
 Esta dinâmica tem como objetivo familiarizar os alunos com a interface pública do SAPL, aplicando os conceitos da introdução de forma colaborativa e investigativa.
 
 ## 2.1. Formação dos Grupos
-O corpo docente irá dividir a turma em pequenos grupos de 4 a 5 pessoas.
+O corpo docente irá dividir a turma em grupos médios de 5 a 6 pessoas.
 
 ## 2.2. O Desafio: Investigando a Câmara Municipal
 Cada grupo deverá acessar o SAPL da Câmara de [VETUSTÓPOLIS DE MINAS](https://sapl.direito.ufmg.br/sistema/). Recomenda-se, para entendimento adicional, usar o da sua própria cidade.
 
 A missão é responder às seguintes perguntas, navegando pelos módulos do sistema:
 
-* Mesa Diretora: Qual o nome do atual Presidente da Câmara?
-* Parlamentares: Quantos parlamentares compõem a legislatura atual? Escolham um parlamentar e descubram a qual partido ele pertence.
-* Comissões: Qual o nome da Comissão de Constituição e Justiça (ou similar)? Quem são seus membros?
-* Matérias Legislativas: Encontrem o Projeto de Lei mais recente. Qual é o seu status atual (em tramitação, arquivado, etc.)?
-* Sessão Plenária: Quando ocorreu a última sessão plenária registrada no sistema?
+* **Mesa Diretora**: Qual o nome do atual Presidente da Câmara?
+* **Parlamentares**: Quantos parlamentares compõem a legislatura atual? Escolham um parlamentar e descubram a qual partido ele pertence.
+* **Comissões**: Qual o nome da Comissão de Constituição e Justiça (ou similar)? Quem são seus membros?
+* **Matérias Legislativas**: Encontrem o Projeto de Lei mais recente. Qual é o seu status atual (em tramitação, arquivado, etc.)?
+* **Sessão Plenária**: Quando ocorreu a última sessão plenária registrada no sistema?
 
 ## 2.3. Apresentação dos Resultados
 Ao final do tempo estipulado pelo corpo docente, cada grupo compartilhará rapidamente suas descobertas com a turma, indicando onde encontraram cada informação.
@@ -154,12 +154,12 @@ Vamos alimentar primeiramente a tabela **Tipo de Autor**, para inserir o cargo �
 * Clique em "Salvar".
 
 **4. Cadastre o Autor:**
-* Ainda em "Configurações Gerais", clique agora em "Autor".
-* Clique em [Adicionar Autor].
-* No campo "Tipo de Autor", selecione "Chefe do Poder Executivo".
-* Em "Nome do Autor", digite: "Tomé de Souza".
-* No campo "Cargo", digite: "Prefeito" ou "Governador", conforme o caso.
-* Em "Controle de acesso", selecione: "Autor sem Usuário de Acesso ao SAPL" (por enquanto).
+* Ainda em "Configurações Gerais", clique agora em "Autor";
+* Clique em [Adicionar Autor];
+* No campo "Tipo de Autor", selecione "Chefe do Poder Executivo";
+* Em "Nome do Autor", digite: "Álvaro Damião" ou "Romeu Zema";
+* No campo "Cargo", digite: "Prefeito" ou "Governador", conforme o caso;
+* À esquerda, no campo "Usuários do SAPL ligados ao autor acima selecionado", se o autor acima ESTIVER ligado a um usuário, marque o quadrado com sua respectiva referência. Caso NÃO ESTIVER, selecione "Autor sem Usuário de Acesso ao SAPL" (por enquanto);
 * Por fim, clique em "Salvar".
 
 ## 3.3. Cadastro de Legislaturas
