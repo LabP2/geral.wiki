@@ -302,16 +302,16 @@ Passo a passo:
 * Biografia: : Crie a narrativa;
 * Clique em [Salvar].
 
-## 4.8.1. Mandatos
+### 4.8.1. Mandatos
 * Clique em "Adicionar Mandato" e preencha as informações.
 
-## 4.8.2. Matérias
+### 4.8.2. Matérias
 Será estudada nos próximos módulos do curso. Sua missão será vincular as matérias e normas criadas aos respectivos parlamentares.
 
-## 4.8.3. Normas
+### 4.8.3. Normas
 Será estudada nos próximos módulos do curso. Sua missão será vincular as matérias e normas criadas aos respectivos parlamentares.
 
-## 4.8.4. Gestão de Filiação Partidária
+### 4.8.4. Gestão de Filiação Partidária
 **Conceito**: A Filiação Partidária é o vínculo formal entre o parlamentar e um partido político, sendo uma condição para a elegibilidade.
 
 Passo a passo:
@@ -321,16 +321,16 @@ Passo a passo:
 * Selecione o Partido* e informe a Data Filiação*.
 * Clique em [Salvar].
 
-## 4.8.5. Dependentes
+### 4.8.5. Dependentes
 * Clique em "Adicionar Dependentes" e preencha as informações.
 
-## 4.8.6. Comissões
+### 4.8.6. Comissões
 Será estudada nos próximos módulos do curso. Sua missão será vincular as matérias e normas criadas aos respectivos parlamentares.
 
-## 4.8.7. Relatorias
+### 4.8.7. Relatorias
 Será estudada nos próximos módulos do curso. Sua missão será vincular as matérias e normas criadas aos respectivos parlamentares.
 
-## 4.8.8. Frentes
+### 4.8.8. Frentes
 Será estudada nos próximos módulos do curso. Sua missão será vincular as matérias e normas criadas aos respectivos parlamentares.
 
 ## **Observação importante**: Lidando com Situações de Suplência e Afastamento
