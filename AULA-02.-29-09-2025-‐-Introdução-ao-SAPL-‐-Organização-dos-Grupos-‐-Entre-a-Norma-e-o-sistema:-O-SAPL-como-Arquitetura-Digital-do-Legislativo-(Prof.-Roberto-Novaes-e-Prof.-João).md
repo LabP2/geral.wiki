@@ -257,8 +257,17 @@ Passo a passo:
 
 ## 4.7. Cadastro de Coligação: "Adicionar Coligação" / "Pesquisar Coligação"
 
+**Conceito**: Coligação é a união de dois ou mais partidos com vistas na apresentação conjunta de candidatos a determinada eleição. A coligação, apesar de não possuir personalidade jurídica civil, como os partidos, é um ente jurídico com direitos e obrigações durante todo o processo eleitoral. É uma entidade jurídica de direito eleitoral, temporária, com todos os direitos assegurados aos partidos, e com todas as suas obrigações, inclusive as resultantes de contratos com terceiros, e as decorrentes de atos ilícitos. Ponto importante: ela terá denominação própria, podendo ser criada para as eleições majoritárias, proporcionais ou para ambas. As coligações para eleições proporcionais foram extintas em 2017, mas continuam valendo para as disputas dos cargos majoritários. Estão previstas na Constituição Federal, no Código Eleitoral e na Lei das Eleições, entre outros diplomas legais. De natureza puramente eleitoral, as coligações extinguem-se automaticamente após o pleito. Podem ter abrangência municipal (nas disputas para prefeituras), estadual (para governos estaduais e Senado) ou nacional (para a Presidência da República).
+
+Passo a passo:
+
+* Acesse Sistema > Tabelas Auxiliares > Módulo Parlamentares > Adicionar Coligação.
+* Para adicionar uma nova coligação, clique em [Adicionar Coligação], preencha o nome da coligação [Ex: Aliança Pelo Futuro], adicione a legislatura correspondente, o número de votos da coligação e salve.
+* Para editar, clique sobre o nome da Coligação na lista, selecione [Editar], faça as alterações e salve.
+
 ## 4.8. Cadastro de Parlamentares: "Adicionar Parlamentar" / "Pesquisar Parlamentar"
-**Conceito**: Membro do Parlamento que, em determinada Casa Legislativa, corresponde ao Vereador, Deputado Estadual, Deputado Federal ou ao Senador da República. 
+
+**Conceito**: Parlamentar é o membro do Parlamento que, em determinada Casa Legislativa, corresponde ao Vereador, Deputado Estadual, Deputado Federal ou ao Senador da República. 
 
 Este é o registro individual de cada membro da Casa Legislativa.
 
@@ -293,7 +302,16 @@ Passo a passo:
 * Biografia: : Crie a narrativa;
 * Clique em [Salvar].
 
-## 4.8.1 Gestão de Filiação Partidária
+## 4.8.1. Mandatos
+* Clique em "Adicionar Mandato" e preencha as informações.
+
+## 4.8.2. Matérias
+Será estudada nos próximos módulos do curso. Sua missão será vincular as matérias e normas criadas aos respectivos parlamentares.
+
+## 4.8.3. Normas
+Será estudada nos próximos módulos do curso. Sua missão será vincular as matérias e normas criadas aos respectivos parlamentares.
+
+## 4.8.4. Gestão de Filiação Partidária
 **Conceito**: A Filiação Partidária é o vínculo formal entre o parlamentar e um partido político, sendo uma condição para a elegibilidade.
 
 Passo a passo:
@@ -303,7 +321,20 @@ Passo a passo:
 * Selecione o Partido* e informe a Data Filiação*.
 * Clique em [Salvar].
 
-## 4. Lidando com Situações de Suplência e Afastamento
+## 4.8.5. Dependentes
+* Clique em "Adicionar Dependentes" e preencha as informações.
+
+## 4.8.6. Comissões
+Será estudada nos próximos módulos do curso. Sua missão será vincular as matérias e normas criadas aos respectivos parlamentares.
+
+## 4.8.7. Relatorias
+Será estudada nos próximos módulos do curso. Sua missão será vincular as matérias e normas criadas aos respectivos parlamentares.
+
+## 4.8.8. Frentes
+Será estudada nos próximos módulos do curso. Sua missão será vincular as matérias e normas criadas aos respectivos parlamentares.
+
+## **Observação importante**: Lidando com Situações de Suplência e Afastamento
+
 O SAPL gerencia a troca temporária de um parlamentar titular por um suplente.
 
 Cenário de Exemplo: O titular "Tião do Lava Jato" se afasta para assumir uma secretaria, e o suplente "Zezinho da Rua" assume sua vaga.
