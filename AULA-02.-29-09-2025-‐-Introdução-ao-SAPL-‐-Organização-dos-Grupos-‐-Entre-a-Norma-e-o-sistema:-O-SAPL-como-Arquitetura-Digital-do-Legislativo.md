@@ -375,3 +375,22 @@ Passo a passo:
 * Parlamentar Titular: Marque como "Não".
 * Observação: Descreva a situação (ex: "Assumiu em suplência a vaga de Tião do Lava Jato.").
 * Clique em [Salvar].
+
+
+![Introdução ao SAPL_page-0001](https://github.com/user-attachments/assets/9f7c0d13-cbd1-4f04-9b81-5d43e24699f7)
+![Introdução ao SAPL_page-0002](https://github.com/user-attachments/assets/71f2d6b7-44d1-49b2-b71a-455b3fbbe448)
+![Introdução ao SAPL_page-0003](https://github.com/user-attachments/assets/b7ceb8f1-1731-43a4-9ff5-3e97754a3c94)
+![Introdução ao SAPL_page-0004](https://github.com/user-attachments/assets/47a3a41a-5afa-45d6-a028-601e892dc96e)
+![Introdução ao SAPL_page-0005](https://github.com/user-attachments/assets/e4028e4a-d2bc-4ce8-8e4f-d04d1270f37e)
+![Introdução ao SAPL_page-0006](https://github.com/user-attachments/assets/fd122636-85e4-4478-a6d1-3315baf1d41c)
+![Introdução ao SAPL_page-0007](https://github.com/user-attachments/assets/70e8d13b-6b6e-41bf-a44d-3ca317481781)
+![Introdução ao SAPL_page-0008](https://github.com/user-attachments/assets/3c4af261-dc9a-413b-b4ef-a6490e935f07)
+![Introdução ao SAPL_page-0009](https://github.com/user-attachments/assets/3901c1b3-dbef-4263-9809-507e5a2fb67b)
+![Introdução ao SAPL_page-0010](https://github.com/user-attachments/assets/98bb4546-baf1-40bb-bd14-6fee36bd2368)
+![Introdução ao SAPL_page-0011](https://github.com/user-attachments/assets/e23aaafe-781a-4ebb-99f9-d5ab3a2f5733)
+![Introdução ao SAPL_page-0012](https://github.com/user-attachments/assets/6a8d841e-633d-4828-9a33-ff73de06baee)
+![Introdução ao SAPL_page-0013](https://github.com/user-attachments/assets/621c459b-f93b-4ee0-915d-04398d35e6c9)
+![Introdução ao SAPL_page-0014](https://github.com/user-attachments/assets/01f21757-dd9e-458b-8b2e-6b60983c99af)
+![Introdução ao SAPL_page-0015](https://github.com/user-attachments/assets/1d28c79b-89c3-437c-b81b-4b780ae083f5)
+![Introdução ao SAPL_page-0016](https://github.com/user-attachments/assets/59fadbfd-5ab1-49bc-9f8e-3410c600850d)
+
