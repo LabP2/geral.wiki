@@ -1,5 +1,5 @@
 * [Associação Brasileira das Escolas do Legislativo e de Contas (ABEL)](https://portalabel.org.br/)
 * [Interlegis](https://www12.senado.leg.br/interlegis)
 * [Sistema de Apoio ao Processo Legislativo (SAPL)](https://www12.senado.leg.br/interlegis/produtos/sapl)
-> [Caderno de Exercícios](https://www12.senado.leg.br/interlegis/produtos/anexos/caderno-de-exercicios-do-sapl)
-> [Caderno de Articulação e Compilação](https://www12.senado.leg.br/interlegis/produtos/anexos/caderno-de-exercicios-articulacao-e-compilacao)
+> * [Caderno de Exercícios](https://www12.senado.leg.br/interlegis/produtos/anexos/caderno-de-exercicios-do-sapl)
+> * [Caderno de Articulação e Compilação](https://www12.senado.leg.br/interlegis/produtos/anexos/caderno-de-exercicios-articulacao-e-compilacao)
