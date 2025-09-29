@@ -104,7 +104,7 @@ Ao final do tempo estipulado pelo corpo docente, cada grupo compartilhará rapid
 
 Para praticar, você usará um ambiente de treinamento do SAPL, que é como uma versão "limpa" do sistema, onde você pode fazer suas operações sem alterar dados reais.
 
-## 3.0. Acessando o Ambiente de Treinamento do SAPL
+## 3.0. Acessando o Ambiente de Treinamento do SAPL (Exclusivo dos administradores)
 
 Passo a passo:
 
@@ -123,7 +123,7 @@ O instrutor fornecerá o link específico para o seu [ambiente de treinamento] (
 * No menu suspenso, clique em "Tabelas Auxiliares".
 * Você verá todo o menu de configurações do sistema, divididos em módulos.
 
-## 3.1. Casa Legislativa
+## 3.1. Casa Legislativa 
 
 CADASTRO DA CASA LEGISLATIVA: LABP2 / VETUSTÓPOLIS DE MINAS
 
