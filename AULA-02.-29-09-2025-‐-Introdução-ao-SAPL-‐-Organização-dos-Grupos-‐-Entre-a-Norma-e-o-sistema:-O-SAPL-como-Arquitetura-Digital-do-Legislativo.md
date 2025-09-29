@@ -1,3 +1,6 @@
+- Prof. Dr. Roberto Vasconcelos Novaes
+- Monitor: João Augusto Troleis 
+
 # O QUE VOCÊ VAI APRENDER?
 **1. Compreender o que é o SAPL e sua função como pilar da transparência no Poder Legislativo.**
 
