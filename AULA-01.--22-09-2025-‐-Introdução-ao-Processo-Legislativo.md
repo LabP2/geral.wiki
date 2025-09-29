@@ -1,6 +1,7 @@
+‐ Prof. Dr. Rafael Dilly Patrus
 ![Introdução ao Processo Legislativo_page-0001](https://github.com/user-attachments/assets/cbb155a2-3d7e-489f-8f74-b63f119e11de)
 ![Introdução ao Processo Legislativo_page-0002](https://github.com/user-attachments/assets/328cf597-07ff-4773-b5dc-0457050fd233)
-![Uploading Introdução ao Processo Legislativo_page-0003.jpg…]()
+![Introdução ao Processo Legislativo_page-0003](https://github.com/user-attachments/assets/bd0a5ead-dd18-4400-9bc2-95eb9c2a3da2)
 ![Introdução ao Processo Legislativo_page-0004](https://github.com/user-attachments/assets/e8011263-d136-4b3c-9956-29edad315c80)
 ![Introdução ao Processo Legislativo_page-0005](https://github.com/user-attachments/assets/6682b7df-3605-441b-8adb-0aa95b49f55b)
 ![Introdução ao Processo Legislativo_page-0006](https://github.com/user-attachments/assets/1ce260bf-e341-4f83-a52e-c96f9bc2db3e)
