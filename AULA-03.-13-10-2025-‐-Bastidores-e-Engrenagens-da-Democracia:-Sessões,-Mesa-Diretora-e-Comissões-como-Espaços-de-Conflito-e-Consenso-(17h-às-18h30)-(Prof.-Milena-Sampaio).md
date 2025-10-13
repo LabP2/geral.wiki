@@ -1,3 +1,7 @@
+Slide aula: 
+[BASTIDORES-E-ENGENAGENS-DA-DEMOCRACIA.pdf](https://github.com/user-attachments/files/22889545/BASTIDORES-E-ENGENAGENS-DA-DEMOCRACIA.pdf)
+
+
 ### O QUE VOCÊ VAI APRENDER?
 
 1. Entender o que são Legislatura, Sessão Legislativa e Sessão Plenária.
