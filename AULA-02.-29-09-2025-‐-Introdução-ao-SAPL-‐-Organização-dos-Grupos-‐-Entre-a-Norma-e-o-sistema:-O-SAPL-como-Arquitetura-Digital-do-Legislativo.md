@@ -84,10 +84,110 @@ Ao final desse módulo, você deverá ser capaz de operar as principais funciona
 Esta dinâmica tem como objetivo familiarizar os alunos com a interface pública do SAPL, aplicando os conceitos da introdução de forma colaborativa e investigativa.
 
 ## 2.1. Formação dos Grupos
-O corpo docente irá dividir a turma em grupos médios de 5 a 6 pessoas.
+O corpo docente irá dividir a turma em grupos médios.
+
+Grupo 1
+
+Ana Luiza Sousa Lima
+Giovanna do Espírito Santo Pereira Salomão Neves
+João Pedro Gomes Novaes
+Natalia Santos de Araujo Nunes
+Rafael Ricardo Santos Cardoso
+Melissa Regis Oliveira
+
+🧩 Grupo 2
+
+Abner Augusto Maia da Silva
+Ana Clara Chaves
+Diogo Vilela Guedes
+Isabela Pereira Barbosa
+LANA GONÇALVES RODRIGUES
+Paola Alvarenga Portes
+
+🧩 Grupo 3
+
+André Tavares Vieira
+Hiran Reis Domingues
+João Sotero de Oliveira
+Luiza Santos Pina Vaz
+Samuel Consentino de Medeiros
+Beatriz Souza Camargo
+
+🧩 Grupo 4
+
+Aisha Soares Figueiredo Dias
+Beatriz Rodrigues Rossi
+Cecilia Xavier Bizzotto
+Evelyn Mayra Pinheiro Lopes
+Natália Dias Oliveira
+Vitor Maia Veríssimo
+
+🧩 Grupo 5
+
+Anne Alcantara dos Reis
+Bruno Martins Biondi
+Fernanda Machado de Castro
+João Paulo Magalhães Duarte Zózimo
+Maria Eduarda Mendes Silva Monteiro
+Nina Viana Aguiar
+
+🧩 Grupo 6
+
+DANIEL AUGUSTO DA SILVA PROENCA
+Gabriel Menegazzo de Lima
+Mariane Beatriz dos Santos
+Pedro Mateus França Saraiva
+Sol Alves
+Tamyres de Oliveira Pinto
+
+🧩 Grupo 7
+
+Ana Sophia Soares Paixão
+Gabriela Vitória Monteiro da Silva
+Hugo Paiva Barbosa
+Lorena Jesus Costa Almeida
+Mariana Mendes Rodrigues Faria
+Vitória Alice Oliveira da Cruz
+
+🧩 Grupo 8
+
+Camila Duarte Martins
+Fernanda Silveira Batista
+Gabriel Chaves Sampaio
+Maria Gabriela Costa Silva
+Ryan Campos de Sá
+Vítor Gandelman Prando
+
+🧩 Grupo 9
+
+Anna Luiza Silva Corrêa
+Breno Ferreira Souza
+Luiz Henrique Depollo
+MARIANE BEATRIZ DOS SANTOS
+Otávio Klaus Costa Ferreira
+PRISCIA KAROLLAINY SOUZA SILVA
+
+🧩 Grupo 10
+
+Bárbara Cristina Moreira
+Ianca Polycarpo Alves
+Millene Samara Rodrigues de Castro Sena
+Pedro Vítor Campos da Silva
+Victor Bryan Severino
+Ana Luiza Siqueira de Oliveira
+
+🧩 Grupo 11 (com 7 pessoas)
+
+Cecilia Xavier Bizzotto
+Samara Lopes
+Luca Matias Goulart
+Gabrielle Caroline Feliciano
+João Pedro Pereira Silva
+Pietra Camile Assunção e Melo
+VICTOR PÉRET DE ALMEIDA GOMES
 
 ## 2.2. O Desafio: Investigando a Câmara Municipal
-Cada grupo deverá acessar o SAPL da Câmara de [VETUSTÓPOLIS DE MINAS](https://sapl.direito.ufmg.br/sistema/). Recomenda-se, para entendimento adicional, usar o da sua própria cidade.
+Cada grupo deverá acessar o SAPL da uma Câmara Municipal. Recomenda-se, para entendimento adicional, usar o da sua própria cidade ou cidade vizinha, caso a mesma tenha o sistema SAPL
 
 A missão é responder às seguintes perguntas, navegando pelos módulos do sistema:
 
