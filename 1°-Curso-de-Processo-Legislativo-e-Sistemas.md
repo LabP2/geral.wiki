@@ -12,10 +12,10 @@ História da cidade de Vetustopolis de Minas Gerais:
 
 ### VISITA TÉCNICA. 20/10/2025 - Visita a Câmara de Ibirite das 14h às 16h30
 ### AULA 04. 20/10/2025 - [[Do Esboço à Norma: a Jornada do Projeto de Lei (Prof. Theo Fonseca)| https://github.com/LabP2/geral/wiki/AULA-05.-27-10-2025-%E2%80%90-Do-Esbo%C3%A7o-%C3%A0-Norma:-a-Jornada-do-Projeto-de-Lei-(Prof.-Theo-Fonseca)]]
-### AULA 05. 27/10/2025 - Federações, coligações e partidos: do processo eleitoral ao processo legislativo - (Prof. e Juiz Eleitoral Vinicius Diniz Monteiro de Barros, PUC/MG)
-### AULA 06. 10/11/2025 - Os partidos no parlamento - (Prof. e Juiz Eleitoral Leonardo Spencer Oliveira Freitas)
-### AULA 07. 17/11/2025 - [[O Teatro da Deliberação: O Plenário como Espaço de Voz e Conflito (Prof. Giovana Camila Henrique)| https://github.com/LabP2/geral/wiki/AULA-07.-17-11-2025-%E2%80%90-O-Teatro-da-Delibera%C3%A7%C3%A3o:-O-Plen%C3%A1rio-como-Espa%C3%A7o-de-Voz-e-Conflito-(Prof.-Giovana-Camila-Henrique)]]
-### AULA 08. 24/11/2025 - [[Banco de Normas como Instrumento de Transparência e Técnica Legislativa (Prof. Ryan Rosado)|https://github.com/LabP2/geral/wiki/AULA-08.-24-11-2025-%E2%80%90-Banco-de-Normas-como-Instrumento-de-Transpar%C3%AAncia-e-T%C3%A9cnica%C2%A0Legislativa-(Prof.-Ryan-Rosado)]]
+### AULA 05. 10/11/2025 - Os partidos no parlamento - (Prof. e Juiz Eleitoral Leonardo Spencer Oliveira Freitas)
+### AULA 06. 17/11/2025 - Federações, coligações e partidos: do processo eleitoral ao processo legislativo - (Prof. e Juiz Eleitoral Vinicius Diniz Monteiro de Barros, PUC/MG)
+### AULA 07. 24/11/2025 - [[O Teatro da Deliberação: O Plenário como Espaço de Voz e Conflito (Prof. Giovana Camila Henrique)| https://github.com/LabP2/geral/wiki/AULA-07.-17-11-2025-%E2%80%90-O-Teatro-da-Delibera%C3%A7%C3%A3o:-O-Plen%C3%A1rio-como-Espa%C3%A7o-de-Voz-e-Conflito-(Prof.-Giovana-Camila-Henrique)]]
+### AULA 08. 01/12/2025 - [[Banco de Normas como Instrumento de Transparência e Técnica Legislativa (Prof. Ryan Rosado)|https://github.com/LabP2/geral/wiki/AULA-08.-24-11-2025-%E2%80%90-Banco-de-Normas-como-Instrumento-de-Transpar%C3%AAncia-e-T%C3%A9cnica%C2%A0Legislativa-(Prof.-Ryan-Rosado)]]
 Material para atividade:
 [[Roteiro de Elaboração de Norma Jurídica|https://github.com/LabP2/geral/wiki/Roteiro-de-Elabora%C3%A7%C3%A3o-de-Norma-Jur%C3%ADdica]]
 ### AULA 09. 01/12/2025 - Apresentação Final
