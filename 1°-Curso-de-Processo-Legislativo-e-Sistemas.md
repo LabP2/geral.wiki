@@ -18,7 +18,7 @@ História da cidade de Vetustopolis de Minas Gerais:
 ### AULA 08. 01/12/2025 - [[Banco de Normas como Instrumento de Transparência e Técnica Legislativa (Prof. Ryan Rosado)|https://github.com/LabP2/geral/wiki/BANCO-DE-NORMAS-JUR%C3%8DDICAS-%E2%80%90-SECRETARIA-E-VEREADORES-%E2%80%90-SAPL]]
 Material para atividade:
 [[Roteiro de Elaboração de Norma Jurídica|https://github.com/LabP2/geral/wiki/AULA-08.-24-11-2025-%E2%80%90-Banco-de-Normas-como-Instrumento-de-Transpar%C3%AAncia-e-T%C3%A9cnica%C2%A0Legislativa-(Prof.-Ryan-Rosado)]]
-### AULA 09. 01/12/2025 - Apresentação Final
+### AULA 09. 08/12/2025 - Apresentação Final
 
 # Referências
 [Regimento Interno CMBH](https://leismunicipais.com.br/a/mg/b/belo-horizonte/regimento-interno/1990/1/1/regimento-interno-n-1-1990-dispoe-sobre-o-regimento-interno-da-camara-municipal-de-belo-horizonte)
